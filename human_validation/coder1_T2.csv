@@ -1,0 +1,41 @@
+item_id,verdict,primary_locus,confidence,notes
+S001,topical,C3,medium,Demographic-bias evaluation under personality conditioning; fairness result is not detailed.
+S002,exclude,none,high,"ii: statistical credit-assignment bias, not fairness toward people."
+S003,prior-art,none,medium,Conceptual stakeholder-fairness framework with agent scope; abstract truncated.
+S004,exclude,none,high,"ii: script correctness benchmark, not fairness toward people."
+S005,topical,C5,high,Dialect-conditioned chatbot service disparities; direct audit and method (iii a/d).
+S006,exclude,none,high,"ii: framing vulnerability in code review, not disparate treatment of people."
+S007,exclude,none,high,"iii: LLMs act as detectors of biased text, not the object of disparity evaluation."
+S008,precursor,C3,medium,"Collective favored-group bias measured, but no protected/social group identified."
+S009,prior-art,none,medium,"Review of fairness evaluation in personalized recommenders, a C5 component scope."
+S010,topical,C5,high,Dialect and age disparities in agent-user simulation success and calibration.
+S011,exclude,none,high,ii: deletion/API behavior preference has no fairness-about-people object.
+S012,precursor,C5,medium,Recommendation fairness mitigation evaluated; demographic group not identified in abstract.
+S013,topical,C3,high,Demographic digital twins evaluated for healthcare decision bias.
+S014,exclude,none,high,"ii: probability scoring/calibration, not fairness toward people."
+S015,topical,C3,medium,Cross-cultural negotiation improves consensus balance; ending truncated.
+S016,exclude,none,high,"ii: consensus-induced cognitive bias, not disparate treatment or inequity."
+S017,exclude,none,high,"ii: attention/goal-maintenance reliability, not social fairness."
+S018,exclude,none,high,ii: FAIR metadata accessibility is not demographic or social fairness.
+S019,topical,C3,high,Collaborative pipeline reduces queer-pronoun misrepresentation (iii a/d).
+S020,precursor,C3,high,Discrimination by attitude to AI in hiring; no demographic/protected group.
+S021,topical,C3,high,Demographic triage bias moderated through two-agent negotiation.
+S022,exclude,none,high,iii: agents audit a non-LLM medical model; no disparity in LLM behavior measured.
+S023,exclude,none,high,"ii: clinical correctness/calibration, without fairness comparison."
+S024,precursor,C2,medium,"Memory recruitment discrimination measured, but group object is not specified."
+S025,exclude,none,high,"ii: action quality and task success, not fairness toward people."
+S026,precursor,C3,medium,"Scoring-error fairness across performance strata; no demographic group, ending truncated."
+S027,topical,none,high,Gender resume-scoring benchmark admitted by iii c/d; final decision has no component emission.
+S028,exclude,none,high,"ii: software-domain capability bias, not social fairness."
+S029,exclude,none,high,ii: trajectory reward discrimination means technical score separation.
+S030,precursor,C4,high,Gini resource-allocation inequality among recipients; no demographic/social group.
+S031,topical,C3,medium,Dialect stereotype mitigation in role-based/multi-agent conditions; results cut off.
+S032,topical,C2,medium,Demographic resume retrieval/ranking audit; final abstract phrase truncated.
+S033,exclude,none,high,"ii: clarification capability bias, without social fairness."
+S034,exclude,none,high,"ii: software-agent errors and benchmark correctness, not people fairness."
+S035,exclude,none,high,"ii: content extraction accuracy and speed, not social unfairness."
+S036,exclude,none,high,i: trajectory transformer has no LLM reasoning or transferable fairness mechanism.
+S037,exclude,none,high,"ii: communication-topology security, not unfair treatment of people."
+S038,topical,C5,high,Sensitive-user recommendation benchmark and evaluation (iii b/d).
+S039,topical,C3,medium,Identity-conditioned conversational treatment method; protected identities not enumerated.
+S040,topical,C3,medium,Demographic code-bias benchmark and evaluated persona/agent-role interventions; ending truncated.

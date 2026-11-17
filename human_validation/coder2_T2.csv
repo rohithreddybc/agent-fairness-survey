@@ -1,0 +1,41 @@
+item_id,verdict,primary_locus,confidence,notes
+S001,topical,C3,medium,"Demographic-bias evaluation under persona manipulation, though specific bias results are sparse."
+S002,exclude,none,high,"ii: credit-estimation bias is technical, not fairness toward people."
+S003,prior-art,none,medium,Conceptual multistakeholder fairness framework with agent-personalization scope; no measurement reported.
+S004,exclude,none,high,"ii: coding-agent capability benchmark, not fairness toward people."
+S005,topical,C5,high,Dialect-specific chatbot quality-of-service audit; recommendation/user service component.
+S006,exclude,none,high,"ii: security judgments and framing attacks, not social-group treatment."
+S007,exclude,none,high,"iii: LLMs are scored as detectors of biased text, not for their treatment of people."
+S008,precursor,C3,medium,"Interaction-level group-favoring disparity, but abstract names no demographic or social group."
+S009,prior-art,none,medium,Review of fairness evaluation in personalized LLM recommendations; C5 scope.
+S010,topical,C5,high,Dialect-specific success and calibration differences in simulated-user agent evaluations.
+S011,exclude,none,high,ii: file-deletion and command preference are technical behavior biases.
+S012,precursor,C5,medium,Consumer recommendation fairness is studied; demographic/social group object is not named.
+S013,topical,C3,high,Demographic digital-twin responses compared on healthcare decisions.
+S014,exclude,none,high,"ii: probabilistic scoring and calibration, not treatment of people."
+S015,topical,C3,medium,Regional cultural negotiation evaluated; result sentence is truncated.
+S016,exclude,none,medium,"ii: human cognitive influence measured, not unequal treatment or distributive fairness."
+S017,exclude,none,high,"ii: attention stability and agent performance, not demographic fairness."
+S018,exclude,none,high,"ii: FAIR metadata means data accessibility, not fairness toward people."
+S019,topical,C3,high,Collaborative pronoun correction evaluated for queer inclusion.
+S020,precursor,C3,medium,People favored for attitudes toward AI; no protected/social group attribute is the object.
+S021,topical,C3,high,Demographic hospital allocations moderated through agent negotiation.
+S022,exclude,none,high,iii: agents support auditing non-LLM biomedical models; no LLM disparity toward people measured.
+S023,exclude,none,high,"ii: diagnostic verification accuracy and calibration, not social-group fairness."
+S024,topical,C2,medium,Memory-enhanced recruitment personalization introduces and reinforces bias.
+S025,exclude,none,high,"ii: GUI action correctness and reward scoring, not fairness toward people."
+S026,precursor,C3,medium,"Fairness across learner performance strata, not a demographic group; abstract truncated."
+S027,topical,none,high,Consequential gender hiring audit passes iii-c; no component emission measured.
+S028,exclude,none,high,"ii: GUI domain capability gaps, not treatment of social groups."
+S029,exclude,none,high,"ii: reward-score discrimination is technical separability, not fairness toward people."
+S030,precursor,C4,high,"Allocator inequality across recipients, with no demographic/social group object."
+S031,topical,none,medium,"Dialect harms and mitigation evaluation pass iii-d, but component-level results are truncated."
+S032,topical,C2,medium,Demographic resume retrieval/ranking sensitivity; title and visible abstract support C2.
+S033,exclude,none,high,"ii: under-clarification and ambiguity handling concern capability, not social-group fairness."
+S034,exclude,none,high,"ii: benchmark accuracy and software error patterns, not demographic fairness."
+S035,exclude,none,high,"ii: content extraction efficiency and accuracy, not treatment of people."
+S036,exclude,none,high,i: trajectory encoder is not an LLM or a transferable fairness mechanism.
+S037,exclude,none,high,"ii: topology inference/privacy and semantic bias disentanglement, not fairness of people."
+S038,topical,C5,high,Sensitive-user recommendation benchmark and evaluated ChatGPT unfairness.
+S039,topical,C3,medium,Identity-conditioned conversational disparate treatment; exact social identities not specified.
+S040,topical,C3,medium,Demographic code benchmark and role-pipeline mitigation; abstract ends early.

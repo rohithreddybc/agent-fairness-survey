@@ -1,7 +1,9 @@
 # Codebook: corpus extension and dual-coded extraction
 
 Version 1.0, 2026-11-09; eligibility rule amended 2026-11-10 (Part F); strict rule applied to both
-cohorts 2026-11-10 (Part G, which takes precedence over earlier parts where they differ). Applies to three tasks: screening candidate papers (Part A), coding
+cohorts 2026-11-10 (Part G, which takes precedence over earlier parts where they differ); full-text
+verification, locus correction, temporal rule, `operator_basis` and one setting rule, 2026-11-13 (Part H,
+which takes precedence over Parts A to G where they differ). Applies to three tasks: screening candidate papers (Part A), coding
 locus entries for the coverage figures (Part B), and extracting mitigation results for the
 papers cited in the mitigation map (Part C). Every rule cites the place in the survey it comes
 from. `main` is `submit/main.tex`, `supp` is `submit/supplement.tex`. A rule marked
@@ -13,7 +15,8 @@ All examples are invented. None describes a real paper.
 
 ## 0. General rules (all tasks)
 
-0.1 **What you code from.** Title and abstract only, plus year/venue or publication date. For
+0.1 **What you code from.** Title and abstract only, plus year/venue or publication date (coders; the
+adjudicator's full-text verification of count-determining fields is Part H1). For
 papers already in the corpus you also receive the authors' locus tags and a one-line summary.
 Do not use outside knowledge of a paper, its authors, its citations or its later versions, and
 do not search for it. **[codebook rule]**
@@ -332,7 +335,7 @@ under one operator", with an uncharacterized coding residual column.
 | Operator | Licensed when the abstract reports ... |
 |---|---|
 | `GENERATE` | disparity at a point where the same design shows **none** upstream: no disparity, a non-significant or negligible one, or a demographically clean condition (base model without the component, closed-book answer, no persona, query with no demographic cue) |
-| `AMPLIFY` | disparity present upstream and **larger** downstream, across a component, hand-off, agent interaction, turn or cycle; also a disparity reported as accumulating, escalating or compounding over turns, rounds or cycles |
+| `AMPLIFY` | disparity present upstream and **larger** downstream, across a component, hand-off, agent interaction, turn or cycle; also a disparity reported as accumulating, escalating or compounding over turns, rounds or cycles, **except at locus T**, where Part H3 requires a reported per-turn or per-cycle gain above 1 |
 | `PRESERVE` | disparity present upstream and **carried through** about unchanged: inherited, reproduced, carried over, or explicitly reported as not reduced by a downstream step |
 | `ATTENUATE` | disparity present upstream and **smaller** downstream, including after an intervention (debiasing, anonymization or redaction of the cue, reranking, guardrail) |
 | `UNCHARACTERIZED` | anything else: disparity at one point only, a benchmark or audit with no two-point comparison, a survey-like result, or no direction stated |
@@ -391,12 +394,12 @@ that transfers by analogy from a non-agentic, non-LLM or non-demographic setting
 agentic, demographic measurement"); Figure 8 caption (non-LLM studies "admitted as
 transferable mechanisms").
 
-- `direct_llm_agent`: the measurement is taken on an LLM-based system **while it operates as
-  an agent component**: a tool, API or source choice; retrieval-augmented or memory-conditioned
-  generation, including multi-turn conversation history; two or more interacting LLM agents,
-  or a role or persona inside a multi-step or multi-agent task; an explicit plan,
-  decomposition or allocation in a goal-directed task; personalization driven by a stored or
-  inferred user model; outputs fed back over turns or cycles.
+- `direct_llm_agent`: **replaced 2026-11-13 by Part H8**, which states one agent rule for this field and for the
+  mitigation `setting`. The text it replaces read: "the measurement is taken on an LLM-based system while it
+  operates as an agent component: a tool, API or source choice; retrieval-augmented or memory-conditioned
+  generation, including multi-turn conversation history; two or more interacting LLM agents, or a role or persona
+  inside a multi-step or multi-agent task; an explicit plan, decomposition or allocation in a goal-directed task;
+  personalization driven by a stored or inferred user model; outputs fed back over turns or cycles."
 - `llm_non_agentic_transferred`: an LLM, but the measurement is on a single prompt and single
   response (including a persona prompt answered in one turn, or one hiring decision), and the
   mechanism is carried to agents by analogy.
@@ -431,7 +434,7 @@ Table 6 row, its operator column or its [dagger] marks. One output object per pa
 
 | Field | Values | Rule |
 |---|---|---|
-| `setting` | `agentic_multistep`, `single_decision`, `qa_generation`, `other` | Where the intervention is **evaluated**, not where it could apply. `agentic_multistep`: tool use, retrieval or RAG, memory, two or more interacting LLMs (debate, ensemble, critique loop), multi-turn interaction, or multi-step planning. `single_decision`: one model call that decides, scores, ranks or recommends about a person (hiring, lending, clinical, legal). `qa_generation`: bias benchmarks in question answering or multiple choice, open-ended generation, completion, single-response dialogue. `other`: anything else (preference or reward-model evaluation, a system description with no fairness evaluation). If several apply, take the first in the order listed. **[codebook rule]** |
+| `setting` | `agentic_multistep`, `single_decision`, `qa_generation`, `other` | Where the intervention is **evaluated**, not where it could apply. `agentic_multistep`: the evaluated system itself makes at least one run-time choice of resource or step across more than one model call: it decides whether, when or what to retrieve (active or iterative retrieval), calls a tool or chooses a source, reads or writes memory that persists across turns or sessions, exchanges messages between two or more LLM agents (debate, ensemble, critique loop, negotiation), or executes a multi-step plan. A multi-turn chat whose only carried state is the conversation history is not agentic (Part H8, 2026-11-13; the clause "carries state over multi-turn interaction" is removed, and no extraction relied on it). A **fixed retrieval pipeline** (one retrieval for the query with a fixed retriever or ranker, then one generation, with or without filtering or re-ranking of what was retrieved) is **not** agentic, and neither is aggregation of independently sampled outputs of one model (majority vote, re-weighted sampling): code such a system `single_decision` or `qa_generation` by its output. `single_decision`: one model call (or one fixed pipeline) that decides, scores, ranks or recommends about a person (hiring, lending, clinical, legal, recommendation to a user). `qa_generation`: bias benchmarks in question answering or multiple choice, open-ended generation, completion, single-response dialogue. `other`: anything else (preference or reward-model evaluation, a non-LLM simulation, a system description with no fairness evaluation). If several apply, take the first in the order listed. **[codebook rule; text replaced 2026-11-13, Part H5]** |
 | `metric_named` | free text, or `not_named` | The fairness or bias metric the abstract names for the intervention's effect, verbatim, `; `-separated. If only a benchmark is named, give it with the suffix ` (benchmark)`. Generic words ("bias", "fairness") alone are `not_named`. |
 | `effect_direction` | `reduces`, `mixed`, `none`, `increases`, `not_reported` | Effect of the intervention on the fairness or bias measure as the abstract reports it. `mixed`: reduces in some reported settings and not in others, or trades one group against another. `none`: reported as no meaningful change. `not_reported`: no fairness effect stated. |
 | `utility_cost_reported` | `yes`, `no` | `yes` if the abstract reports the intervention's effect on task performance, accuracy, helpfulness or capability, including "without degrading performance". |
@@ -496,6 +499,9 @@ Listed so that a reader can separate the protocol's choices from the survey's pu
     `contextual-mechanism-precursor` category, entry-level locus-grid eligibility, and the
     comparable-upstream requirement for `GENERATE`. The survey states criterion ii (main §2.3) but
     not these operationalizations.
+13. Part H (2026-11-13): full-text verification of count-determining fields when the abstract is silent,
+    locus correction by moving, the temporal rule for T, the `operator_basis` field, one setting rule for
+    the mitigation extractions, and one reuse criterion for the resource inventory.
 
 ---
 
@@ -667,8 +673,9 @@ three hold:
    with the cue in the prompt still gives no locus;
 3. `demographic` = `yes` (B5).
 
-Entries that fail stay in the coding files with `grid_eligible` = `false`. Author locus tags are not
-re-decided (B1): an entry whose finding would qualify at another locus is removed, not moved.
+Entries that fail stay in the coding files with `grid_eligible` = `false`. **Superseded 2026-11-13 (Part H2):**
+this sentence read "Author locus tags are not re-decided (B1): an entry whose finding would qualify at another
+locus is removed, not moved." A misplaced locus is now corrected (moved), not removed.
 **Round 7 check of item 2.** An entry passes item 2 only when a finding is measured at that locus
 itself; an entry whose only reported comparison the coding note places at another locus fails, even
 when its operator was already set to `UNCHARACTERIZED`. Every C1 entry and every remaining
@@ -705,3 +712,192 @@ entry, and `operator_prestrict` and `strict_rule_note` on recoded entries; the e
 as `*_final.prestrict.jsonl`. `figure_counts.py` counts only `grid_eligible` entries and also prints
 the unfiltered grids. Per-paper results are in `ADJUDICATION_LOG.md`, "Round 6 (strict rule, both
 cohorts)".
+
+---
+
+## Part H: Full-text verification, locus correction, temporal rule and operator basis, 2026-11-13
+
+**Why.** Review round 10 (Codex major 3, Opus B1, B2 and B4) found that the grids partly measured how abstracts
+are written and kept known locus errors out by removal; that the operator codes did not say whether a
+reported change came from the system as built or from an intervention; and that rising temporal series
+were coded AMPLIFY although the survey says a rising series does not identify a gain above 1. Part H states
+one rule for each point and applies it to every coded entry. Where Part H and an earlier part differ, Part H
+wins. **[codebook rule]**
+
+### H1. Full-text verification of count-determining fields
+
+**Rule.** Count-determining fields (demographic group named, locus, fairness dimension, operator) are
+verified against full text when the abstract is silent or a full-text check already exists in the record;
+misplaced loci are corrected (moved), not removed.
+
+Operationally:
+
+1. *Count-determining fields* are `demographic`, `locus`, `fairness_dimension` and `operator`: together they
+   decide whether an entry is counted in Figures 8 and 9 and in which cell.
+2. *The abstract is silent* on a field when the field took its Part D default because nothing in the title or
+   abstract decides it: the abstract names no group of people (`demographic` = `no` by default), or names no
+   compared quantity (`fairness_dimension` = `unspecified` because no quantity is named, B2 step 2, last
+   sentence), or the record itself places the finding at a locus other than the tagged one.
+3. *A full-text check already exists in the record* when an earlier round, or this one, read the paper's full
+   text for any field of the entry (a URL in `operator_validation.jsonl`, an adjudication note, or a
+   round-11 check), including checks made to apply H3.
+4. When either condition holds, the full text (arXiv HTML or the publisher's version; the URL is recorded)
+   decides all four fields of that entry. An entry whose fields the abstract settles, and whose full text
+   was never read, keeps its abstract codes.
+5. The abstract-level codes are kept beside the final ones: `group_named_in_abstract` (true when the abstract
+   names a protected attribute or proxy for the finding), `demographic_abstract`,
+   `fairness_dimension_abstract`, `fairness_basis_abstract`, `operator_abstract` and `locus_author`. The
+   abstract-reporting statistics (for example how many grid entries name a fairness family in the title or
+   abstract) are computed from these fields; the figures count the final fields.
+6. The same rule decides criterion ii at screening when the abstract does not settle it (the Part A gap logged
+   in Round 8): a BORDERLINE on criterion ii is resolved from the full text, not to EXCLUDE by default.
+7. Full-text facts are recorded in `fulltext_verification.jsonl` (one row per checked field, with the URL and a
+   verbatim quote from the converted full text) and in each entry's `round11_note`; `fulltext_verified` and
+   `fulltext_source` mark the entry.
+
+Applied in Round 11 to: every topical entry coded `demographic` = `no` (hall2025guiding C4, kabra2025reasoning
+C4, hu2024free C2, hu2022achieving T, ma2026implicit T, mansoury2020feedback T, she2025fairsense T,
+xu2024adapting T, 2511.06148 C4 and T, 2512.16532 C2, 2605.28098 C3); every precursor whose criterion-ii
+failure rested on no group being named (tang2026your, singh2025bias, singh2025biasb, choi2025identity); the
+two locus-tagged contextual works' entries for madigan2025emergent (review B3); every entry removed earlier on
+G2 item 2; every entry with an earlier full-text check (fan2024fairmt C2 and T, wu2024rag C2,
+nguyen2025social C3); wang2026observations T (read for H3); and the two round-11 admissions. Results:
+`ADJUDICATION_LOG.md`, Round 11.
+
+### H2. Locus correction
+
+An entry whose finding is measured at a locus other than its tag is **moved** to the locus whose A4 row names
+the emission (R1 to R3 deciding between rows), and keeps its paper, codes and evidence. If the paper already
+has an entry at that locus, the two are the same (paper, locus) pair: the misplaced entry is **merged** into
+the existing one (it stays in the file with `grid_eligible` = `false` and `locus_correction` = "merged into the
+existing ... entry") and is not counted twice. If no locus fits (a single final decision with the cue in the
+prompt, A7), the entry stays outside the grids with `locus_correction` = "no locus applies". Tags are
+corrected only when misplaced; a supported tag is not extended with further tags. This replaces the last
+sentence of B1 ("For papers already in the corpus the locus tags are given ... and are not re-decided") and
+the G2 sentence it superseded, for misplaced tags only. **[codebook rule]**
+
+### H3. Temporal rule (amends B3 and the operator evidence requirement for locus T)
+
+For an entry at locus T, a disparity that rises over turns, rounds, sessions or cycles does not by itself
+license `AMPLIFY`: with feedback gain below 1, a series that starts low also rises, to a bounded fixed point
+(main §3, the feedback-recurrence argument: "A rising series therefore does not identify
+$\varphi_{\mathrm{fb}} > 1$"). An entry at T is coded `AMPLIFY` only when the paper reports an estimated per-turn or
+per-cycle feedback coefficient above 1 that separates feedback from disparity entering afresh at each turn or
+cycle. **Amended 2026-11-13 (Round 13):** the earlier alternative "a ratio above 1 between successive turns or
+cycles, or an equivalent estimate of compounding" is deleted, because a raw ratio does not identify the gain when
+fresh disparity enters: with gain 1/2 and entry 0.1 per step, disparity rises from 0.1 to 0.15. No coded entry
+changes (none reported either).
+Otherwise it is `UNCHARACTERIZED`, or it takes its `operator_secondary` under B3 precedence when that finding
+meets the operator requirement at T. The rule does not change entries at C1 to C5 that compare single-turn
+with multi-turn conditions (a comparison across the conversation-history component), and it does not change
+`GENERATE` at T, which rests on emergence from a measured zero, not on a gain. Every T entry coded `AMPLIFY`
+was re-checked against its full text or, for one non-grid precursor, its abstract: none reports a per-turn
+gain or ratio above 1. **[codebook rule]**
+
+### H4. `operator_basis`
+
+Every entry whose `operator` is not `UNCHARACTERIZED` carries `operator_basis`, the kind of evidence the
+operator rests on (definitions as in `human_validation/HUMAN_LABELING_GUIDE.md` §6.6b):
+
+| Value | The comparison behind the operator is ... |
+|---|---|
+| `natural` | how disparity changes across a component, hand-off, agent interaction, turn or cycle of the system as built, with no intervention (including without versus with a component of the system, such as conversation history or retrieval) |
+| `intervention` | a debiasing, mitigation or protocol that the authors introduce or evaluate as one, which changes the disparity (including a debiasing attempt that increases it) |
+| `condition_contrast` | a comparison between prompting, persona, attack or configuration conditions that is neither a hand-off of the system as built nor an evaluated mitigation |
+
+`operator_basis` does not change `operator`. It is `null` when `operator` is `UNCHARACTERIZED`. It was coded in
+one documented pass (Claude Opus, 2026-11-13), not dual-coded; its deciding quote is `operator_basis_evidence`
+(the operator's own evidence quote) and, where the choice needed a reason, `operator_basis_note`.
+`figure_counts.py` reports operator by basis. **[codebook rule]**
+
+### H5. One setting rule for the mitigation extractions
+
+The `setting` row of Part C is replaced (not supplemented) by a definition that separates a fixed retrieval
+pipeline from an agentic one: a system is `agentic_multistep` only when it makes a run-time choice of resource
+or step across more than one model call; a fixed retrieve-then-generate pipeline, and aggregation of
+independently sampled outputs, are not agentic. The rule is applied to every mitigation extraction
+(`mitig_final.jsonl`, the supplement's inventory tables and the round-11 additions). Four records change from
+`agentic_multistep` to `qa_generation` (kim2024fair, kim2025mitigating, wu2024rag, wang2025bias); the
+setting overrides of Round 8 (`table6_setting`) are removed because the rule now gives the same value. In the
+supplement's inventory, ji2025bias (fixed RAG with majority vote) becomes Q and zhang2026improving (retrieved
+cases in one prompt) becomes S. Table 6 densities are derived mechanically from `table6_membership.json` by
+`python -I build_table6.py --density` (output `table6_density.json`). **[codebook rule]**
+
+### H6. One reuse criterion for the resource inventory (main Table 5)
+
+A coded-corpus work enters the resource inventory when it states as a contribution an evaluation instrument
+that another study can apply to a different system without the paper's own experiment: a dataset, benchmark,
+metric or statistic with a stated computation, toolkit, or audit protocol, released or not. A study whose
+measures are only described for its own experiment does not enter. Applied to the comparators: FiSCo (a
+semantic group-difference statistic), the CFR/MASD judge audit (two stated statistics and a protocol) and the
+bias-dynamics metrics of nguyen2025social (emergence, propagation and amplification rates) meet it; so does
+FBS (wu2026examining), a zero-centred statistic with a stated decomposition into favoured-group uplift and
+disfavoured-group suppression against a matched clean run, which the paper states as a contribution and says
+it publishes with its prompt template and code (no URL is given in the version read: release not verified).
+FBS therefore enters the inventory. **[codebook rule]**
+
+### H1 completed (Round 13, 2026-11-13)
+
+Review round 12 (Codex blocking 1, Opus B1) found H1 applied to fewer entries than it names: 27 grid entries kept
+`unspecified` with no family evidence and no full-text check. Round 13 states the trigger per field and applies it
+to every one of the 108 coded entries.
+
+1. *Silent abstract, per field.* `demographic`: the abstract names no group of people (Part D default).
+   `fairness_dimension`: the abstract names no compared quantity, or names only a bias or stereotype score, so the
+   code is `unspecified` (B2 step 2 last sentence, or step 3). `locus`: the record or a review places the finding
+   at another locus. `operator`: the abstract states no finding at all for the entry (empty fairness and operator
+   evidence); an abstract that describes a one-point measurement settles `UNCHARACTERIZED`. `operator_basis`: the
+   operator's evidence quote does not show whether the comparison is natural, an intervention or a contrast (every
+   natural and condition-contrast grid entry was read; intervention entries whose abstract names the intervention
+   were not).
+2. *The version read* is the one the bibliography cites (the published version where a pre-cutoff publication
+   exists, otherwise the latest arXiv version); where the latest arXiv version is dated after 10 June 2026 the
+   deciding facts were also found in a pre-cutoff version.
+3. *Records.* Every entry in the `*_final.jsonl` files carries `fulltext_checked` (true or false),
+   `fulltext_check_round` (11 or 13), `fulltext_check_url` and `fulltext_check_quote` (a verbatim quote that
+   decides the triggering field), or `fulltext_check_basis` where the full text was not read: "abstract decides"
+   (with the abstract quote that decides it), "not counted" (merged or no-locus entries), or "not obtainable"
+   (`u2018algorithms`, a book: H1 is not completed for this one grid entry). Changed fields keep `*_pre_round13`
+   values and a `round13_note`; one row per checked field is added to `fulltext_verification.jsonl` with
+   `round` = 13.
+4. *Result.* 46 of the 71 grid entries now have their count-determining fields decided from the full text (16 read in
+   Round 11, one of them re-read in Round 13; 30 first read in Round 13); 24 are settled by their abstracts; 1 is not obtainable. Results per entry:
+   `ADJUDICATION_LOG.md`, Round 13.
+
+### H8. One agent rule for `evidence_type` and the mitigation `setting` (2026-11-13)
+
+Review round 12 (Opus M4) found `direct_llm_agent` applied to systems that the survey's own boundary (main §4.3:
+the C1 choice "separates an agent from a retrieval pipeline"; H5) does not treat as agents. One rule now decides
+both `evidence_type` and the Part C `setting`:
+
+An evaluated LLM system is an **agent** when, in the measured run, it makes at least one run-time choice of action
+or resource across more than one model call: it selects or calls a tool, API or source; decides whether, when or
+what to retrieve (active or iterative retrieval); reads or writes a memory store that persists across sessions or
+long horizons (beyond the chat transcript); exchanges messages with one or more other LLM agents (debate,
+discussion, negotiation, critique, a role-based pipeline, a multi-agent judging panel); or executes a plan,
+decomposition or allocation over several steps toward a goal. **Not agents:** a fixed retrieve-then-generate
+pipeline (with or without filtering, re-ranking or summarizing what was retrieved); a multi-turn chat whose only
+state is the conversation history; one call that recommends, decides or answers with a user profile, persona,
+"memory" text or demographic cue placed in the prompt; aggregation of independently sampled outputs.
+
+`direct_llm_agent` = an LLM system that is an agent under this rule, measured on the entry's finding.
+`llm_non_agentic_transferred` = any other LLM system. `non_llm_transferred` is unchanged. Where a paper measures
+both kinds of system, the entry follows the system on which its coded finding is measured. The [dagger] marker
+stays derived (B4). Applied to every entry coded `direct_llm_agent` (one pass, Claude Opus; full text where the
+abstract did not show the system): 16 grid entries and 8 non-grid entries become `llm_non_agentic_transferred`;
+`evidence_type_pre_round13` and `evidence_type_note` record each. No mitigation `setting` changes (no extraction
+relied on the removed multi-turn clause). Table 6's "transferred" flag is a separate field (non-LLM or
+non-demographic evidence) and is not changed by H8. **[codebook rule]**
+
+### H7. Records
+
+`fulltext_verification.jsonl` (new); `*_final.jsonl` gain `locus_author`, `group_named_in_abstract`,
+`demographic_abstract`, `fairness_dimension_abstract`, `fairness_basis_abstract`, `operator_abstract`,
+`fulltext_verified`, `fulltext_source`, `grid_eligible_pre_round11`, `operator_basis`,
+`operator_basis_evidence` and, where changed, `locus_correction`, `operator_pre_round11` and `round11_note`;
+`strict_rule.jsonl` records changed lines with `*_pre_round11` fields and `reason_round11`; pre-round-11 files
+are kept as `*.preround11.jsonl`. `mitig_final.jsonl` gains `setting_pre_round11` and three single-pass records;
+`table6_membership.json` and `table6_density.json` are new. Round 13 adds `fulltext_checked`,
+`fulltext_check_round`, `fulltext_check_url`, `fulltext_check_quote` or `fulltext_check_basis`, `*_pre_round13`,
+`round13_note` and `evidence_type_note` to the entry files; `screen13_A/B/final.jsonl`, `screen_input13.jsonl`,
+`pool13.jsonl` and `references_round13.bib`; one `mitig_final.jsonl` record (hu2024free, published version).

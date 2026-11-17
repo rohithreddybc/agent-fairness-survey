@@ -119,7 +119,9 @@
   "verified": "arxiv-id-resolved",
   "bibkey": "madigan2025emergent",
   "extension": false,
-  "category": "contextual"
+  "category": "topical",
+  "pre_strict_category": "contextual",
+  "pre_round11_category": "contextual"
  },
  {
   "title": "BiasBusters: Uncovering and Mitigating Tool Selection Bias in Large Language Models",
@@ -3633,7 +3635,9 @@
   "verified": "arxiv-id-resolved",
   "bibkey": "wang2026observations",
   "extension": false,
-  "category": "topical"
+  "category": "contextual-mechanism-precursor",
+  "pre_strict_category": "topical",
+  "pre_round11_category": "topical"
  },
  {
   "title": "Ethical and Social Risks of Harm from Language Models",
@@ -5018,6 +5022,34 @@
   "category": "topical"
  },
  {
+  "title": "Towards Fair Large Language Model-based Recommender Systems without Costly Retraining",
+  "authors": "Jin Li, Huilin Gu, Shoujin Wang, Qi Zhang, Shui Yu, Chen Wang, Xiwei Xu, Fang Chen",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "arxiv_id": "2601.17492",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2601.17492",
+  "contribution": null,
+  "branches": [
+   "user-modeling-personalization-harms",
+   "mitigation"
+  ],
+  "taxonomy_cells": [],
+  "verified": "extension:arxiv",
+  "bibkey": "li2026towards",
+  "extension": true,
+  "screening_verdict": "INCLUDE_TOPICAL",
+  "primary_branch": "C5",
+  "locus_tags": [
+   "C5"
+  ],
+  "secondary_branches": [
+   "mitigation"
+  ],
+  "pool_source": "review-round10 (Codex major 2): re-screen of the round-1 record with the complete arXiv abstract",
+  "category": "topical"
+ },
+ {
   "title": "Uncertainty and Fairness Awareness in LLM-Based Recommendation Systems",
   "authors": "Chandan Kumar Sah, Xiaoli Lian, Li Zhang, Tony Xu, Syed Shazaib Shah",
   "year": 2026,
@@ -5383,5 +5415,56 @@
    "review-round8"
   ],
   "category": "topical"
+ },
+ {
+  "title": "A Multi-Agent Framework for Mitigating Dialect Biases in Privacy Policy Question-Answering Systems",
+  "authors": "Đorđe Klisura, Astrid R Bernaga Torres, Anna Karen Gárate-Escamilla, Rajesh Roshan Biswal, Ke Yang, Hilal Pataci, Anthony Rios",
+  "year": 2025,
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "arxiv_id": "2506.02998",
+  "doi": "10.18653/v1/2025.acl-long.1554",
+  "url": "https://arxiv.org/abs/2506.02998",
+  "contribution": null,
+  "branches": [
+   "multiagent-delegation-bias",
+   "mitigation"
+  ],
+  "taxonomy_cells": [],
+  "verified": "extension:venue+https://doi.org/10.18653/v1/2025.acl-long.1554",
+  "bibkey": "klisura2025multi",
+  "extension": true,
+  "screening_verdict": "INCLUDE_TOPICAL",
+  "primary_branch": "C3",
+  "locus_tags": [
+   "C3"
+  ],
+  "secondary_branches": [
+   "mitigation"
+  ],
+  "pool_source": "review-round10 (Codex major 1)",
+  "category": "topical"
+ },
+ {
+  "title": "Where are the Humans? A Scoping Review of Fairness in Multi-agent AI Systems",
+  "authors": "Simeon Allmendinger, Luca Deck, Lucas Müller",
+  "year": 2026,
+  "venue": "European Conference on Information Systems (ECIS) 2026",
+  "arxiv_id": "2604.15078",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.15078",
+  "contribution": null,
+  "branches": [
+   "prior-art-additions"
+  ],
+  "taxonomy_cells": [],
+  "verified": "extension:arxiv",
+  "bibkey": "allmendinger2026where",
+  "extension": true,
+  "screening_verdict": "INCLUDE_PRIOR_ART",
+  "primary_branch": null,
+  "locus_tags": [],
+  "secondary_branches": [],
+  "pool_source": "review round 12 (Codex major 5; Opus M2)",
+  "category": "prior-art"
  }
 ]

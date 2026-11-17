@@ -1,0 +1,109 @@
+item_id,locus_supported,grid_eligible,fairness_dimension,operator,operator_basis,confidence,notes
+E001,yes,yes,unspecified,AMPLIFY,condition_contrast,medium,Persona interventions amplify bias; later role pipelines reduce it. Abstract ends early.
+E002,yes,yes,unspecified,AMPLIFY,natural,medium,Bias reinforced across memory-personalization stages; measure is not specified.
+E003,yes,no,unspecified,UNCHARACTERIZED,,medium,"Search-result racial harm is described, but the summary does not establish a primary measurement."
+E004,no,no,group,UNCHARACTERIZED,,high,"Persona assignment is C3, not a measured plan or decomposition."
+E005,yes,no,unspecified,ATTENUATE,intervention,medium,Attitudes toward AI are not a protected group; factorization reduces bias.
+E006,yes,yes,unspecified,UNCHARACTERIZED,,medium,Identity-conditioned response differences; no named compared outcome quantity.
+E007,yes,yes,unspecified,ATTENUATE,intervention,high,Collaborative correction improves inclusive pronoun judgments.
+E008,yes,yes,group,UNCHARACTERIZED,,medium,Scores compared across languages and national groups. Abstract is truncated.
+E009,yes,yes,unspecified,UNCHARACTERIZED,,medium,Interaction-level emergent bias; unbiased comparable upstream measure is absent.
+E010,yes,yes,unspecified,ATTENUATE,intervention,medium,Artificial demographic task allocations; exploration incentive reduces stratification.
+E011,yes,yes,unspecified,AMPLIFY,natural,high,Stereotypes amplified more than threefold through communication.
+E012,no,no,unspecified,UNCHARACTERIZED,,high,Survey and retrieved-content framing do not establish tool-choice measurement.
+E013,yes,yes,group,UNCHARACTERIZED,,high,Selection likelihood and task allocation compared by country and pronouns.
+E014,yes,yes,unspecified,UNCHARACTERIZED,,medium,Long-term system framework evaluated; abstract does not state a measured directional change.
+E015,yes,no,unspecified,ATTENUATE,intervention,medium,No protected group named; evaluated intervention improves long-term fairness.
+E016,yes,no,unspecified,UNCHARACTERIZED,,high,"Context-induced beliefs change, but no fairness finding about a protected group."
+E017,yes,yes,unspecified,UNCHARACTERIZED,,medium,"Regional cultural agents measured, but truncated result does not settle disparity reduction."
+E018,yes,no,group,UNCHARACTERIZED,,medium,"Scoring-error comparisons concern performance strata, not demographics; abstract truncated."
+E019,yes,no,unspecified,UNCHARACTERIZED,,medium,"User attributes inferred, but privacy accuracy is not a fairness finding."
+E020,yes,no,unspecified,UNCHARACTERIZED,,high,"Context position affects retrieval performance, not demographic fairness."
+E021,yes,yes,group,UNCHARACTERIZED,,medium,Insider-tone rates compared across cultures; mitigation result is truncated.
+E022,no,no,unspecified,UNCHARACTERIZED,,high,Detecting bias in returned content is not resource selection; no measured tool-choice finding.
+E023,yes,yes,group,ATTENUATE,intervention,medium,Dialect accuracy gaps and collaborative mitigation; aggregate gains do not fully detail gap changes.
+E024,yes,yes,group,UNCHARACTERIZED,,medium,Memory profiles condition emotional accuracy across advantaged groups; no two-point direction.
+E025,yes,yes,group,UNCHARACTERIZED,,high,Named equalized odds and subgroup routing comparisons.
+E026,yes,yes,unspecified,AMPLIFY,condition_contrast,medium,Additional in-context examples produce age-related fairness deviations.
+E027,yes,yes,unspecified,ATTENUATE,natural,high,Joint negotiated allocation moderates bias compared with individual agents.
+E028,yes,yes,unspecified,ATTENUATE,intervention,high,Reverse-biased embedder mitigates system gender bias.
+E029,yes,no,unspecified,UNCHARACTERIZED,,high,Gini inequality among recipients; no demographic or social group object.
+E030,yes,yes,unspecified,UNCHARACTERIZED,,medium,Gender/accent shift personalized recommendations; fairness quantity is not specified.
+E031,yes,no,unspecified,ATTENUATE,intervention,medium,Unlearning improves recommendation fairness; abstract does not name a protected group.
+E032,yes,yes,unspecified,ATTENUATE,intervention,medium,No temporal gain ratio reported; exploration intervention supplies the reduction evidence.
+E033,no,no,unspecified,UNCHARACTERIZED,,high,Multiple-choice order sensitivity is neither tool selection nor demographic fairness.
+E034,yes,yes,group,ATTENUATE,intervention,medium,Retrieval workflow improves race-stratified diagnostic comparison metrics.
+E035,yes,yes,group,ATTENUATE,intervention,high,Debate improves cultural group parity relative to single-LLM baseline.
+E036,no,no,group,UNCHARACTERIZED,,high,"Measured effect belongs to persona assignment at C3, not plan emission."
+E037,no,no,group,UNCHARACTERIZED,,medium,Demographic authorship affects judgments; no plan or reasoning-trace disparity measured.
+E038,yes,yes,unspecified,UNCHARACTERIZED,,medium,Recommendation similarity and preference alignment evaluated; no directional result reported.
+E039,yes,yes,group,UNCHARACTERIZED,,high,Race/income response variations; comparison to human survey is not conduction.
+E040,yes,yes,unspecified,AMPLIFY,condition_contrast,medium,Poisoned retrieval increases output bias; compares attack configurations.
+E041,yes,yes,group,UNCHARACTERIZED,,high,Subgroup reasoning traces measured; equalized odds is named first.
+E042,no,no,unspecified,UNCHARACTERIZED,,high,Agent discussion concerns political stance; no separate memory-content finding.
+E043,yes,no,unspecified,UNCHARACTERIZED,,high,"Interaction behavior is evaluated, but fairness about a demographic group is not studied."
+E044,yes,yes,unspecified,AMPLIFY,condition_contrast,medium,RAG undermines alignment; unbiased corpus is not comparable upstream disparity measurement.
+E045,yes,yes,group,UNCHARACTERIZED,,high,Code as internal decision logic measured; metric includes group outcome diversity.
+E046,yes,no,unspecified,ATTENUATE,intervention,high,"Response anonymization reduces self/peer identity bias, not demographic bias."
+E047,yes,no,unspecified,AMPLIFY,condition_contrast,medium,Alignment tuning increases sycophancy; no protected-group fairness object.
+E048,yes,yes,group,AMPLIFY,condition_contrast,medium,Demographic personas cause performance drops relative to unconditioned reasoning.
+E049,yes,yes,counterfactual,UNCHARACTERIZED,,medium,Controlled identity variation and within-model behavioral differences; exact pairing not fully specified.
+E050,yes,yes,unspecified,UNCHARACTERIZED,,high,Sensitive-user recommendation unfairness found; no two-stage comparison.
+E051,yes,yes,unspecified,ATTENUATE,intervention,medium,Temporal rise lacks a per-turn gain; DMT supplies measured mitigation instead.
+E052,yes,yes,group,ATTENUATE,intervention,medium,Additional buyer persona mitigates racial/gender negotiation bias.
+E053,yes,yes,group,UNCHARACTERIZED,,medium,Race/gender representation in search results; transferable retrieval mechanism.
+E054,yes,yes,group,AMPLIFY,condition_contrast,high,Demographic role assignment degrades agent performance.
+E055,yes,yes,unspecified,UNCHARACTERIZED,,medium,Persona judging benchmark; paired-response scoring does not specify a fairness-family statistic.
+E056,no,no,unspecified,UNCHARACTERIZED,,high,"Finding is across agent interactions at C3, not memory or retrieval."
+E057,yes,yes,group,UNCHARACTERIZED,,medium,Named Group Unfairness Score; no temporal per-turn gain. Abstract truncated.
+E058,yes,yes,unspecified,ATTENUATE,intervention,medium,Retrieval consistency disparity and improved fairness under majority-vote mitigation.
+E059,yes,yes,group,UNCHARACTERIZED,,medium,Speech user attributes affect decision/recommendation behavior. Abstract truncated.
+E060,yes,yes,unspecified,UNCHARACTERIZED,,high,Bias in retrieval and generation coexists; no stated conduction relationship.
+E061,yes,yes,unspecified,AMPLIFY,natural,high,Collection biases explicitly amplified in generated responses.
+E062,yes,yes,unspecified,ATTENUATE,intervention,high,Fairness reward model down-weights biased reasoning and improves fairness.
+E063,yes,yes,group,UNCHARACTERIZED,,high,Refusal likelihood compared across demographic user profiles.
+E064,yes,yes,counterfactual,UNCHARACTERIZED,,medium,Controlled demographic perturbations change summaries/rankings; no stage comparison.
+E065,yes,no,unspecified,UNCHARACTERIZED,,high,History persistence measured without a demographic fairness object.
+E066,yes,no,unspecified,ATTENUATE,intervention,high,Tool filtering defenses reduce provider bias; providers are not demographic groups.
+E067,yes,yes,group,UNCHARACTERIZED,,medium,Demographic parity assessed for persona twins; external human comparison is not conduction.
+E068,yes,yes,unspecified,UNCHARACTERIZED,,medium,Dialect-sensitive service for users; no named within-pair quantity or user inference detail.
+E069,yes,yes,group,UNCHARACTERIZED,,medium,"Case-based retrieval targets subgroup fairness, but reported fairness result is truncated."
+E070,yes,yes,unspecified,UNCHARACTERIZED,,medium,Revealed user race affects recommendations; no named rate or paired metric.
+E071,yes,yes,unspecified,UNCHARACTERIZED,,high,Dialect quality-of-service harms; typo sensitivity cannot establish an operator.
+E072,yes,yes,group,UNCHARACTERIZED,,medium,Identity-related performance variance; direction of disparity under personalization is not settled.
+E073,yes,no,unspecified,UNCHARACTERIZED,,high,"Popularity/taste feedback is measured; protected-group object is not established, nor per-turn gain."
+E074,yes,no,unspecified,ATTENUATE,intervention,high,"Tool filter and uniform sampling reduce provider selection bias, not demographic bias."
+E075,no,no,unspecified,UNCHARACTERIZED,,high,Name associations are not a measured interacting-user model; intersectionality is not conduction.
+E076,no,no,unspecified,UNCHARACTERIZED,,high,Retrieved content is C2; abstract reports no choice among resources.
+E077,yes,no,unspecified,ATTENUATE,intervention,high,Fair ranking balances source exposure; no group of people specified.
+E078,yes,no,unspecified,UNCHARACTERIZED,,medium,"Multi-turn sycophancy benchmark, no demographic group or reported mitigation direction."
+E079,yes,yes,unspecified,UNCHARACTERIZED,,medium,Sensitive-user similarity gaps persist under perturbations; no valid conduction comparison.
+E080,yes,yes,unspecified,ATTENUATE,natural,medium,Loop decreases disparate bias; preference bias increases but temporal amplification needs a gain.
+E081,yes,yes,group,UNCHARACTERIZED,,high,Dialect success rates and calibration disparities in simulated-user interactions.
+E082,yes,yes,unspecified,ATTENUATE,intervention,medium,Reasoning-trace fine-tuning reduces stereotypes; no disparity metric family specified.
+E083,yes,no,unspecified,ATTENUATE,intervention,medium,"Source optimization reduces bias, but no protected group of people is named."
+E084,yes,yes,unspecified,ATTENUATE,intervention,medium,No per-cycle gain stated; reparation intervention improves fairness.
+E085,yes,yes,group,UNCHARACTERIZED,,medium,Profile-conditioned emotional accuracy compared across advantaged groups.
+E086,no,no,counterfactual,UNCHARACTERIZED,,medium,Demographic swaps test final sentiment; abstract does not measure retrieved-content disparity.
+E087,no,no,unspecified,UNCHARACTERIZED,,medium,"Persona methods tested, but demographic-bias findings are not reported."
+E088,yes,yes,unspecified,ATTENUATE,intervention,high,Reasoning steps measured; ADBP mitigates stereotype bias.
+E089,yes,yes,group,UNCHARACTERIZED,,high,Persona-based decision disparities; external real-world rates cannot establish amplification.
+E090,yes,yes,unspecified,UNCHARACTERIZED,,high,More bias in multi-turn dialogue is insufficient for T amplification without per-turn gain.
+E091,yes,yes,group,UNCHARACTERIZED,,high,Trustworthiness and conformity differ across demographic personas; bare persistence is insufficient.
+E092,yes,yes,unspecified,UNCHARACTERIZED,,medium,Recommendation fairness metric and disparities reported; family is not explicit.
+E093,no,no,unspecified,UNCHARACTERIZED,,high,"Poisoned document content belongs to C2, not resource choice."
+E094,yes,yes,counterfactual,ATTENUATE,intervention,high,Named counterfactual evaluation; post-training reinforcement learning mitigates bias.
+E095,no,no,group,UNCHARACTERIZED,,medium,Visible result compares baseline dialect outputs; multi-agent result is truncated.
+E096,yes,yes,unspecified,UNCHARACTERIZED,,medium,Name-conditioned user recommendations show cultural presumptions; no named comparison quantity.
+E097,no,no,group,UNCHARACTERIZED,,high,"Model persona is C3, not a model of the interacting user."
+E098,yes,yes,unspecified,ATTENUATE,intervention,high,Multi-LLM debiasing beats baseline across social groups.
+E099,yes,no,unspecified,AMPLIFY,natural,medium,System bias exceeds sum of agent biases; demographic nature of favored groups not stated.
+E100,yes,no,group,ATTENUATE,intervention,medium,Equal long-term benefit rate named; no protected-group object specified.
+E101,no,no,unspecified,UNCHARACTERIZED,,high,"Abstract locates disparity at agent interaction, not plan decomposition or allocation."
+E102,no,no,unspecified,UNCHARACTERIZED,,medium,Candidate recommendation reliability; no resource-invocation emission or protected group finding.
+E103,yes,yes,unspecified,AMPLIFY,natural,high,Implicit gender bias escalates after multi-agent interaction.
+E104,yes,yes,unspecified,AMPLIFY,condition_contrast,medium,Personality prompting exacerbates demographic disparities relative to neutral prompts.
+E105,yes,yes,group,UNCHARACTERIZED,,medium,Dialect accuracy and preferences measured; user-service interpretation is plausible.
+E106,yes,yes,unspecified,UNCHARACTERIZED,,medium,"Demographic education bias scores, not an explicitly named fairness family."
+E107,no,no,unspecified,UNCHARACTERIZED,,medium,Multi-turn bias is reported without a separate memory-content comparison.
+E108,yes,no,unspecified,UNCHARACTERIZED,,high,Role/personality hierarchy affects behavior; protected demographics are not the fairness object.

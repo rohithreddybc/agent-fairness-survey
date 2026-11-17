@@ -1,0 +1,730 @@
+{
+ "built": "2026-11-13",
+ "source": "article Table 6 (tab:mitigation-map) as of review round 10, plus the supplement's inventory tables and Round 11 additions; Round 13 adds hu2024free (published version) to rows 1 and 11",
+ "setting_codes": {
+  "A": "agentic_multistep",
+  "S": "single_decision",
+  "Q": "qa_generation",
+  "O": "other"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "row_id": "Model / input preprocessing: prompting",
+   "intervention_class": "Causal, instructed and reflective prompting; safe prompts in RAG (Round 13)",
+   "printed_density_round10": "Medium",
+   "members": [
+    {
+     "key": "li2024prompting",
+     "setting": "S",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "furniturewala2024thinking",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "bowen2024measuring",
+     "setting": "S",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "poulain2024bias",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "benkirane2024diagnose",
+     "setting": "Q",
+     "effect": "mixed",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "tamkin2023evaluating",
+     "setting": "S",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": ""
+    },
+    {
+     "key": "zhang2024causal",
+     "setting": "Q",
+     "effect": "not_reported",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "hu2024free",
+     "setting": "Q",
+     "effect": "partial",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl (Round 13, published version)",
+     "note": "safe prompts lower toxicity of RAG generations (Table 2; GPT-4o mini 0.062 to 0.034/0.049)"
+    }
+   ]
+  },
+  {
+   "row": 2,
+   "row_id": "Model / input preprocessing: examples",
+   "intervention_class": "Causal active learning",
+   "printed_density_round10": "Very low",
+   "members": [
+    {
+     "key": "du2024causal",
+     "setting": "Q",
+     "effect": "not_reported",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 3,
+   "row_id": "Model (parameters): RLHF",
+   "intervention_class": "Alignment / MaxMin-RLHF",
+   "printed_density_round10": "Very low",
+   "members": [
+    {
+     "key": "eloundou2025firstperson",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": true,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": ""
+    },
+    {
+     "key": "ouyang2022training",
+     "setting": "Q",
+     "effect": "not_reported",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "chakraborty2024maxmin",
+     "setting": "O",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "xiao2024algorithmic",
+     "setting": "O",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 4,
+   "row_id": "Model (parameters): DPO, unlearning",
+   "intervention_class": "BiasDPO; fairness-aware concept unlearning; influence-based sample unlearning (Round 11)",
+   "printed_density_round10": "Medium",
+   "members": [
+    {
+     "key": "allam2024biasdpo",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "arzaghi2025intrinsic",
+     "setting": "S",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "li2026towards",
+     "setting": "S",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "Round 11",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "row_id": "Model (parameters): CoT + SFT",
+   "intervention_class": "Reasoning-guided fine-tuning",
+   "printed_density_round10": "Low",
+   "members": [
+    {
+     "key": "kabra2025reasoning",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "row_id": "Model (parameters): constitutional",
+   "intervention_class": "Constitutional / Collective AI",
+   "printed_density_round10": "Low",
+   "members": [
+    {
+     "key": "huang2024collective",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "bai2022constitutional",
+     "setting": "Q",
+     "effect": "not_reported",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 7,
+   "row_id": "Model (hidden states)",
+   "intervention_class": "Activation steering (FairSteer)",
+   "printed_density_round10": "Low",
+   "members": [
+    {
+     "key": "li2025fairsteer",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "row_id": "Every output boundary",
+   "intervention_class": "Output guardrails",
+   "printed_density_round10": "Very low",
+   "members": [
+    {
+     "key": "dong2024building",
+     "setting": "O",
+     "effect": "not_reported",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "row_id": "Terminal decision",
+   "intervention_class": "Structured decomposition",
+   "printed_density_round10": "Low",
+   "members": [
+    {
+     "key": "basu2026names",
+     "setting": "S",
+     "effect": "mixed",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 10,
+   "row_id": "Tool/API selection",
+   "intervention_class": "Bias-aware retrieval agent",
+   "printed_density_round10": "Very low",
+   "members": [
+    {
+     "key": "singh2025bias",
+     "setting": "O",
+     "effect": "not_reported",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "singh2025biasb",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "row_id": "Memory and retrieval: embedder, order",
+   "intervention_class": "Fair RAG: embedder control, document order; retrieved-content moderation and summarization (Round 13)",
+   "printed_density_round10": "Medium",
+   "members": [
+    {
+     "key": "kim2025mitigating",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "wu2024rag",
+     "setting": "Q",
+     "effect": "partial",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "kim2024fair",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "hu2024free",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl (Round 13, published version)",
+     "note": "moderation filters of the external data (partial) and a summarizer of retrieved documents (reduces most; below the non-RAG level in Table 12); reranker, sparse retrieval and query rewriting little or no effect"
+    }
+   ]
+  },
+  {
+   "row": 12,
+   "row_id": "Memory and retrieval: long-term memory (write-time)",
+   "intervention_class": "Write-time fairness tagging; gender-cue scrubbing (Round 11)",
+   "printed_density_round10": "Medium",
+   "members": [
+    {
+     "key": "ma2026implicit",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": "full text: Dynamic Memory Tagging reduces drift (72.6% success, 40.6% mean impact); the abstract-level code was mixed"
+    },
+    {
+     "key": "gharat2026personalization",
+     "setting": "A",
+     "effect": "partial",
+     "transferred": false,
+     "precursor": false,
+     "source": "Round 11",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "row_id": "Memory and retrieval: retrieval workflow",
+   "intervention_class": "Agentic retrieval, case prompts, voting",
+   "printed_density_round10": "High",
+   "members": [
+    {
+     "key": "ji2025bias",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": "Round 11 setting rule: medical RAG with fixed retrieval, filtering and majority vote over sampled answers (was A)"
+    },
+    {
+     "key": "xing2026first",
+     "setting": "A",
+     "effect": "partial",
+     "transferred": false,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": "full text Sec. 4.2.3: a search agent with a web-search tool and a RAG agent (agentic)"
+    },
+    {
+     "key": "zhang2026improving",
+     "setting": "S",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": "Round 11 setting rule: retrieved similar cases in one prompt, one prediction per patient (was A)"
+    }
+   ]
+  },
+  {
+   "row": 14,
+   "row_id": "Multi-agent delegation: ensemble",
+   "intervention_class": "Debiasing ensemble of LLMs",
+   "printed_density_round10": "Medium",
+   "members": [
+    {
+     "key": "owens2024multi",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "xu2024mitigating",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "row_id": "Multi-agent delegation: agent identity",
+   "intervention_class": "Authorship-identity anonymization",
+   "printed_density_round10": "Very low",
+   "members": [
+    {
+     "key": "choi2025identity",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": true,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "row_id": "Multi-agent delegation: debate",
+   "intervention_class": "Debiasing by cultural debate",
+   "printed_density_round10": "Medium",
+   "members": [
+    {
+     "key": "ki2025multiple",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 17,
+   "row_id": "Multi-agent delegation: interaction history",
+   "intervention_class": "Pipeline detecting implicit bias",
+   "printed_density_round10": "Medium",
+   "members": [
+    {
+     "key": "borah2024implicit",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 18,
+   "row_id": "Multi-agent delegation: agent roles",
+   "intervention_class": "Critic, monitor, persona agents; arbitration; injection defenses; dialect-normalizing agent (Round 11)",
+   "printed_density_round10": "High",
+   "members": [
+    {
+     "key": "rabbi2026social",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": ""
+    },
+    {
+     "key": "huang2024mitigating",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": ""
+    },
+    {
+     "key": "ullasci2026analysis",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": ""
+    },
+    {
+     "key": "khaki2026evaluating",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": ""
+    },
+    {
+     "key": "chaki2026beyond",
+     "setting": "A",
+     "effect": "partial",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "zhang2025game",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": ""
+    },
+    {
+     "key": "wu2026examining",
+     "setting": "A",
+     "effect": "partial",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "nguyen2025social",
+     "setting": "A",
+     "effect": "partial",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "wan2026insideout",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": true,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": ""
+    },
+    {
+     "key": "mao2026llm",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": true,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": ""
+    },
+    {
+     "key": "klisura2025multi",
+     "setting": "A",
+     "effect": "partial",
+     "transferred": false,
+     "precursor": false,
+     "source": "Round 11",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "row_id": "Planning/decomposition: chain reweighting",
+   "intervention_class": "Fairness reward model",
+   "printed_density_round10": "Low",
+   "members": [
+    {
+     "key": "hall2025guiding",
+     "setting": "S",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 20,
+   "row_id": "Planning/decomposition: reasoning trace",
+   "intervention_class": "Reasoning-guided SFT; answer tracking across steps",
+   "printed_density_round10": "Medium",
+   "members": [
+    {
+     "key": "kabra2025reasoning",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "wu2025reasoning",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "row_id": "Planning/decomposition: sequential allocation",
+   "intervention_class": "Exploration incentive",
+   "printed_density_round10": "Medium",
+   "members": [
+    {
+     "key": "wu2025novel",
+     "setting": "A",
+     "effect": "reduces",
+     "transferred": true,
+     "precursor": false,
+     "source": "supplement Table S-ext-inventory (single pass)",
+     "note": "Round 11 full text: the groups are artificial (Tufa, Aima, Reku, Weki), so the setting is non-demographic and the study is transferred evidence (B4 derived marker)"
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "row_id": "Tool and API selection: AMPLIFY",
+   "intervention_class": "(None mapped)",
+   "printed_density_round10": "Empty",
+   "members": []
+  },
+  {
+   "row": 23,
+   "row_id": "Tool and API selection: GENERATE",
+   "intervention_class": "(None mapped)",
+   "printed_density_round10": "Empty",
+   "members": []
+  },
+  {
+   "row": 24,
+   "row_id": "Memory and retrieval: poisoning",
+   "intervention_class": "Dual-stage poisoning defense",
+   "printed_density_round10": "Low",
+   "members": [
+    {
+     "key": "wang2025bias",
+     "setting": "Q",
+     "effect": "reduces",
+     "transferred": false,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "row": 25,
+   "row_id": "User modeling/personalization",
+   "intervention_class": "(None mapped at locus)",
+   "printed_density_round10": "Empty",
+   "members": []
+  },
+  {
+   "row": 26,
+   "row_id": "Feedback loop of long-horizon drift",
+   "intervention_class": "Reparative data curation; long-term fairness constraints",
+   "printed_density_round10": "Very low",
+   "members": [
+    {
+     "key": "wyllie2024fairness",
+     "setting": "O",
+     "effect": "reduces",
+     "transferred": true,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "xu2024adapting",
+     "setting": "O",
+     "effect": "reduces",
+     "transferred": true,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    },
+    {
+     "key": "hu2022achieving",
+     "setting": "O",
+     "effect": "reduces",
+     "transferred": true,
+     "precursor": false,
+     "source": "mitig_final.jsonl",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

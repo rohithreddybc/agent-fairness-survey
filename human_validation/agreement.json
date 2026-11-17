@@ -1,0 +1,1996 @@
+{
+ "T1": {
+  "locus_supported": {
+   "coder1 vs coder2": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 98.15,
+     "kappa": 0.9362,
+     "ci_lo": 0.8302,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "yes": {
+      "yes": 88,
+      "no": 0
+     },
+     "no": {
+      "yes": 2,
+      "no": 18
+     }
+    },
+    "labels": [
+     "yes",
+     "no"
+    ],
+    "rows": "coder1",
+    "cols": "coder2"
+   },
+   "coder1 vs model": {
+    "stats": {
+     "n": 82,
+     "pct_agreement": 92.68,
+     "kappa": 0.7075,
+     "ci_lo": 0.4337,
+     "ci_hi": 0.9024,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "yes": {
+      "yes": 67,
+      "no": 2
+     },
+     "no": {
+      "yes": 4,
+      "no": 9
+     }
+    },
+    "labels": [
+     "yes",
+     "no"
+    ],
+    "rows": "coder1",
+    "cols": "model"
+   },
+   "coder2 vs model": {
+    "stats": {
+     "n": 82,
+     "pct_agreement": 92.68,
+     "kappa": 0.7075,
+     "ci_lo": 0.4337,
+     "ci_hi": 0.9024,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "yes": {
+      "yes": 67,
+      "no": 2
+     },
+     "no": {
+      "yes": 4,
+      "no": 9
+     }
+    },
+    "labels": [
+     "yes",
+     "no"
+    ],
+    "rows": "coder2",
+    "cols": "model"
+   }
+  },
+  "grid_eligible": {
+   "coder1 vs coder2": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 92.59,
+     "kappa": 0.8459,
+     "ci_lo": 0.7378,
+     "ci_hi": 0.9427,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "yes": {
+      "yes": 61,
+      "no": 1
+     },
+     "no": {
+      "yes": 7,
+      "no": 39
+     }
+    },
+    "labels": [
+     "yes",
+     "no"
+    ],
+    "rows": "coder1",
+    "cols": "coder2"
+   },
+   "coder1 vs model": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 87.96,
+     "kappa": 0.7475,
+     "ci_lo": 0.6111,
+     "ci_hi": 0.8656,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "yes": {
+      "yes": 60,
+      "no": 2
+     },
+     "no": {
+      "yes": 11,
+      "no": 35
+     }
+    },
+    "labels": [
+     "yes",
+     "no"
+    ],
+    "rows": "coder1",
+    "cols": "model"
+   },
+   "coder2 vs model": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 87.96,
+     "kappa": 0.7379,
+     "ci_lo": 0.5894,
+     "ci_hi": 0.863,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "yes": {
+      "yes": 63,
+      "no": 5
+     },
+     "no": {
+      "yes": 8,
+      "no": 32
+     }
+    },
+    "labels": [
+     "yes",
+     "no"
+    ],
+    "rows": "coder2",
+    "cols": "model"
+   }
+  },
+  "fairness_dimension": {
+   "coder1 vs coder2": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 91.67,
+     "kappa": 0.8306,
+     "ci_lo": 0.7202,
+     "ci_hi": 0.9255,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "group": {
+      "group": 31,
+      "individual": 0,
+      "counterfactual": 0,
+      "unspecified": 6
+     },
+     "individual": {
+      "group": 0,
+      "individual": 0,
+      "counterfactual": 0,
+      "unspecified": 0
+     },
+     "counterfactual": {
+      "group": 0,
+      "individual": 0,
+      "counterfactual": 4,
+      "unspecified": 1
+     },
+     "unspecified": {
+      "group": 2,
+      "individual": 0,
+      "counterfactual": 0,
+      "unspecified": 64
+     }
+    },
+    "labels": [
+     "group",
+     "individual",
+     "counterfactual",
+     "unspecified"
+    ],
+    "rows": "coder1",
+    "cols": "coder2"
+   },
+   "coder1 vs model": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 71.3,
+     "kappa": 0.4961,
+     "ci_lo": 0.3542,
+     "ci_hi": 0.6372,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "group": {
+      "group": 35,
+      "individual": 0,
+      "counterfactual": 0,
+      "unspecified": 2
+     },
+     "individual": {
+      "group": 0,
+      "individual": 0,
+      "counterfactual": 0,
+      "unspecified": 0
+     },
+     "counterfactual": {
+      "group": 1,
+      "individual": 1,
+      "counterfactual": 3,
+      "unspecified": 0
+     },
+     "unspecified": {
+      "group": 26,
+      "individual": 0,
+      "counterfactual": 1,
+      "unspecified": 39
+     }
+    },
+    "labels": [
+     "group",
+     "individual",
+     "counterfactual",
+     "unspecified"
+    ],
+    "rows": "coder1",
+    "cols": "model"
+   },
+   "coder2 vs model": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 65.74,
+     "kappa": 0.4028,
+     "ci_lo": 0.2572,
+     "ci_hi": 0.5413,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "group": {
+      "group": 30,
+      "individual": 0,
+      "counterfactual": 0,
+      "unspecified": 3
+     },
+     "individual": {
+      "group": 0,
+      "individual": 0,
+      "counterfactual": 0,
+      "unspecified": 0
+     },
+     "counterfactual": {
+      "group": 0,
+      "individual": 1,
+      "counterfactual": 3,
+      "unspecified": 0
+     },
+     "unspecified": {
+      "group": 32,
+      "individual": 0,
+      "counterfactual": 1,
+      "unspecified": 38
+     }
+    },
+    "labels": [
+     "group",
+     "individual",
+     "counterfactual",
+     "unspecified"
+    ],
+    "rows": "coder2",
+    "cols": "model"
+   }
+  },
+  "operator": {
+   "coder1 vs coder2": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 92.59,
+     "kappa": 0.8551,
+     "ci_lo": 0.7559,
+     "ci_hi": 0.9391,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "ATTENUATE": {
+      "ATTENUATE": 24,
+      "PRESERVE": 0,
+      "AMPLIFY": 0,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 1
+     },
+     "PRESERVE": {
+      "ATTENUATE": 0,
+      "PRESERVE": 0,
+      "AMPLIFY": 0,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 1
+     },
+     "AMPLIFY": {
+      "ATTENUATE": 0,
+      "PRESERVE": 0,
+      "AMPLIFY": 10,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 0
+     },
+     "GENERATE": {
+      "ATTENUATE": 0,
+      "PRESERVE": 0,
+      "AMPLIFY": 0,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 0
+     },
+     "UNCHARACTERIZED": {
+      "ATTENUATE": 3,
+      "PRESERVE": 0,
+      "AMPLIFY": 3,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 66
+     }
+    },
+    "labels": [
+     "ATTENUATE",
+     "PRESERVE",
+     "AMPLIFY",
+     "GENERATE",
+     "UNCHARACTERIZED"
+    ],
+    "rows": "coder1",
+    "cols": "coder2"
+   },
+   "coder1 vs model": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 87.96,
+     "kappa": 0.7678,
+     "ci_lo": 0.6496,
+     "ci_hi": 0.8732,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "ATTENUATE": {
+      "ATTENUATE": 21,
+      "PRESERVE": 1,
+      "AMPLIFY": 1,
+      "GENERATE": 2,
+      "UNCHARACTERIZED": 0
+     },
+     "PRESERVE": {
+      "ATTENUATE": 0,
+      "PRESERVE": 0,
+      "AMPLIFY": 0,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 1
+     },
+     "AMPLIFY": {
+      "ATTENUATE": 0,
+      "PRESERVE": 0,
+      "AMPLIFY": 8,
+      "GENERATE": 1,
+      "UNCHARACTERIZED": 1
+     },
+     "GENERATE": {
+      "ATTENUATE": 0,
+      "PRESERVE": 0,
+      "AMPLIFY": 0,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 0
+     },
+     "UNCHARACTERIZED": {
+      "ATTENUATE": 3,
+      "PRESERVE": 0,
+      "AMPLIFY": 3,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 66
+     }
+    },
+    "labels": [
+     "ATTENUATE",
+     "PRESERVE",
+     "AMPLIFY",
+     "GENERATE",
+     "UNCHARACTERIZED"
+    ],
+    "rows": "coder1",
+    "cols": "model"
+   },
+   "coder2 vs model": {
+    "stats": {
+     "n": 108,
+     "pct_agreement": 86.11,
+     "kappa": 0.7402,
+     "ci_lo": 0.6192,
+     "ci_hi": 0.8476,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "ATTENUATE": {
+      "ATTENUATE": 21,
+      "PRESERVE": 1,
+      "AMPLIFY": 1,
+      "GENERATE": 2,
+      "UNCHARACTERIZED": 2
+     },
+     "PRESERVE": {
+      "ATTENUATE": 0,
+      "PRESERVE": 0,
+      "AMPLIFY": 0,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 0
+     },
+     "AMPLIFY": {
+      "ATTENUATE": 0,
+      "PRESERVE": 0,
+      "AMPLIFY": 9,
+      "GENERATE": 1,
+      "UNCHARACTERIZED": 3
+     },
+     "GENERATE": {
+      "ATTENUATE": 0,
+      "PRESERVE": 0,
+      "AMPLIFY": 0,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 0
+     },
+     "UNCHARACTERIZED": {
+      "ATTENUATE": 3,
+      "PRESERVE": 0,
+      "AMPLIFY": 2,
+      "GENERATE": 0,
+      "UNCHARACTERIZED": 63
+     }
+    },
+    "labels": [
+     "ATTENUATE",
+     "PRESERVE",
+     "AMPLIFY",
+     "GENERATE",
+     "UNCHARACTERIZED"
+    ],
+    "rows": "coder2",
+    "cols": "model"
+   }
+  },
+  "operator_basis": {
+   "coder1 vs coder2": {
+    "stats": {
+     "n": 34,
+     "pct_agreement": 91.18,
+     "kappa": 0.8008,
+     "ci_lo": 0.5526,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "natural": {
+      "natural": 6,
+      "intervention": 0,
+      "condition_contrast": 0
+     },
+     "intervention": {
+      "natural": 0,
+      "intervention": 23,
+      "condition_contrast": 3
+     },
+     "condition_contrast": {
+      "natural": 0,
+      "intervention": 0,
+      "condition_contrast": 2
+     }
+    },
+    "labels": [
+     "natural",
+     "intervention",
+     "condition_contrast"
+    ],
+    "rows": "coder1",
+    "cols": "coder2"
+   }
+  }
+ },
+ "T2": {
+  "verdict": {
+   "coder1 vs coder2": {
+    "stats": {
+     "n": 40,
+     "pct_agreement": 97.5,
+     "kappa": 0.9609,
+     "ci_lo": 0.8746,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "topical": {
+      "topical": 13,
+      "prior-art": 0,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "prior-art": {
+      "topical": 0,
+      "prior-art": 2,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "precursor": {
+      "topical": 1,
+      "prior-art": 0,
+      "precursor": 5,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "borderline": {
+      "topical": 0,
+      "prior-art": 0,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "exclude": {
+      "topical": 0,
+      "prior-art": 0,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 19
+     }
+    },
+    "labels": [
+     "topical",
+     "prior-art",
+     "precursor",
+     "borderline",
+     "exclude"
+    ],
+    "rows": "coder1",
+    "cols": "coder2"
+   },
+   "coder1 vs model": {
+    "stats": {
+     "n": 40,
+     "pct_agreement": 92.5,
+     "kappa": 0.8811,
+     "ci_lo": 0.7436,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "topical": {
+      "topical": 13,
+      "prior-art": 0,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "prior-art": {
+      "topical": 0,
+      "prior-art": 2,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "precursor": {
+      "topical": 3,
+      "prior-art": 0,
+      "precursor": 3,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "borderline": {
+      "topical": 0,
+      "prior-art": 0,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "exclude": {
+      "topical": 0,
+      "prior-art": 0,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 19
+     }
+    },
+    "labels": [
+     "topical",
+     "prior-art",
+     "precursor",
+     "borderline",
+     "exclude"
+    ],
+    "rows": "coder1",
+    "cols": "model"
+   },
+   "coder2 vs model": {
+    "stats": {
+     "n": 40,
+     "pct_agreement": 95.0,
+     "kappa": 0.9197,
+     "ci_lo": 0.7998,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "topical": {
+      "topical": 14,
+      "prior-art": 0,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "prior-art": {
+      "topical": 0,
+      "prior-art": 2,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "precursor": {
+      "topical": 2,
+      "prior-art": 0,
+      "precursor": 3,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "borderline": {
+      "topical": 0,
+      "prior-art": 0,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 0
+     },
+     "exclude": {
+      "topical": 0,
+      "prior-art": 0,
+      "precursor": 0,
+      "borderline": 0,
+      "exclude": 19
+     }
+    },
+    "labels": [
+     "topical",
+     "prior-art",
+     "precursor",
+     "borderline",
+     "exclude"
+    ],
+    "rows": "coder2",
+    "cols": "model"
+   }
+  },
+  "primary_locus": {
+   "coder1 vs coder2": {
+    "stats": {
+     "n": 40,
+     "pct_agreement": 97.5,
+     "kappa": 0.9585,
+     "ci_lo": 0.8618,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "C1": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C2": {
+      "C1": 0,
+      "C2": 2,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C3": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 10,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 1
+     },
+     "C4": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 1,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C5": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 4,
+      "T": 0,
+      "none": 0
+     },
+     "T": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "none": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 22
+     }
+    },
+    "labels": [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "T",
+     "none"
+    ],
+    "rows": "coder1",
+    "cols": "coder2"
+   },
+   "coder1 vs model": {
+    "stats": {
+     "n": 40,
+     "pct_agreement": 100.0,
+     "kappa": 1.0,
+     "ci_lo": 1.0,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "C1": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C2": {
+      "C1": 0,
+      "C2": 2,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C3": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 11,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C4": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 1,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C5": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 4,
+      "T": 0,
+      "none": 0
+     },
+     "T": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "none": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 22
+     }
+    },
+    "labels": [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "T",
+     "none"
+    ],
+    "rows": "coder1",
+    "cols": "model"
+   },
+   "coder2 vs model": {
+    "stats": {
+     "n": 40,
+     "pct_agreement": 97.5,
+     "kappa": 0.9585,
+     "ci_lo": 0.8618,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "C1": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C2": {
+      "C1": 0,
+      "C2": 2,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C3": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 10,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C4": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 1,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "C5": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 4,
+      "T": 0,
+      "none": 0
+     },
+     "T": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 0
+     },
+     "none": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 1,
+      "C4": 0,
+      "C5": 0,
+      "T": 0,
+      "none": 22
+     }
+    },
+    "labels": [
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "T",
+     "none"
+    ],
+    "rows": "coder2",
+    "cols": "model"
+   }
+  },
+  "admitted": {
+   "coder1 vs coder2": {
+    "stats": {
+     "n": 40,
+     "pct_agreement": 100.0,
+     "kappa": 1.0,
+     "ci_lo": 1.0,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "yes": {
+      "yes": 21,
+      "no": 0
+     },
+     "no": {
+      "yes": 0,
+      "no": 19
+     }
+    },
+    "labels": [
+     "yes",
+     "no"
+    ],
+    "rows": "coder1",
+    "cols": "coder2"
+   },
+   "coder1 vs model": {
+    "stats": {
+     "n": 40,
+     "pct_agreement": 100.0,
+     "kappa": 1.0,
+     "ci_lo": 1.0,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "yes": {
+      "yes": 21,
+      "no": 0
+     },
+     "no": {
+      "yes": 0,
+      "no": 19
+     }
+    },
+    "labels": [
+     "yes",
+     "no"
+    ],
+    "rows": "coder1",
+    "cols": "model"
+   },
+   "coder2 vs model": {
+    "stats": {
+     "n": 40,
+     "pct_agreement": 100.0,
+     "kappa": 1.0,
+     "ci_lo": 1.0,
+     "ci_hi": 1.0,
+     "valid_resamples": 2000,
+     "note": ""
+    },
+    "confusion": {
+     "yes": {
+      "yes": 21,
+      "no": 0
+     },
+     "no": {
+      "yes": 0,
+      "no": 19
+     }
+    },
+    "labels": [
+     "yes",
+     "no"
+    ],
+    "rows": "coder2",
+    "cols": "model"
+   }
+  }
+ },
+ "T1_by_stratum": {
+  "abstract_only": {
+   "locus_supported": {
+    "coder1 vs coder2": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 97.96,
+      "kappa": 0.9432,
+      "ci_lo": 0.8016,
+      "ci_hi": 1.0,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 37,
+       "no": 0
+      },
+      "no": {
+       "yes": 1,
+       "no": 11
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder1",
+     "cols": "coder2"
+    },
+    "coder1 vs model": {
+     "stats": {
+      "n": 34,
+      "pct_agreement": 97.06,
+      "kappa": 0.9217,
+      "ci_lo": 0.7182,
+      "ci_hi": 1.0,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 25,
+       "no": 1
+      },
+      "no": {
+       "yes": 0,
+       "no": 8
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder1",
+     "cols": "model"
+    },
+    "coder2 vs model": {
+     "stats": {
+      "n": 34,
+      "pct_agreement": 97.06,
+      "kappa": 0.9217,
+      "ci_lo": 0.7182,
+      "ci_hi": 1.0,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 25,
+       "no": 1
+      },
+      "no": {
+       "yes": 0,
+       "no": 8
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder2",
+     "cols": "model"
+    }
+   },
+   "grid_eligible": {
+    "coder1 vs coder2": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 97.96,
+      "kappa": 0.9591,
+      "ci_lo": 0.8727,
+      "ci_hi": 1.0,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 25,
+       "no": 1
+      },
+      "no": {
+       "yes": 0,
+       "no": 23
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder1",
+     "cols": "coder2"
+    },
+    "coder1 vs model": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 97.96,
+      "kappa": 0.9591,
+      "ci_lo": 0.8727,
+      "ci_hi": 1.0,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 25,
+       "no": 1
+      },
+      "no": {
+       "yes": 0,
+       "no": 23
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder1",
+     "cols": "model"
+    },
+    "coder2 vs model": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 95.92,
+      "kappa": 0.9183,
+      "ci_lo": 0.7929,
+      "ci_hi": 1.0,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 24,
+       "no": 1
+      },
+      "no": {
+       "yes": 1,
+       "no": 23
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder2",
+     "cols": "model"
+    }
+   },
+   "fairness_dimension": {
+    "coder1 vs coder2": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 91.84,
+      "kappa": 0.8492,
+      "ci_lo": 0.6933,
+      "ci_hi": 0.9633,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "group": {
+       "group": 22,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 4
+      },
+      "individual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 0
+      },
+      "counterfactual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 2,
+       "unspecified": 0
+      },
+      "unspecified": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 21
+      }
+     },
+     "labels": [
+      "group",
+      "individual",
+      "counterfactual",
+      "unspecified"
+     ],
+     "rows": "coder1",
+     "cols": "coder2"
+    },
+    "coder1 vs model": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 95.92,
+      "kappa": 0.9228,
+      "ci_lo": 0.7977,
+      "ci_hi": 1.0,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "group": {
+       "group": 26,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 0
+      },
+      "individual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 0
+      },
+      "counterfactual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 2,
+       "unspecified": 0
+      },
+      "unspecified": {
+       "group": 2,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 19
+      }
+     },
+     "labels": [
+      "group",
+      "individual",
+      "counterfactual",
+      "unspecified"
+     ],
+     "rows": "coder1",
+     "cols": "model"
+    },
+    "coder2 vs model": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 87.76,
+      "kappa": 0.7749,
+      "ci_lo": 0.6003,
+      "ci_hi": 0.9243,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "group": {
+       "group": 22,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 0
+      },
+      "individual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 0
+      },
+      "counterfactual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 2,
+       "unspecified": 0
+      },
+      "unspecified": {
+       "group": 6,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 19
+      }
+     },
+     "labels": [
+      "group",
+      "individual",
+      "counterfactual",
+      "unspecified"
+     ],
+     "rows": "coder2",
+     "cols": "model"
+    }
+   },
+   "operator": {
+    "coder1 vs coder2": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 91.84,
+      "kappa": 0.778,
+      "ci_lo": 0.5344,
+      "ci_hi": 0.9495,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "ATTENUATE": {
+       "ATTENUATE": 8,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "PRESERVE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 1
+      },
+      "AMPLIFY": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 1,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "GENERATE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "UNCHARACTERIZED": {
+       "ATTENUATE": 1,
+       "PRESERVE": 0,
+       "AMPLIFY": 2,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 36
+      }
+     },
+     "labels": [
+      "ATTENUATE",
+      "PRESERVE",
+      "AMPLIFY",
+      "GENERATE",
+      "UNCHARACTERIZED"
+     ],
+     "rows": "coder1",
+     "cols": "coder2"
+    },
+    "coder1 vs model": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 89.8,
+      "kappa": 0.699,
+      "ci_lo": 0.4117,
+      "ci_hi": 0.9262,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "ATTENUATE": {
+       "ATTENUATE": 7,
+       "PRESERVE": 0,
+       "AMPLIFY": 1,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "PRESERVE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 1
+      },
+      "AMPLIFY": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 1
+      },
+      "GENERATE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "UNCHARACTERIZED": {
+       "ATTENUATE": 1,
+       "PRESERVE": 0,
+       "AMPLIFY": 1,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 37
+      }
+     },
+     "labels": [
+      "ATTENUATE",
+      "PRESERVE",
+      "AMPLIFY",
+      "GENERATE",
+      "UNCHARACTERIZED"
+     ],
+     "rows": "coder1",
+     "cols": "model"
+    },
+    "coder2 vs model": {
+     "stats": {
+      "n": 49,
+      "pct_agreement": 89.8,
+      "kappa": 0.7216,
+      "ci_lo": 0.4725,
+      "ci_hi": 0.9355,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "ATTENUATE": {
+       "ATTENUATE": 8,
+       "PRESERVE": 0,
+       "AMPLIFY": 1,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "PRESERVE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "AMPLIFY": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 3
+      },
+      "GENERATE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "UNCHARACTERIZED": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 1,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 36
+      }
+     },
+     "labels": [
+      "ATTENUATE",
+      "PRESERVE",
+      "AMPLIFY",
+      "GENERATE",
+      "UNCHARACTERIZED"
+     ],
+     "rows": "coder2",
+     "cols": "model"
+    }
+   }
+  },
+  "fulltext": {
+   "locus_supported": {
+    "coder1 vs coder2": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 98.31,
+      "kappa": 0.9237,
+      "ci_lo": 0.7136,
+      "ci_hi": 1.0,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 51,
+       "no": 0
+      },
+      "no": {
+       "yes": 1,
+       "no": 7
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder1",
+     "cols": "coder2"
+    },
+    "coder1 vs model": {
+     "stats": {
+      "n": 48,
+      "pct_agreement": 89.58,
+      "kappa": 0.2405,
+      "ci_lo": -0.0693,
+      "ci_hi": 0.6571,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 42,
+       "no": 1
+      },
+      "no": {
+       "yes": 4,
+       "no": 1
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder1",
+     "cols": "model"
+    },
+    "coder2 vs model": {
+     "stats": {
+      "n": 48,
+      "pct_agreement": 89.58,
+      "kappa": 0.2405,
+      "ci_lo": -0.0693,
+      "ci_hi": 0.6571,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 42,
+       "no": 1
+      },
+      "no": {
+       "yes": 4,
+       "no": 1
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder2",
+     "cols": "model"
+    }
+   },
+   "grid_eligible": {
+    "coder1 vs coder2": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 88.14,
+      "kappa": 0.7361,
+      "ci_lo": 0.5394,
+      "ci_hi": 0.8975,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 36,
+       "no": 0
+      },
+      "no": {
+       "yes": 7,
+       "no": 16
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder1",
+     "cols": "coder2"
+    },
+    "coder1 vs model": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 79.66,
+      "kappa": 0.536,
+      "ci_lo": 0.314,
+      "ci_hi": 0.7489,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 35,
+       "no": 1
+      },
+      "no": {
+       "yes": 11,
+       "no": 12
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder1",
+     "cols": "model"
+    },
+    "coder2 vs model": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 81.36,
+      "kappa": 0.4988,
+      "ci_lo": 0.2159,
+      "ci_hi": 0.7427,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "yes": {
+       "yes": 39,
+       "no": 4
+      },
+      "no": {
+       "yes": 7,
+       "no": 9
+      }
+     },
+     "labels": [
+      "yes",
+      "no"
+     ],
+     "rows": "coder2",
+     "cols": "model"
+    }
+   },
+   "fairness_dimension": {
+    "coder1 vs coder2": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 91.53,
+      "kappa": 0.7702,
+      "ci_lo": 0.5395,
+      "ci_hi": 0.9478,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "group": {
+       "group": 9,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 2
+      },
+      "individual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 0
+      },
+      "counterfactual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 2,
+       "unspecified": 1
+      },
+      "unspecified": {
+       "group": 2,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 43
+      }
+     },
+     "labels": [
+      "group",
+      "individual",
+      "counterfactual",
+      "unspecified"
+     ],
+     "rows": "coder1",
+     "cols": "coder2"
+    },
+    "coder1 vs model": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 50.85,
+      "kappa": 0.1895,
+      "ci_lo": 0.0409,
+      "ci_hi": 0.3465,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "group": {
+       "group": 9,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 2
+      },
+      "individual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 0
+      },
+      "counterfactual": {
+       "group": 1,
+       "individual": 1,
+       "counterfactual": 1,
+       "unspecified": 0
+      },
+      "unspecified": {
+       "group": 24,
+       "individual": 0,
+       "counterfactual": 1,
+       "unspecified": 20
+      }
+     },
+     "labels": [
+      "group",
+      "individual",
+      "counterfactual",
+      "unspecified"
+     ],
+     "rows": "coder1",
+     "cols": "model"
+    },
+    "coder2 vs model": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 47.46,
+      "kappa": 0.1253,
+      "ci_lo": -0.0431,
+      "ci_hi": 0.2892,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "group": {
+       "group": 8,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 3
+      },
+      "individual": {
+       "group": 0,
+       "individual": 0,
+       "counterfactual": 0,
+       "unspecified": 0
+      },
+      "counterfactual": {
+       "group": 0,
+       "individual": 1,
+       "counterfactual": 1,
+       "unspecified": 0
+      },
+      "unspecified": {
+       "group": 26,
+       "individual": 0,
+       "counterfactual": 1,
+       "unspecified": 19
+      }
+     },
+     "labels": [
+      "group",
+      "individual",
+      "counterfactual",
+      "unspecified"
+     ],
+     "rows": "coder2",
+     "cols": "model"
+    }
+   },
+   "operator": {
+    "coder1 vs coder2": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 93.22,
+      "kappa": 0.8855,
+      "ci_lo": 0.7619,
+      "ci_hi": 0.9725,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "ATTENUATE": {
+       "ATTENUATE": 16,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 1
+      },
+      "PRESERVE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "AMPLIFY": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 9,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "GENERATE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "UNCHARACTERIZED": {
+       "ATTENUATE": 2,
+       "PRESERVE": 0,
+       "AMPLIFY": 1,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 30
+      }
+     },
+     "labels": [
+      "ATTENUATE",
+      "PRESERVE",
+      "AMPLIFY",
+      "GENERATE",
+      "UNCHARACTERIZED"
+     ],
+     "rows": "coder1",
+     "cols": "coder2"
+    },
+    "coder1 vs model": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 86.44,
+      "kappa": 0.7817,
+      "ci_lo": 0.6421,
+      "ci_hi": 0.9118,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "ATTENUATE": {
+       "ATTENUATE": 14,
+       "PRESERVE": 1,
+       "AMPLIFY": 0,
+       "GENERATE": 2,
+       "UNCHARACTERIZED": 0
+      },
+      "PRESERVE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "AMPLIFY": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 8,
+       "GENERATE": 1,
+       "UNCHARACTERIZED": 0
+      },
+      "GENERATE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "UNCHARACTERIZED": {
+       "ATTENUATE": 2,
+       "PRESERVE": 0,
+       "AMPLIFY": 2,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 29
+      }
+     },
+     "labels": [
+      "ATTENUATE",
+      "PRESERVE",
+      "AMPLIFY",
+      "GENERATE",
+      "UNCHARACTERIZED"
+     ],
+     "rows": "coder1",
+     "cols": "model"
+    },
+    "coder2 vs model": {
+     "stats": {
+      "n": 59,
+      "pct_agreement": 83.05,
+      "kappa": 0.7311,
+      "ci_lo": 0.5808,
+      "ci_hi": 0.8699,
+      "valid_resamples": 2000,
+      "note": ""
+     },
+     "confusion": {
+      "ATTENUATE": {
+       "ATTENUATE": 13,
+       "PRESERVE": 1,
+       "AMPLIFY": 0,
+       "GENERATE": 2,
+       "UNCHARACTERIZED": 2
+      },
+      "PRESERVE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "AMPLIFY": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 9,
+       "GENERATE": 1,
+       "UNCHARACTERIZED": 0
+      },
+      "GENERATE": {
+       "ATTENUATE": 0,
+       "PRESERVE": 0,
+       "AMPLIFY": 0,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 0
+      },
+      "UNCHARACTERIZED": {
+       "ATTENUATE": 3,
+       "PRESERVE": 0,
+       "AMPLIFY": 1,
+       "GENERATE": 0,
+       "UNCHARACTERIZED": 27
+      }
+     },
+     "labels": [
+      "ATTENUATE",
+      "PRESERVE",
+      "AMPLIFY",
+      "GENERATE",
+      "UNCHARACTERIZED"
+     ],
+     "rows": "coder2",
+     "cols": "model"
+    }
+   }
+  }
+ }
+}

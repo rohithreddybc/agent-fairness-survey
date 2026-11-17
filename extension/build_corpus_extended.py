@@ -1,9 +1,12 @@
 """Write ../corpus/corpus_master_extended.json: the 202 original corpus records (unchanged apart from
 an added "extension": false and the metadata corrections in METADATA_FIXES) followed by the 41 papers
-admitted by the 2026-11 extension: 33 from screening round 1, 2 from round 3 and 2 from round 8
-(screen_final.jsonl, screen2_final.jsonl, screen4_final.jsonl), plus 4 admitted on re-screening under the
+admitted by the 2026-11 extension: 33 from screening round 1, 2 from round 3, 2 from round 8 and 2 from
+round 11 (screen_final.jsonl, screen2_final.jsonl, screen4_final.jsonl, screen11_final.jsonl; round 11
+re-adjudicated round-1 record 2601.17492 from its full text, and its screen11_final line supersedes the
+round-1 line), plus 4 admitted on re-screening under the
 eligibility amendment of 2026-11-10 (CODEBOOK.md Part F; eligibility_amended = true in screen_final.jsonl).
-The 4 carry no locus tag and enter neither coverage figure.
+The 4 carry no locus tag and enter neither coverage figure. Round 13 adds one prior-art record from
+screening round 13 (screen13_final.jsonl, pool13.jsonl; 2604.15078), so 44 papers are admitted.
 
 Every record carries a `category` (CODEBOOK.md Part G, strict rule of 2026-11-10): topical, prior-art,
 contextual or contextual-mechanism-precursor. It is taken from the paper lines of strict_rule.jsonl
@@ -11,11 +14,13 @@ contextual or contextual-mechanism-precursor. It is taken from the paper lines o
 prior-art nor a topical branch). A record whose category changed under Part G also carries
 `pre_strict_category`.
 
-Inputs : ../corpus/corpus_master.json, screen_final.jsonl, screen2_final.jsonl and screen4_final.jsonl
-         (verdicts, branches, locus tags), pool.jsonl, pool2.jsonl and pool4.jsonl (title, authors, date, source),
+Inputs : ../corpus/corpus_master.json, screen_final.jsonl, screen2_final.jsonl, screen4_final.jsonl and
+         screen11_final.jsonl
+         (verdicts, branches, locus tags), pool.jsonl, pool2.jsonl, pool4.jsonl and pool11.jsonl (title, authors, date, source),
          bibkeys.json (arXiv id or DOI -> bib key),
          a references.bib for year and venue, if one is found (--bib PATH, else ../../review/references.bib;
-         otherwise date and "arXiv preprint" are used).
+         otherwise date and "arXiv preprint" are used); references_round11.bib supplies the two round-11 keys
+         when the given bibliography lacks them.
 Usage  : python -I build_corpus_extended.py [--bib PATH]
 """
 import json, pathlib, re, sys
@@ -46,7 +51,9 @@ def jl(name):
     return [json.loads(l) for l in open(HERE / name, encoding="utf-8") if l.strip()]
 
 
-bib = BIB.read_text(encoding="utf-8") if BIB.exists() else ""
+bib = ((BIB.read_text(encoding="utf-8") if BIB.exists() else "") + chr(10)
+       + (HERE / "references_round11.bib").read_text(encoding="utf-8") + chr(10)
+       + (HERE / "references_round13.bib").read_text(encoding="utf-8"))
 
 
 def bibfield(key, field):
@@ -58,8 +65,9 @@ def bibfield(key, field):
 
 
 original = json.load(open(CORPUS / "corpus_master.json", encoding="utf-8"))
-screen = {r["id"]: r for r in jl("screen_final.jsonl") + jl("screen2_final.jsonl") + jl("screen4_final.jsonl")}
-pool = {r["id"]: r for r in jl("pool.jsonl") + jl("pool2.jsonl") + jl("pool4.jsonl")}
+screen = {r["id"]: r for r in jl("screen_final.jsonl") + jl("screen2_final.jsonl") + jl("screen4_final.jsonl")
+                                 + jl("screen11_final.jsonl") + jl("screen13_final.jsonl")}
+pool = {r["id"]: r for r in jl("pool.jsonl") + jl("pool2.jsonl") + jl("pool4.jsonl") + jl("pool11.jsonl") + jl("pool13.jsonl")}
 keys = json.load(open(HERE / "bibkeys.json", encoding="utf-8"))
 strict = {r["key"]: r for r in jl("strict_rule.jsonl") if r["record"] == "paper"}
 
@@ -71,6 +79,8 @@ def category(key):
     c = {"category": r["category_after"]}
     if r["category_after"] != r["category_before"]:
         c["pre_strict_category"] = r["category_before"]
+    if r.get("category_pre_round11") and r["category_pre_round11"] != r["category_after"]:
+        c["pre_round11_category"] = r["category_pre_round11"]
     return c
 
 

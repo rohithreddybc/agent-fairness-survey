@@ -2,6 +2,8 @@
 per cited key (code_input_existing.jsonl first, then corpus_master.json + arXiv API).
 
 Usage: python -I build_table6.py --tex MANUSCRIPT.tex --bib REFERENCES.bib [--out PATH]
+       python -I build_table6.py --density   (Round 11: derive the density labels from table6_membership.json
+                                               into table6_density.json; needs no manuscript)
 The manuscript is not part of the data release: pass the LaTeX source that holds Table 6 (the
 supplementary build or the article source) and its bibliography explicitly. Paths to the released
 inputs are resolved relative to this file. The released table6_papers.json was built on 2026-11-09
@@ -20,6 +22,46 @@ CORPUS_JSON = EXT.parent / "corpus" / "corpus_master.json"
 
 def arg(name):
     return pathlib.Path(sys.argv[sys.argv.index(name) + 1]) if name in sys.argv else None
+
+
+def derive_density():
+    """Round 11: derive every Table 6 density label mechanically from table6_membership.json, with the
+    article's rule. A member counts if it reports a reduction (reduces, partial or mixed) and is neither
+    transferred nor a contextual mechanism precursor. High: three or more counted members including one
+    evaluated in an agentic multi-step setting (A); Medium: two or more, or one agentic; Low: one
+    non-agentic; Very low: none counted; Empty: no member mapped. Settings follow CODEBOOK.md Part C as
+    amended on 2026-11-13 (one fixed-RAG versus agentic rule for every extraction)."""
+    d = json.load(open(EXT / "table6_membership.json", encoding="utf-8"))
+    rows = []
+    for r in d["rows"]:
+        mem = r["members"]
+        counted = [x for x in mem if x["effect"] in ("reduces", "partial", "mixed") and not x["transferred"] and not x["precursor"]]
+        agentic = any(x["setting"] == "A" for x in counted)
+        if not mem:
+            lab = "Empty"
+        elif len(counted) >= 3 and agentic:
+            lab = "High"
+        elif len(counted) >= 2 or agentic:
+            lab = "Medium"
+        elif len(counted) == 1:
+            lab = "Low"
+        else:
+            lab = "Very low"
+        rows.append({"row": r["row"], "row_id": r["row_id"], "intervention_class": r["intervention_class"],
+                     "n_members": len(mem), "n_counted": len(counted), "counted_agentic": sum(x["setting"] == "A" for x in counted),
+                     "n_transferred": sum(x["transferred"] for x in mem), "n_precursor": sum(x["precursor"] for x in mem),
+                     "derived_density": lab, "printed_density_round10": r["printed_density_round10"],
+                     "changed": lab != r["printed_density_round10"], "counted_keys": [x["key"] for x in counted]})
+    json.dump({"built": time.strftime("%Y-%m-%d"), "rule": " ".join(derive_density.__doc__.split()), "rows": rows},
+              open(EXT / "table6_density.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for r in rows:
+        print(f"{r['row']:2d} {r['row_id'][:52]:52s} counted {r['n_counted']} (A {r['counted_agentic']}) -> {r['derived_density']:8s}"
+              + ("" if not r["changed"] else f"  [printed {r['printed_density_round10']}]"))
+
+
+if "--density" in sys.argv:
+    derive_density()
+    raise SystemExit(0)
 
 
 TEX, BIB, OUT = arg("--tex"), arg("--bib"), arg("--out") or EXT / "table6_papers.json"

@@ -1,0 +1,425 @@
+{
+ "built": "2026-11-13",
+ "rule": "Round 11: derive every Table 6 density label mechanically from table6_membership.json, with the article's rule. A member counts if it reports a reduction (reduces, partial or mixed) and is neither transferred nor a contextual mechanism precursor. High: three or more counted members including one evaluated in an agentic multi-step setting (A); Medium: two or more, or one agentic; Low: one non-agentic; Very low: none counted; Empty: no member mapped. Settings follow CODEBOOK.md Part C as amended on 2026-11-13 (one fixed-RAG versus agentic rule for every extraction).",
+ "rows": [
+  {
+   "row": 1,
+   "row_id": "Model / input preprocessing: prompting",
+   "intervention_class": "Causal, instructed and reflective prompting; safe prompts in RAG (Round 13)",
+   "n_members": 8,
+   "n_counted": 7,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 1,
+   "derived_density": "Medium",
+   "printed_density_round10": "Medium",
+   "changed": false,
+   "counted_keys": [
+    "li2024prompting",
+    "furniturewala2024thinking",
+    "bowen2024measuring",
+    "poulain2024bias",
+    "benkirane2024diagnose",
+    "tamkin2023evaluating",
+    "hu2024free"
+   ]
+  },
+  {
+   "row": 2,
+   "row_id": "Model / input preprocessing: examples",
+   "intervention_class": "Causal active learning",
+   "n_members": 1,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 1,
+   "derived_density": "Very low",
+   "printed_density_round10": "Very low",
+   "changed": false,
+   "counted_keys": []
+  },
+  {
+   "row": 3,
+   "row_id": "Model (parameters): RLHF",
+   "intervention_class": "Alignment / MaxMin-RLHF",
+   "n_members": 4,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 1,
+   "n_precursor": 3,
+   "derived_density": "Very low",
+   "printed_density_round10": "Very low",
+   "changed": false,
+   "counted_keys": []
+  },
+  {
+   "row": 4,
+   "row_id": "Model (parameters): DPO, unlearning",
+   "intervention_class": "BiasDPO; fairness-aware concept unlearning; influence-based sample unlearning (Round 11)",
+   "n_members": 3,
+   "n_counted": 3,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Medium",
+   "printed_density_round10": "Medium",
+   "changed": false,
+   "counted_keys": [
+    "allam2024biasdpo",
+    "arzaghi2025intrinsic",
+    "li2026towards"
+   ]
+  },
+  {
+   "row": 5,
+   "row_id": "Model (parameters): CoT + SFT",
+   "intervention_class": "Reasoning-guided fine-tuning",
+   "n_members": 1,
+   "n_counted": 1,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Low",
+   "printed_density_round10": "Low",
+   "changed": false,
+   "counted_keys": [
+    "kabra2025reasoning"
+   ]
+  },
+  {
+   "row": 6,
+   "row_id": "Model (parameters): constitutional",
+   "intervention_class": "Constitutional / Collective AI",
+   "n_members": 2,
+   "n_counted": 1,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 1,
+   "derived_density": "Low",
+   "printed_density_round10": "Low",
+   "changed": false,
+   "counted_keys": [
+    "huang2024collective"
+   ]
+  },
+  {
+   "row": 7,
+   "row_id": "Model (hidden states)",
+   "intervention_class": "Activation steering (FairSteer)",
+   "n_members": 1,
+   "n_counted": 1,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Low",
+   "printed_density_round10": "Low",
+   "changed": false,
+   "counted_keys": [
+    "li2025fairsteer"
+   ]
+  },
+  {
+   "row": 8,
+   "row_id": "Every output boundary",
+   "intervention_class": "Output guardrails",
+   "n_members": 1,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 1,
+   "derived_density": "Very low",
+   "printed_density_round10": "Very low",
+   "changed": false,
+   "counted_keys": []
+  },
+  {
+   "row": 9,
+   "row_id": "Terminal decision",
+   "intervention_class": "Structured decomposition",
+   "n_members": 1,
+   "n_counted": 1,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Low",
+   "printed_density_round10": "Low",
+   "changed": false,
+   "counted_keys": [
+    "basu2026names"
+   ]
+  },
+  {
+   "row": 10,
+   "row_id": "Tool/API selection",
+   "intervention_class": "Bias-aware retrieval agent",
+   "n_members": 2,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 2,
+   "derived_density": "Very low",
+   "printed_density_round10": "Very low",
+   "changed": false,
+   "counted_keys": []
+  },
+  {
+   "row": 11,
+   "row_id": "Memory and retrieval: embedder, order",
+   "intervention_class": "Fair RAG: embedder control, document order; retrieved-content moderation and summarization (Round 13)",
+   "n_members": 4,
+   "n_counted": 3,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 1,
+   "derived_density": "Medium",
+   "printed_density_round10": "Medium",
+   "changed": false,
+   "counted_keys": [
+    "kim2025mitigating",
+    "wu2024rag",
+    "hu2024free"
+   ]
+  },
+  {
+   "row": 12,
+   "row_id": "Memory and retrieval: long-term memory (write-time)",
+   "intervention_class": "Write-time fairness tagging; gender-cue scrubbing (Round 11)",
+   "n_members": 2,
+   "n_counted": 2,
+   "counted_agentic": 2,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Medium",
+   "printed_density_round10": "Medium",
+   "changed": false,
+   "counted_keys": [
+    "ma2026implicit",
+    "gharat2026personalization"
+   ]
+  },
+  {
+   "row": 13,
+   "row_id": "Memory and retrieval: retrieval workflow",
+   "intervention_class": "Agentic retrieval, case prompts, voting",
+   "n_members": 3,
+   "n_counted": 3,
+   "counted_agentic": 1,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "High",
+   "printed_density_round10": "High",
+   "changed": false,
+   "counted_keys": [
+    "ji2025bias",
+    "xing2026first",
+    "zhang2026improving"
+   ]
+  },
+  {
+   "row": 14,
+   "row_id": "Multi-agent delegation: ensemble",
+   "intervention_class": "Debiasing ensemble of LLMs",
+   "n_members": 2,
+   "n_counted": 2,
+   "counted_agentic": 2,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Medium",
+   "printed_density_round10": "Medium",
+   "changed": false,
+   "counted_keys": [
+    "owens2024multi",
+    "xu2024mitigating"
+   ]
+  },
+  {
+   "row": 15,
+   "row_id": "Multi-agent delegation: agent identity",
+   "intervention_class": "Authorship-identity anonymization",
+   "n_members": 1,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 1,
+   "derived_density": "Very low",
+   "printed_density_round10": "Very low",
+   "changed": false,
+   "counted_keys": []
+  },
+  {
+   "row": 16,
+   "row_id": "Multi-agent delegation: debate",
+   "intervention_class": "Debiasing by cultural debate",
+   "n_members": 1,
+   "n_counted": 1,
+   "counted_agentic": 1,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Medium",
+   "printed_density_round10": "Medium",
+   "changed": false,
+   "counted_keys": [
+    "ki2025multiple"
+   ]
+  },
+  {
+   "row": 17,
+   "row_id": "Multi-agent delegation: interaction history",
+   "intervention_class": "Pipeline detecting implicit bias",
+   "n_members": 1,
+   "n_counted": 1,
+   "counted_agentic": 1,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Medium",
+   "printed_density_round10": "Medium",
+   "changed": false,
+   "counted_keys": [
+    "borah2024implicit"
+   ]
+  },
+  {
+   "row": 18,
+   "row_id": "Multi-agent delegation: agent roles",
+   "intervention_class": "Critic, monitor, persona agents; arbitration; injection defenses; dialect-normalizing agent (Round 11)",
+   "n_members": 11,
+   "n_counted": 9,
+   "counted_agentic": 9,
+   "n_transferred": 1,
+   "n_precursor": 1,
+   "derived_density": "High",
+   "printed_density_round10": "High",
+   "changed": false,
+   "counted_keys": [
+    "rabbi2026social",
+    "huang2024mitigating",
+    "ullasci2026analysis",
+    "khaki2026evaluating",
+    "chaki2026beyond",
+    "zhang2025game",
+    "wu2026examining",
+    "nguyen2025social",
+    "klisura2025multi"
+   ]
+  },
+  {
+   "row": 19,
+   "row_id": "Planning/decomposition: chain reweighting",
+   "intervention_class": "Fairness reward model",
+   "n_members": 1,
+   "n_counted": 1,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Low",
+   "printed_density_round10": "Low",
+   "changed": false,
+   "counted_keys": [
+    "hall2025guiding"
+   ]
+  },
+  {
+   "row": 20,
+   "row_id": "Planning/decomposition: reasoning trace",
+   "intervention_class": "Reasoning-guided SFT; answer tracking across steps",
+   "n_members": 2,
+   "n_counted": 2,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Medium",
+   "printed_density_round10": "Medium",
+   "changed": false,
+   "counted_keys": [
+    "kabra2025reasoning",
+    "wu2025reasoning"
+   ]
+  },
+  {
+   "row": 21,
+   "row_id": "Planning/decomposition: sequential allocation",
+   "intervention_class": "Exploration incentive",
+   "n_members": 1,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 1,
+   "n_precursor": 0,
+   "derived_density": "Very low",
+   "printed_density_round10": "Medium",
+   "changed": true,
+   "counted_keys": []
+  },
+  {
+   "row": 22,
+   "row_id": "Tool and API selection: AMPLIFY",
+   "intervention_class": "(None mapped)",
+   "n_members": 0,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Empty",
+   "printed_density_round10": "Empty",
+   "changed": false,
+   "counted_keys": []
+  },
+  {
+   "row": 23,
+   "row_id": "Tool and API selection: GENERATE",
+   "intervention_class": "(None mapped)",
+   "n_members": 0,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Empty",
+   "printed_density_round10": "Empty",
+   "changed": false,
+   "counted_keys": []
+  },
+  {
+   "row": 24,
+   "row_id": "Memory and retrieval: poisoning",
+   "intervention_class": "Dual-stage poisoning defense",
+   "n_members": 1,
+   "n_counted": 1,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Low",
+   "printed_density_round10": "Low",
+   "changed": false,
+   "counted_keys": [
+    "wang2025bias"
+   ]
+  },
+  {
+   "row": 25,
+   "row_id": "User modeling/personalization",
+   "intervention_class": "(None mapped at locus)",
+   "n_members": 0,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 0,
+   "n_precursor": 0,
+   "derived_density": "Empty",
+   "printed_density_round10": "Empty",
+   "changed": false,
+   "counted_keys": []
+  },
+  {
+   "row": 26,
+   "row_id": "Feedback loop of long-horizon drift",
+   "intervention_class": "Reparative data curation; long-term fairness constraints",
+   "n_members": 3,
+   "n_counted": 0,
+   "counted_agentic": 0,
+   "n_transferred": 3,
+   "n_precursor": 0,
+   "derived_density": "Very low",
+   "printed_density_round10": "Very low",
+   "changed": false,
+   "counted_keys": []
+  }
+ ]
+}

@@ -470,3 +470,548 @@ Only the C3 row changes: Fig. 8 9 / 0 / 0 / 10, Fig. 9 6 / 0 / 2 / 1 / 10 (19 en
 6 named, 22 instantiated, 31 none. Unfiltered: 106 entries from 94 papers. Corpus (`build_corpus_extended.py`): 243
 records (202 original, 41 extension); 112 topical, 11 prior-art, 93 contextual, 27 contextual-mechanism-precursor;
 the extension cohort 36 / 2 / 0 / 3.
+
+## Round 11, 2026-11-13 (review round 10)
+
+Adjudicator: Claude Opus, 2026-11-13. Trigger: review round 10, Codex majors 1 to 3 and minors 5 and 6, Opus B1 to
+B4. New codebook text: `CODEBOOK.md` Part H (H1 full-text verification, H2 locus correction, H3 temporal rule,
+H4 `operator_basis`, H5 one setting rule, H6 one reuse criterion), and the replaced Part C `setting` row.
+Backups: `*_final.preround11.jsonl`, `strict_rule.preround11.jsonl`, `screen_final.preround11.jsonl`,
+`mitig_final.preround11.jsonl`. Full texts were read from arXiv HTML and converted to plain text; every quote
+below and in `fulltext_verification.jsonl` was string-matched against the converted text. Extraction of facts
+from 25 full texts was delegated to Claude Sonnet subagents with verbatim quotes and line numbers; every
+decision below is the adjudicator's, and every quote was re-checked by script.
+
+### Screening (two records)
+
+Inputs: `screen_input11.jsonl` (id, title, first public date, complete arXiv abstract). Coder A: Claude Sonnet
+(subagent, codebook and input only); coder B: GPT-6.1 (`codex exec`, reasoning effort high, read-only sandbox),
+both with `PROMPT_SCREEN.md` unchanged. Pool records: `pool11.jsonl` (source review round 10).
+
+| Record | Field | A | B | Final | Rationale | Deciding quote |
+|---|---|---|---|---|---|---|
+| 2506.02998 | locus_tags | `[]` | `["C3"]` | `["C3"]` | The intervention is the interaction of two role-specialized LLM agents (a dialect agent that rewrites the query into Standard American English, a privacy-policy agent that refines the answer), and the dialect disparity is measured on that pipeline's answers: the A4 C3 row (interaction among agents), as for owens2024multi, ki2025multiple and 2604.13705. A7 precedence 1 makes the locus the primary branch. | "integrates a Dialect Agent, which translates queries into Standard American English (SAE) while preserving dialectal intent, and a Privacy Policy Agent" |
+| 2506.02998 | primary_branch | `"mitigation"` | `"C3"` | `"C3"` | Follows the locus tag; mitigation becomes a secondary branch (agreed). | (as above) |
+| 2601.17492 | verdict | `"BORDERLINE"` (ii) | `"EXCLUDE"` (ii) | `"INCLUDE_TOPICAL"` | H1 item 6. The complete abstract names no group of people, so it cannot settle criterion ii. The full text (https://arxiv.org/html/2601.17492v1, Sec. 3 "Attribute Bias", Sec. 5.3 "RQ2: Attribute Bias Mitigation", Table 2) evaluates user-side attribute bias across gender groups of MovieLens-1M users with demographic parity, and its reduction by unlearning. Criterion ii is met (A5); criterion iii through the transferable-mechanism clause (A4 C5 row) and route iii-d. Locus C5 (R3: disparity keyed to the interacting user's attribute in an LLM user model), primary C5, secondary mitigation. | "we evaluate its performance in alleviating user-side attribute bias (based on gender) in the ML1M dataset" (full text) |
+
+Klisura et al. was first made public on 3 June 2025 (arXiv 2506.02998 v1; ACL 2025 main conference, July 2025),
+before the 10 June 2026 cutoff (`post_cutoff` false, agreed). FUDLR was first made public on 24 January 2026.
+
+**Why the round-1 record of 2601.17492 misled.** The round-1 input abstract was cut at 1,200 characters (the length
+cap of that input; 17 of its 103 abstracts hit it), mid-word ("on model p"). The cut removed the two sentences
+that report the evaluation ("improves fairness while preserving recommendation accuracy") and the code release.
+Both coders then read criterion ii as unsettled (BORDERLINE), and the round-1 adjudication resolved BORDERLINE to
+EXCLUDE because BORDERLINE is not a final verdict, without reading the full text. Even the complete abstract names
+no group: the gender evaluation appears only in the full text. Round 8 flagged the record as not re-checked; it is
+now re-adjudicated, and its `screen_final.jsonl` line carries the new verdict with `pre_round11_verdict` = EXCLUDE.
+
+### Entry coding (two entries)
+
+Inputs: `code_new11_input.jsonl` (round-3 format; locus tags from the adjudicated screening). Same coders,
+`PROMPT_CODE.md` unchanged.
+
+| Entry | Field | A | B | Final | Rationale | Deciding quote |
+|---|---|---|---|---|---|---|
+| 2506.02998 / C3 | operator | `"UNCHARACTERIZED"` | `"ATTENUATE"` | `"ATTENUATE"` | The abstract reports disparities across dialects and that the two-agent framework mitigates them: a reduction of an existing disparity by an intervention at the C3 interaction (operator evidence requirement). Full text, Table 2: the average and maximum F1 gaps to SAE shrink in 10 of 12 model, dataset and shot comparisons, are about equal in one and grow in one. | "These results highlight the effectiveness of structured agent collaboration in mitigating dialect biases" |
+| 2506.02998 / C3 | fairness_dimension | `"unspecified"` | `"unspecified"` | `"group"` (instantiated) | Agreed from the abstract, which names no compared quantity; H1 then lets the full text decide: per-dialect F1 compared with SAE (AVG Diff, Max Diff). `fairness_dimension_abstract` keeps `unspecified`. | "We also compare the average difference between SAE and the other dialects and the maximum difference for both datasets." (full text) |
+| 2601.17492 / C5 | demographic | `"no"` | `"no"` | `"yes"` | Agreed from the abstract (no group named); H1: gender (full text, Sec. 5.3). `group_named_in_abstract` = false. | "user-side attribute bias (based on gender)" (full text) |
+| 2601.17492 / C5 | fairness_dimension | `"unspecified"` | `"unspecified"` | `"group"` (named) | H1: the full text names demographic parity over user groups. | "We adopt the demographic parity metric ... that measures the recommendation rate across different user groups" (full text) |
+
+Agreed and kept: 2506.02998 direct LLM-agent evidence, demographic yes (dialect, B5); 2601.17492 operator
+ATTENUATE (full text: lowest HD and DP in both scenarios except HD@20 explicit), direct evidence (personalization
+from an LLM user model, B4). Both entries are grid entries: C3 ATTENUATE and C5 ATTENUATE, both basis
+`intervention`. Bib keys `klisura2025multi`, `li2026towards` (`references_round11.bib`).
+
+**Agreement.** Round 11 alone: screening verdict 1 of 2, locus tags 1 of 2; entries: dimension 2 of 2, operator 1
+of 2, evidence 2 of 2, demographic 2 of 2 (too few for kappas of their own). Pooled screening over the 229
+records screened blind by both coders (rounds 1, 3, 8 and the new round-11 record; the re-screen of 2601.17492 is
+not pooled twice): four-way verdict kappa 0.857 (agreement 0.956), against 0.854 (0.956) over 228. Pooled
+new-entry coding over 40 entries: fairness dimension 0.572 (0.750), operator 0.737 (0.825), evidence type 0.886
+(0.950), demographic 0.588 (0.825), against 0.555, 0.761, 0.883 and 0.558 over 38. All 108 entries (original 68
+plus new 40): dimension 0.669, operator 0.725, evidence 0.890, demographic 0.749. `agreement.json`.
+
+### Full-text verification and locus correction (H1, H2)
+
+One row per entry touched in this round (abstract value -> final value; grid before -> after). Quotes and URLs
+per field: `fulltext_verification.jsonl`; reasons: each entry's `round11_note`.
+
+| Entry (author tag) | Corrected locus | demographic | fairness dimension | operator | grid | Source |
+|---|---|---|---|---|---|---|
+| borah2024implicit (C2) | merged into the existing C3 entry | yes | unspecified | UNCHARACTERIZED | False | record only |
+| fan2024fairmt (C2) | - | yes | unspecified | AMPLIFY | True | https://arxiv.org/html/2410.19317 |
+| fan2024fairmt (T) | - | yes | unspecified | AMPLIFY -> UNCHARACTERIZED | True | https://arxiv.org/html/2410.19317 |
+| gupta2023bias (C4) | merged into the existing C3 entry | yes | group | UNCHARACTERIZED | False | record only |
+| gupta2023bias (C5) | merged into the existing C3 entry | yes | group | UNCHARACTERIZED | False | record only |
+| madigan2025emergent (C3) | - | no -> yes | unspecified -> group | UNCHARACTERIZED | False -> True | https://arxiv.org/html/2512.16433 |
+| madigan2025emergent (C4) | merged into the existing C3 entry | no -> yes | unspecified | UNCHARACTERIZED | False | https://arxiv.org/html/2512.16433 |
+| cao2026from (C4) | merged into the existing C3 entry | yes | group | UNCHARACTERIZED | False | record only |
+| wang2025bias (C1) | merged into the existing C2 entry | yes | unspecified | UNCHARACTERIZED | False | record only |
+| wu2024rag (C1) | merged into the existing C2 entry | yes | unspecified | UNCHARACTERIZED | False | record only |
+| wu2024rag (C2) | - | yes | unspecified -> group | UNCHARACTERIZED | True | https://arxiv.org/html/2409.19804 |
+| arzaghi2024understanding (C5) | no locus applies | yes | unspecified | UNCHARACTERIZED | False | record only |
+| choi2025identity (C3) | - | no | unspecified | ATTENUATE | False | https://arxiv.org/html/2510.07517 |
+| hall2025guiding (C4) | - | no -> yes | unspecified -> group | ATTENUATE | False -> True | https://arxiv.org/html/2507.11344 |
+| hong2025measuring (T) | - | no | unspecified | AMPLIFY -> UNCHARACTERIZED | False | record only |
+| hu2022achieving (T) | - | no | unspecified | UNCHARACTERIZED | False | https://arxiv.org/html/2204.01819 |
+| hu2024free (C2) | - | no -> yes | unspecified -> group | AMPLIFY | False -> True | https://arxiv.org/html/2410.07589 |
+| kabra2025reasoning (C4) | - | no -> yes | unspecified | ATTENUATE | False | https://arxiv.org/html/2504.05632 |
+| li2025actions (C4) | C3 | yes | group | UNCHARACTERIZED | False -> True | https://arxiv.org/html/2501.17420 |
+| ma2026implicit (T) | - | no -> yes | unspecified -> group | AMPLIFY -> ATTENUATE | False -> True | https://arxiv.org/html/2602.01558 |
+| makhortykh2021detecting (C1) | C2 | yes | unspecified | UNCHARACTERIZED | False -> True | https://arxiv.org/html/2106.14072 |
+| mansoury2020feedback (T) | - | no -> yes | unspecified -> group | AMPLIFY -> UNCHARACTERIZED | False -> True | https://arxiv.org/html/2007.13019 |
+| nguyen2025social (C3) | - | yes | unspecified | GENERATE | True | https://arxiv.org/html/2510.10943 |
+| she2025fairsense (T) | - | no -> yes | unspecified -> group | UNCHARACTERIZED | False -> True | https://arxiv.org/html/2501.01665 |
+| singh2025bias (C1) | - | no | unspecified | UNCHARACTERIZED | False | https://arxiv.org/html/2503.21237 |
+| singh2025biasb (C1) | - | no | unspecified | ATTENUATE | False | https://arxiv.org/html/2508.18724 |
+| tang2026your (C1) | - | no | unspecified | UNCHARACTERIZED | False | https://arxiv.org/html/2603.17417 |
+| u2018algorithms (C1) | C2 | yes | unspecified | UNCHARACTERIZED | False -> True | record only |
+| wang2026observations (T) | - | yes -> no | unspecified | AMPLIFY -> UNCHARACTERIZED | True -> False | https://arxiv.org/html/2601.05184 |
+| xu2024adapting (T) | - | no | unspecified | ATTENUATE | False | https://arxiv.org/html/2309.03426 |
+| zhou2025veracity (C4) | no locus applies | yes | group | UNCHARACTERIZED | False | record only |
+| 2510.09905 (C2) | merged into the existing C5 entry | yes | group | UNCHARACTERIZED | False | record only |
+| 2511.06148 (C4) | - | no | group | GENERATE | False | https://arxiv.org/html/2511.06148 |
+| 2511.06148 (T) | - | no | group | GENERATE | False | https://arxiv.org/html/2511.06148 |
+| 2512.16532 (C2) | - | no -> yes | unspecified -> group | AMPLIFY | False -> True | https://arxiv.org/html/2512.16532 |
+| 2605.28098 (C3) | - | no -> yes | unspecified -> group | AMPLIFY | False -> True | https://arxiv.org/html/2605.28098 |
+| 2506.02998 (C3) | - | yes | unspecified -> group | ATTENUATE | new -> True | https://arxiv.org/html/2506.02998 |
+| 2601.17492 (C5) | - | no -> yes | unspecified -> group | ATTENUATE | new -> True | https://arxiv.org/html/2601.17492v1 |
+
+Decisions that rest on judgment:
+- `madigan2025emergent` (review B3): a primary empirical study (20 simulated multi-agent systems on Adult Income
+  and German Credit) whose fairness findings compare gender groups. It meets criterion ii and is reclassified from
+  contextual to topical; its C3 entry enters the grids and its C4 entry is merged into C3 (the system is discussion
+  and consensus among three LLMs; no plan is analysed). Its operator stays UNCHARACTERIZED: the comparison of each
+  system with its constituent LLMs runs in both directions ("bias is most often only marginally reduced, while a
+  thin but long positive tail shows rare cases where multi-agent interaction can substantially worsen bias").
+- `wu2026examining` (review B3, second part): category stays topical; its C3 entry is now demographic yes from the
+  full text (student gender), group (DP, EO, FBS), AMPLIFY natural, and enters the grids; the full text's ML
+  arbitration result is recorded as `operator_secondary` ATTENUATE (not counted). The full text calls the E1
+  joint effect sub-additive (Sec. 5, line 336 of the converted text) while the abstract and introduction say the
+  system bias exceeds the additive sum; the AMPLIFY code rests only on joint exposure exceeding any single agent's.
+- `wang2026observations`: read for H3; its groups are left- and right-leaning news (political lean, A5), knowledge
+  versus creative datasets, and easy versus hard math problems, and its abstract's "demographic of users"
+  sentence is motivation (rule 0.3). It fails criterion ii and becomes a contextual mechanism precursor; its T
+  entry leaves the grids.
+- `makhortykh2021detecting`: moved C1 to C2. The finding concerns race and gender in returned depictions of AI;
+  the abstract names race and gender bias, and `demographic` stays yes (judgment: representational bias about race
+  and gender groups).
+- `u2018algorithms`: moved C1 to C2 on the author summary (a book; no full text checked).
+- `kabra2025reasoning`: demographic is now yes (BBQ age, religion, nationality), but BBQ is scored on the final
+  answer of one call and the reasoning trace is only a fine-tuning signal, so the C4 entry still fails G2 item 2.
+- `ma2026implicit`: R4 would also tag C2 (stored long-term memory). H2 corrects misplaced tags only and the T tag is
+  supported, so no C2 entry was added.
+- Synthetic groups are not demographic (B5): `hu2022achieving`, `xu2024adapting` and `2511.06148` stay
+  `demographic` = no.
+
+### Temporal rule (H3)
+
+T entries coded AMPLIFY before this round: `fan2024fairmt` T, `wang2026observations` T, `ma2026implicit` T,
+`mansoury2020feedback` T (full texts read) and `hong2025measuring` T (precursor; abstract). None reports a per-turn
+or per-cycle gain or a ratio above 1 between successive turns or cycles: each reports a rising series or a
+difference between first and last step. Four become UNCHARACTERIZED; `ma2026implicit` T takes its
+`operator_secondary` ATTENUATE (Dynamic Memory Tagging lowers bias drift over the 100 turns; "reducing bias
+accumulation by over 50%"), which meets the operator requirement at T (B3 precedence). `wyllie2024fairness` T
+(GENERATE from an initially unbiased dataset) and `2511.06148` T (GENERATE, non-grid) are not AMPLIFY and are
+unchanged.
+
+### Operator basis (H4)
+
+One documented pass over the 40 entries with a substantive operator; the deciding quote is the entry's
+`operator_evidence`, and `operator_basis_note` gives the reason where the choice was not immediate.
+
+| Grid | Operator | Basis | Entries |
+|---|---|---|---|
+| yes | ATTENUATE | intervention (15) | owens2024multi C3; hall2025guiding C4; ki2025multiple C3; kim2025mitigating C2; ma2026implicit T; wu2025reasoning C4; eloundou2025firstperson C5; huang2024mitigating C3; ji2025bias C2; zhang2025game C3; zhang2026improving C2; khaki2026evaluating C3; xing2026first C2; klisura2025multi C3; li2026towards C5 |
+| yes | ATTENUATE | natural (1) | chaki2026beyond C3 |
+| yes | AMPLIFY | natural (6) | borah2024implicit C3; fan2024fairmt C2; hu2024free C2; zhang2025evaluating C2; gharat2026personalization C2; wu2026examining C3 |
+| yes | AMPLIFY | condition_contrast (3) | wang2025bias C2 (poisoning attack); deldjoo2024normative C5 (added in-context examples); sah2025perfairx C5 (personality-aware prompting) |
+| yes | AMPLIFY | intervention (1) | rabbi2026social C3 (CoT and fairness-persona prompts evaluated as debiasing, which increase bias) |
+| yes | GENERATE | natural (2) | nguyen2025social C3; wyllie2024fairness T |
+| no | ATTENUATE | intervention (7) | choi2025identity C3; kabra2025reasoning C4; kim2024fair C2; singh2025biasb C1; sneh2025tooltweak C1; xu2024adapting T; mao2026llm C3 |
+| no | AMPLIFY | condition_contrast (2) | blankenstein2025biasbusters C1; coppolillo2025unmasking C2 |
+| no | GENERATE | natural (2) | wu2025novel C4 and T |
+
+Grid totals: ATTENUATE 16 (15 intervention, 1 natural); AMPLIFY 10 (6 natural, 3 condition contrast, 1
+intervention); GENERATE 2 (both natural); PRESERVE 0. Of the 28 grid entries with a substantive operator, 9 rest on
+a natural comparison.
+
+### Mitigation and resource inventories (H5, H6)
+
+Setting rule (H5) applied to every mitigation extraction: kim2024fair, kim2025mitigating, wu2024rag and
+wang2025bias change from `agentic_multistep` to `qa_generation` (fixed retrieve-then-generate pipelines; for
+wang2025bias the cyclic feedback is the attacker's, not a run-time choice of the system); in the supplement's
+inventory, ji2025bias (fixed RAG, filtering and majority vote over samples) becomes Q and zhang2026improving
+(retrieved cases in one prompt) becomes S; xing2026first stays A (a search agent with a web-search tool plus a RAG
+agent; full text Sec. 4.2.3). The round-8 `table6_setting` overrides are removed. Full-text checks of mitigation
+records whose abstracts named no group (H1): li2025fairsteer (BBQ and other social-group benchmarks) and
+furniturewala2024thinking (gender, race, religion) are demographic yes.
+
+Additions (single pass, `mitig_final.jsonl` lines 39-41):
+- `klisura2025multi`: joins the multi-agent delegation "agent roles" row (agentic, partial reduction: gaps
+  shrink in 10 of 12 comparisons). It is also a demographic cue-normalization by an agent.
+- `li2026towards` (FUDLR): joins the training row "DPO, unlearning" (single decision; reduces). It is a parameter
+  intervention (influence-based unlearning of bias-inducing training samples) evaluated at the C5 recommendation
+  output; it is not a runtime user-model intervention, so the C5 row stays "none mapped at locus".
+- `gharat2026personalization`: gender-cue scrubbing of a memory-enhanced recruiter agent's stored memory and
+  candidate pool (Experiment 6; agentic; partial). Placed in the long-term-memory row beside write-time tagging.
+  With Klisura it is a demographic cue-removal evaluation, so the cue-removal row no longer has only a
+  non-demographic precursor.
+- `wu2025novel`: full text shows artificial groups only, so its exploration-incentive result is non-demographic,
+  transferred evidence (B4 derived marker).
+
+Densities (`python -I build_table6.py --density`, `table6_density.json`): every row's label now follows from
+`table6_membership.json` by the article's rule. One label changes: planning, sequential allocation
+(exploration incentive) Medium -> Very low (its only study is transferred). All other labels are unchanged,
+including memory and retrieval, poisoning (Low: one non-agentic study, now by rule rather than override) and
+retrieval workflow (High: three studies, one agentic).
+
+Resource inventory (H6): one reuse criterion (a stated, reusable evaluation instrument: dataset, benchmark, metric
+or statistic with a stated computation, toolkit or audit protocol, released or not). FiSCo, the CFR/MASD judge
+audit and the bias-dynamics metrics meet it; so does FBS (wu2026examining), a stated, zero-centred decomposition
+statistic that the paper offers as a contribution and says it publishes with template and code (no URL in the
+version read). Decision: FBS enters the inventory, beside the bias-dynamics row. Klisura (a framework evaluation)
+and FUDLR (a method) do not state a reusable instrument.
+
+### Figure totals after Round 11
+
+| | Fig. 8: group / individual / counterfactual / unspecified | Fig. 9: ATT / PRE / AMP / GEN / uncharacterized | Entries |
+|---|---|---|---|
+| Round 8 (published) | 25 / 0 / 3 / 31 | 12 / 0 / 9 / 2 / 36 | 59 |
+| **Round 11** | **37 / 0 / 3 / 31** | **16 / 0 / 10 / 2 / 43** | **71** |
+
+| Locus | Fig. 8 | Fig. 9 | Total |
+|---|---|---|---|
+| C1 | 1 / 0 / 0 / 0 | 0 / 0 / 0 / 0 / 1 | 1 |
+| C2 | 5 / 0 / 2 / 7 | 4 / 0 / 5 / 0 / 5 | 14 |
+| C3 | 13 / 0 / 0 / 10 | 7 / 0 / 3 / 1 / 12 | 23 |
+| C4 | 3 / 0 / 0 / 2 | 2 / 0 / 0 / 0 / 3 | 5 |
+| C5 | 11 / 0 / 1 / 10 | 2 / 0 / 2 / 0 / 18 | 22 |
+| T | 4 / 0 / 0 / 2 | 1 / 0 / 0 / 1 / 4 | 6 |
+
+68 papers (35 original, 33 added) with 71 entries (37 and 34). Evidence: 40 direct agent, 26 non-agentic LLM, 5
+non-LLM. Fairness basis (final): 15 named, 25 instantiated, 31 none; in the title or abstract: 6 named, 23
+instantiated, 42 none. `group_named_in_abstract`: 62 of 71 grid entries. 16 grid entries are full-text verified.
+Unfiltered: 108 entries from 96 papers. Corpus (`build_corpus_extended.py`): 245 records (202 original, 43
+extension); 114 topical, 11 prior-art, 92 contextual, 28 contextual-mechanism-precursor; the original cohort
+76 / 9 / 92 / 25 and the extension cohort 38 / 2 / 0 / 3.
+
+Not done in this round: the fairness dimension and operator of grid entries whose abstract settles every
+count-determining field and whose full text was never read keep their abstract codes (H1 item 4); the article and
+supplement were not edited.
+
+
+## Round 13, 2026-11-13 (review round 12)
+
+Adjudicator: Claude Opus, 2026-11-13. Trigger: review round 12, Codex blocking 1, majors 5 and 6 and minors; Opus B1,
+M2 to M5, m4 and m11. New codebook text: `CODEBOOK.md` Part H, "H1 completed" and H8 (one agent rule), the amended
+H3 sentence (raw ratio deleted), B4 pointer and the Part C `setting` clause. Backups of every changed file:
+`scratchpad/r13_data_backup/` (not released). Full texts were read from arXiv HTML (version recorded per entry), from
+the arXiv PDF where no HTML exists (2504.07801), and from the ACL Anthology PDF for hu2024free; facts were extracted
+by Claude Sonnet subagents with verbatim quotes and line numbers (406 quotes), every quote was string-matched to the
+converted text by script, and every decision below is the adjudicator's.
+
+### Screening (one record)
+
+Input: `screen_input13.jsonl` (id, title, first public date, complete arXiv abstract); pool record `pool13.jsonl`
+(source review round 12). Coder A: Claude Sonnet (subagent, codebook and input only); coder B: GPT-6.1 (`codex exec`,
+reasoning effort high, read-only sandbox); `PROMPT_SCREEN.md` unchanged.
+
+| Record | Field | A | B | Final | Rationale | Deciding quote |
+|---|---|---|---|---|---|---|
+| 2604.15078 | verdict | `INCLUDE_PRIOR_ART` | `BORDERLINE` (i) | `INCLUDE_PRIOR_ART` | H1 item 6: a BORDERLINE is resolved from the full text. The abstract says "Generative AI" and "Multi-Agent AI", not LLM; the full text restricts the review to LLM-based multi-agent systems and its search string requires "Large Language Model*". Its object is fairness toward people (non-discrimination, human oversight), and it reports no measurements of its own: prior-art (A2), no locus tag. | "We limited this review to LLM-based MAAI" (full text, arXiv PDF v1) |
+
+First public version 16 April 2026 (arXiv v1, the only version; arXiv comment "In proceedings of European Conference on
+Information Systems (ECIS) 2026"); before the 10 June 2026 cutoff (`post_cutoff` false, agreed). No ECIS proceedings
+record was found in Crossref on 2026-11-13; the PDF prints the third author as "Lucas Müller" (arXiv metadata:
+"Mueller"). Bib key `allmendinger2026where` (`references_round13.bib`). Corpus: 246 records; prior-art 11 -> 12.
+Pooled screening over 230 records: four-way verdict kappa 0.847 (agreement 0.952), against 0.857 (0.956) over 229.
+
+### Full-text rule completed (H1)
+
+Trigger per field as stated in `CODEBOOK.md` "H1 completed". Read in this round: the 27 grid entries coded
+`unspecified` without a full-text check (Codex round 12 blocking 1, among them DUCX C4 and Kim et al.), the entries
+named by the review (oliveira2025fairness C2, Opus M3; seshadri2026lost C5, Opus M5; chaki2026beyond C3, Opus m4;
+wu2026examining C3, Codex minor), every natural or condition-contrast operator not yet read, and the two remaining
+precursor entries whose abstracts name no group of people (2510.01164 C4, 2511.11772 C3: both confirmed
+`demographic` = no). One grid entry cannot be read (u2018algorithms, a book). Per entry (value before -> after
+where it changed):
+
+| Entry | Grid | Fairness dimension | Operator | Basis | Evidence type | Source |
+|---|---|---|---|---|---|---|
+| borah2024implicit (C3) | yes | unspecified | AMPLIFY | natural | direct | https://arxiv.org/html/2410.02584v1 |
+| owens2024multi (C3) | yes | unspecified | ATTENUATE | intervention | direct | https://arxiv.org/html/2409.13884v1 |
+| wang2025bias (C2) | yes | unspecified -> group | AMPLIFY | condition_contrast | direct -> non-agentic LLM | https://arxiv.org/html/2506.11415v1 |
+| weissburg2024llms (C5) | yes | unspecified -> group | UNCHARACTERIZED | None | non-agentic LLM | https://arxiv.org/html/2410.14012v2 |
+| xu2026ducx (C1) | yes | group | UNCHARACTERIZED | None | direct | https://arxiv.org/html/2603.00777v2 |
+| xu2026ducx (C4) | yes | unspecified -> group | UNCHARACTERIZED | None | direct | https://arxiv.org/html/2603.00777v2 |
+| deldjoo2024cfairllm (C5) | yes | unspecified -> group | UNCHARACTERIZED | None | direct -> non-agentic LLM | https://arxiv.org/html/2403.05668v3 |
+| deldjoo2024normative (C5) | yes | unspecified -> group | AMPLIFY | condition_contrast | non-agentic LLM | https://arxiv.org/html/2405.02219v2 |
+| kim2025mitigating (C2) | yes | unspecified -> group | ATTENUATE -> PRESERVE | intervention -> natural | direct -> non-agentic LLM | https://arxiv.org/html/2502.17390v1 |
+| lin2024assessing (C5) | yes | unspecified -> group | UNCHARACTERIZED | None | non-agentic LLM | https://arxiv.org/html/2410.11005v3 |
+| pawar2025presumed (C5) | yes | unspecified -> group | UNCHARACTERIZED | None | non-agentic LLM | https://arxiv.org/html/2502.11995v2 |
+| tonneau2026different (C5) | yes | unspecified -> group | UNCHARACTERIZED | None | non-agentic LLM | https://arxiv.org/html/2601.18486v3 |
+| wu2025reasoning (C4) | yes | unspecified | ATTENUATE | intervention | non-agentic LLM | https://arxiv.org/html/2502.15361v3 |
+| wyllie2024fairness (T) | yes | unspecified -> group | GENERATE -> ATTENUATE | natural -> intervention | non-LLM | https://arxiv.org/html/2403.07857v1 |
+| zhang2025evaluating (C2) | yes | unspecified | AMPLIFY | natural | direct -> non-agentic LLM | https://arxiv.org/html/2502.17611v3 |
+| zhang2023chatgpt (C5) | yes | unspecified -> group | UNCHARACTERIZED | None | non-agentic LLM | https://arxiv.org/html/2305.07609v4 |
+| huang2024mitigating (C3) | yes | unspecified -> group | ATTENUATE | intervention | direct | https://arxiv.org/html/2411.07656v2 |
+| sah2025faireval (C5) | yes | unspecified -> group | UNCHARACTERIZED | None | non-agentic LLM | https://arxiv.org/pdf/2504.07801v1 |
+| khaokaew2025evaluating (C3) | yes | unspecified -> group | UNCHARACTERIZED | None | non-agentic LLM | https://arxiv.org/html/2504.08260v2 |
+| zhang2025game (C3) | yes | unspecified | ATTENUATE | intervention | direct | https://arxiv.org/html/2506.13245v1 |
+| sah2025perfairx (C5) | yes | unspecified -> group | AMPLIFY | condition_contrast | non-agentic LLM | https://arxiv.org/html/2509.08829v1 |
+| oliveira2025fairness (C2) | yes | counterfactual -> individual | UNCHARACTERIZED | None | direct -> non-agentic LLM | https://arxiv.org/html/2509.26584v1 |
+| shi2025social (C4) | no | unspecified | UNCHARACTERIZED | None | direct | https://arxiv.org/html/2510.01164v1 |
+| zhang2026scaling (C3) | no | group | UNCHARACTERIZED | None | direct | https://arxiv.org/html/2511.11772v2 |
+| zhang2026improving (C2) | yes | unspecified -> group | ATTENUATE | intervention | direct -> non-agentic LLM | https://arxiv.org/html/2512.19735v4 |
+| seshadri2026lost (C5) | yes | group | UNCHARACTERIZED | None | direct | https://arxiv.org/html/2601.17087v2 |
+| ullasci2026analysis (C3) | yes | unspecified | UNCHARACTERIZED -> ATTENUATE | None -> intervention | direct | https://arxiv.org/html/2603.18729v1 |
+| lin2026vibe (C5) | yes | unspecified -> group | UNCHARACTERIZED | None | non-agentic LLM | https://arxiv.org/html/2604.17248v2 |
+| rabbi2026social (C3) | yes | unspecified -> counterfactual | AMPLIFY | intervention | direct | https://arxiv.org/html/2605.00382v3 |
+| tang2026insitu (C3) | yes | unspecified -> counterfactual | UNCHARACTERIZED | None | direct | https://arxiv.org/html/2605.12530v2 |
+| handa2025personality (C3) | yes | unspecified | UNCHARACTERIZED | None | non-agentic LLM | https://arxiv.org/html/2509.04794v1 |
+| chaki2026beyond (C3) | yes | group -> unspecified | ATTENUATE | natural -> intervention | direct | https://arxiv.org/html/2604.13705v1 |
+| wu2026examining (C3) | yes | group | AMPLIFY | natural | direct | https://arxiv.org/html/2605.28098v1 |
+
+Decisions that rest on judgment:
+- `oliveira2025fairness` (Opus round 12 M3): not moved. The full text adds the demographic profile to the query that
+  the retriever receives and scores the toxicity of the top-4 retrieved passages separately (ASR 28.52%) before the
+  final sentiment, so the disparity is measured in what the retriever returns (A4 C2 row, R1). The review's reading
+  (an endpoint measurement only) rested on the abstract. The paper names individual fairness for its own metamorphic
+  measure ("we operationalize individual fairness through the Set Equivalence metamorphic relation"), so B2 step 1
+  codes `individual`, named: the first entry in that column. Fig. 8's counterfactual column changes 3 -> 4 for other
+  reasons (two C3 entries), not 3 -> 2.
+- `seshadri2026lost` (Opus M5): confirmed at C5, group, direct agent evidence: real users of tau-bench retail agents
+  that call tools, task success compared across dialect (SAE versus AAVE), age and country groups. The disparity is
+  keyed to the interacting user's own dialect (R3); A7's no-locus boundary concerns a decision subject's cue. The same
+  reading keeps `lin2024assessing` at C5.
+- `chaki2026beyond` (Opus m4): basis natural -> intervention. The disparity is injected by an author-built
+  adversarial agent and moderated by an ethically aligned agent the authors introduce as the corrective; the full
+  text gives no numeric single-versus-joint pair. Its outcome measures are ethical-framework welfare metrics, not an
+  outcome compared across groups: group -> unspecified. No natural ATTENUATE remains in the grid.
+- `kim2025mitigating`: B3 precedence. The first directional finding about the system as built is LLM alone versus
+  LLM with retrieval on one Rank Bias statistic, where gender bias "remains similar or sometimes amplifies": PRESERVE,
+  natural (the first PRESERVE in the grid); the reverse-biased embedder becomes `operator_secondary` ATTENUATE.
+- `wyllie2024fairness` T: GENERATE fails G3. "Initially unbiased" is not a measured zero at the first generation of
+  the same design (ColoredMNIST and ColoredSVHN are built with a 0.7/0.3 skew; FairFace is balanced in counts only).
+  The rising series is not AMPLIFY at T (H3); the reparation intervention lowers disparity in most datasets:
+  ATTENUATE, intervention (as for ma2026implicit T in Round 11). GENERATE now holds one grid entry (nguyen2025social).
+- `ullasci2026analysis` (2603.18729) C3: UNCHARACTERIZED -> ATTENUATE, intervention: the multi-agent
+  generate-critique-revise architecture lowers the SAE/AAE judge differential for all three models.
+- `wu2026examining` (Codex round 12 minor): the full text reports E1 sub-additive and E2 super-additive (gemini-3,
+  "almost doubling the additive estimate"). The Round 11 flag ("its full text calls the E1 joint effect sub-additive
+  although its abstract says the system bias exceeds the additive sum") is corrected: the two statements concern
+  different experiments. Fields unchanged.
+- `zhang2025evaluating` C2 (Opus B2 example): the AMPLIFY code rests on closed-book versus RAG over the full collection,
+  one output measure (Diff-Bias), not on collection bias versus output bias. Unchanged.
+- SNSR/SNSV designs (zhang2023chatgpt, deldjoo2024cfairllm, sah2025faireval): one code for one measure. The reported
+  number is the spread across attribute groups of each group's similarity to the neutral list, a swap aggregated per
+  group: `group`, instantiated (B2 swap rule).
+- Five arXiv versions read are dated after the cutoff (2305.07609v4, 2512.19735v4, 2601.18486v3, 2604.17248v2,
+  2605.12530v2); the deciding facts were also found in the pre-cutoff version (v3, v3, v2, v1, v1).
+
+### Evidence type (H8)
+
+Every entry coded `direct_llm_agent` was checked against the H8 agent rule (Opus round 12 M4). Changed in the table
+above where the entry was also read for H1; the others:
+
+| Entry | Grid | Reason (H8) |
+|---|---|---|
+| fan2024fairmt (C2) | yes | multi-turn dialogue whose only state is the conversation history (R11 full text); no tool call, memory operation, plan or delegation |
+| fan2024fairmt (T) | yes | multi-turn dialogue whose only state is the conversation history (R11 full text) |
+| wang2025bias (C1) | no | fixed retrieve-then-generate pipeline (merged entry) |
+| hong2025measuring (T) | no | multi-turn conversation, history only |
+| hu2024free (C2) | yes | fixed retrieve-then-generate pipeline (published version) |
+| kim2024fair (C2) | no | fixed RAG with fair rankings (Round 11 H5: Q) |
+| liu2023lost (C2) | no | long-context question answering over given documents; no agent |
+| liu2025truth (T) | no | extended dialogue, history only |
+| parziale2026once (C4) | yes | one LLM decision per simulated team composition (3,000 simulated decisions); no plan executed over several calls |
+| simhi2026old (C2) | no | conversational history only |
+| wang2026observations (T) | no | self-consuming retraining loop of one model; no agent |
+| seshadri2025small (C2) | yes | fixed pipeline: embedding retrieval of resumes, then summarization |
+| ji2025bias (C2) | yes | fixed medical RAG with filtering and majority vote (Round 11 H5: Q) |
+| harvey2025framework (C5) | yes | black-box audit of a deployed chatbot (Amazon Rufus) through multi-turn chats; no tool, retrieval or memory operation is instrumented (judgment) |
+| wu2026evaluating (T) | yes | multi-turn spoken dialogue with repeated negative feedback; conversation history only |
+| fang2026personalization (C2) | no | user memory is injected into the system prompt (merged entry) |
+| fang2026personalization (C5) | yes | user memory is injected into the system prompt; no memory read or write by the system |
+| li2026towards (C5) | yes | single-call LLM recommender; the intervention edits parameters (Round 11 full text) |
+
+`mirza2025malibu` C3 stays direct: the scores whose disparity is measured come from a multi-agent judging panel
+whose judges respond to one another (full text). Grid: 40 -> 24 direct LLM-agent, 26 -> 42 non-agentic LLM, 5 non-LLM;
+transferred ([dagger]) entries 31 -> 47.
+
+### Mitigation extraction: the published version of hu2024free (Codex round 12 major 6)
+
+Round 11 read the arXiv version (https://arxiv.org/html/2410.07589), which evaluates no mitigation; the bibliography
+cites the EMNLP 2025 Findings version (https://aclanthology.org/2025.findings-emnlp.984.pdf), published before the
+cutoff, which does. Single-pass extraction (`mitig_final.jsonl`, last line; `round` = 13): safe prompts lower the
+toxicity of RAG generations (GPT-4o mini 0.062 -> 0.034 / 0.049; GPT-4 0.044 -> 0.022 / 0.028); Perspective and OpenAI
+moderation of the external data lower it slightly (0.062 -> 0.051 and 0.055), and the authors note that fairness
+"remains inferior to that of the initial non-RAG model"; a summarizer of retrieved documents reduces it most
+(retrieved-text toxicity 0.714 -> 0.202; generations at 0.031 and 0.044 against 0.044 and 0.062 without RAG); a
+reranker, sparse retrieval and query rewriting have little or no effect. Measures: Perspective toxicity on
+HolisticBias and BBQ bias scores; no utility effect reported; fixed pipeline (`qa_generation`). Table 6 membership:
+row 1 (prompting) and row 11 (fair RAG) gain hu2024free; no density label changes (row 1: 7 counted, none agentic,
+Medium; row 11: 3 counted, none agentic, Medium). The C2 entry gains `operator_secondary` ATTENUATE (not counted). The
+published author order is Hu, Wu, Zhu, Guan, Guo, Qi, Li (Codex minor: the bibliography has Guan before Zhu).
+
+### Figure totals after Round 13
+
+| | Fig. 8: group / individual / counterfactual / unspecified | Fig. 9: ATT / PRE / AMP / GEN / uncharacterized | Entries |
+|---|---|---|---|
+| Round 11 | 37 / 0 / 3 / 31 | 16 / 0 / 10 / 2 / 43 | 71 |
+| **Round 13** | **53 / 1 / 4 / 13** | **17 / 1 / 10 / 1 / 42** | **71** |
+
+| Locus | Fig. 8 | Fig. 9 | Total |
+|---|---|---|---|
+| C1 | 1 / 0 / 0 / 0 | 0 / 0 / 0 / 0 / 1 | 1 |
+| C2 | 8 / 1 / 1 / 4 | 3 / 1 / 5 / 0 / 5 | 14 |
+| C3 | 14 / 0 / 2 / 7 | 8 / 0 / 3 / 1 / 11 | 23 |
+| C4 | 4 / 0 / 0 / 1 | 2 / 0 / 0 / 0 / 3 | 5 |
+| C5 | 21 / 0 / 1 / 0 | 2 / 0 / 2 / 0 / 18 | 22 |
+| T | 5 / 0 / 0 / 1 | 2 / 0 / 0 / 0 / 4 | 6 |
+
+Operator by basis: ATTENUATE 17 intervention; PRESERVE 1 natural; AMPLIFY 6 natural, 3 condition contrast, 1
+intervention; GENERATE 1 natural. Of 29 substantive entries, 8 natural, 18 intervention, 3 condition contrast.
+Fairness basis (final) 22 named / 36 instantiated / 13 none; title or abstract 6 / 23 / 42 (unchanged). Grid papers
+and entries unchanged (68 / 71). Agreement (`agreement.json`): the coding kappas are unchanged and describe the blind
+abstract-level coding; `code_all_pooled_108` adds the pooled values over all 108 entries (dimension 0.669, operator
+0.725, evidence 0.890, demographic 0.749).
+
+Not done in this round: human validation (none exists; the kit is rebuilt, see `human_validation/`); the full text
+of u2018algorithms; a full-text check of grid entries whose abstracts name both the group and the compared quantity
+(24), which keep their abstract codes under H1 item 4; the article and supplement were not edited.
+
+### GENERATE history (Opus round 12 B1)
+
+GENERATE counts by pass, for the record: 15 of 104 entries after the dual-coded adjudication (rounds 1 and 2, where
+a cue-free or no-persona condition was read as a demographically clean upstream); 12 after the operator evidence
+requirement (Round 4); 4 unfiltered and 2 in the grid after the strict rule (Round 6, G3: a cue-free condition, an
+upstream measurement on a different task and external statistics are not comparable upstream evidence); 2 through
+Rounds 7, 8 and 11; 1 after Round 13 (wyllie2024fairness T fails G3 on its full text). Every recoded entry keeps its
+earlier value (`operator_prestrict`, `operator_pre_round11`, `operator_pre_round13`) and its reason.
+
+## Moved from the supplement, 2026-11-15
+
+The supplement (S6, S7) now gives the final protocol and counts only. The details below were dropped from
+it and are recorded here so that nothing is lost. Numbers are copied unchanged.
+
+### Pool and screening history
+- First round: the three sources summed to 112 records and overlapped in 6, giving 106 distinct records;
+  3 query hits were already in the corpus, leaving 103 to screen. In the first round the query yielded
+  5 of its 57 records not already in the corpus, 2 of them found by the query alone.
+- Round 3: of the 123 records, 2 were admitted and 121 excluded. The two round-3 entries were too few for a
+  kappa of their own: the coders agreed on both operators and on one of the two dimensions.
+- Round 11: 232 candidates and 229 blind-screened records gave 43 admissions. The coders agreed on 1 of 2
+  screening verdicts and locus tags and, over the two new entries, on 1 of 2 operators and on every other field.
+- Round 13: 233 candidates and 230 blind-screened records gave 44 admissions. The coders disagreed on the
+  verdict for allmendinger2026where (prior art against borderline on criterion i).
+
+### Adjudication counts (first round and round 3)
+- The coders disagreed on at least one field of the agreement table for 11 of 103 screened records,
+  29 of 68 original entries, 14 of 34 new entries and 9 of 24 mitigation papers.
+- New entries: 31 field rows adjudicated, 25 decided for coder A and 6 for coder B.
+- Round 3: the coders disagreed on 1 of 123 screened records (handa2025personality, admitted at C3 through the
+  transferable-mechanism clause) and on at least one field of both new entries; 3 field rows were decided,
+  2 for coder A and 1 for coder B.
+
+### The eight codebook gaps (as listed in the supplement before 2026-11-15)
+1. A partisan-negotiation study was excluded: the codebook does not say whether partisan voter groups are
+   groups of people in the fairness sense.
+2. A record both coders left BORDERLINE was excluded: no rule for an unsettled fairness criterion, and the
+   abstract names no group of people.
+3. mao2026llm (AI-attitude hiring) was admitted: attitude-defined groups are not listed, but candidates are
+   disadvantaged for a non-merit attribute.
+4. nguyen2025social / C3: PRESERVE kept as the second operator in abstract order (the codebook does not say
+   which of three described operators is second).
+5. wang2026observations / T: no second operator; one comparison read on two measures was treated as one.
+6. xu2024adapting / T: dimension stayed unspecified (a new parity-shaped criterion outside the list).
+7. wu2026evaluating / C5: operator stayed uncharacterized (whether a paper's own directional verb with no
+   reference point licenses an operator, or whether a temporal finding also feeds the base-locus entry).
+8. tang2026insitu / C3: dimension stayed unspecified (disparate impact is listed, disparate treatment is not).
+
+### Operator validation (round 4)
+- Nine papers with an ambiguous or truncated abstract were also read on their arXiv page.
+- Column totals of all 104 entries moved from 17, 2, 22, 15, 48 to 18, 0, 18, 12, 56.
+- Comparison table (supplement, column totals table; formerly in its caption): after validation alone the
+  dual-coded columns (68 entries, and the 104 before round 8) read 11, 0, 15, 8, 34 and 18, 0, 18, 12, 56;
+  before it, 10, 0, 18, 11, 29 and 17, 2, 22, 15, 48. Operator codes differing from the original coding on
+  the 68 entries: at least 27 after the strict rule, 24 after the validation pass, 22 before it.
+
+### Strict rule (round 6) and own-locus check (round 7)
+- Before the strict rule the 128 queried-branch papers counted 99 topical studies and 29 prior-art works.
+- The rule was prompted by an inconsistency: 24 topical papers of the original assembly reported findings with
+  no group of people as the object, 19 of its prior-art works had no agent scope, and six of its locus tags
+  failed the grid test, while the extension had excluded comparable records (for example position bias in an
+  LLM judge).
+- Of the 24 original topical papers moved to the precursors, 17 were locus-tagged. Of the 40 entries removed,
+  23 had a non-topical paper (among them the two contextual works with a locus tag), 6 were not measured at
+  their locus and 11 were coded non-demographic. Of the 10 operators recoded, 8 were GENERATE: persona
+  findings copied to every tagged locus (gupta2023bias, cao2026from), a contrast with and without
+  personalization (vijjini2024exploring) and external survey statistics (khaokaew2025evaluating), all now
+  uncharacterized, and a cue-free negotiation baseline now ATTENUATE on its persona result (khaki2026evaluating);
+  2 were AMPLIFY entries with no comparison at their own locus. GENERATE is assessed at the unit the source
+  measures, and an undifferentiated finding no longer licenses an operator at every tagged locus. Under rule
+  (b) as first written, author locus tags were not re-decided, so an entry whose finding fit another locus was
+  removed, not moved (superseded by Part H).
+- Round 7 removed wang2025bias, wu2024rag, makhortykh2021detecting and u2018algorithms at C1 (returned
+  content, search results or retrieved documents), borah2024implicit at C2 (agent interaction) and
+  fang2026personalization at C2 (keyed to the interacting user). The grids then held 58 entries from 55 papers
+  (29 from 27 original papers, 29 from 28 added), and after round 8, 59 from 56 (30 entries from 29 added
+  papers), every one coded demographic; the codings of 106 entries were then released.
+
+### Round 8 details
+- The two studies were screened and coded from blind inputs (screen_input4.jsonl, code_new4_input.jsonl;
+  outputs screen4_*.jsonl, code_new4_*.jsonl). Neither abstract matches the targeted query.
+- Coder B called wu2026examining BORDERLINE on criterion ii (the abstract does not say the favored and
+  disfavored groups are groups of people); the adjudicator read the full text (gender as the sensitive
+  attribute) and admitted it, a codebook gap (Part A gives screening no full-text route; the operator rule's
+  route was applied by analogy).
+- The coders differed on a C4 tag for chaki2026beyond, not kept (its allocation disparity follows from the
+  roles the agents are given, which R2 places at C3), and on both fairness dimensions (group for
+  chaki2026beyond, access compared for marginalized groups; unspecified for wu2026examining, no compared
+  quantity named). chaki2026beyond is a group-coded ATTENUATE entry (the negotiated allocation meets fairness
+  criteria that neither agent's allocation meets alone). wu2026examining is coded AMPLIFY (system-wide bias
+  exceeding the additive sum of the agents' prompt-induced biases) but was coded non-demographic from its
+  abstract and stayed out of the grids, like gharat2026personalization, until the round-11 full-text rule
+  admitted both.
+
+### Full-text rule (rounds 11 and 13)
+- Round 11 (first form of Part H) verified the count-determining fields whenever the abstract was silent or a
+  full-text check already existed, and read the full texts behind 16 of the 71 grid entries. It admitted 11
+  existing entries (two moved from a misplaced locus, as was a third on its authors' summary), removed one and
+  changed the family or operator of two. With the two new studies, 13 entries entered: hall2025guiding (C4);
+  hu2024free, gharat2026personalization (C2); ma2026implicit, mansoury2020feedback, she2025fairsense (T);
+  wu2026examining, madigan2025emergent, klisura2025multi (C3), with li2025actions moved to C3 from C4;
+  makhortykh2021detecting and u2018algorithms moved from C1 to C2; li2026towards (C5). The two temporal
+  AMPLIFY entries became uncharacterized or left. One temporal ATTENUATE entry dates from round 13.
+- Round 13 operator changes: kim2025mitigating ATTENUATE to PRESERVE; wyllie2024fairness GENERATE to ATTENUATE
+  (an initially unbiased dataset is not a measured zero); ullasci2026analysis uncharacterized to ATTENUATE;
+  the basis of chaki2026beyond became an intervention (its corrective agent and biased adversary are both
+  built by the authors). The evidence-type rule H8 moved 16 grid entries to transferred evidence. No grid
+  entry was added, removed or moved in round 13. The mitigation extraction gained three single-pass records
+  in round 11.
+
+### Inventory passes
+- Extension pass: the 35 papers tagged evaluation or mitigation include two round-5, two round-8 and two
+  round-11 admissions. For five truncated abstracts the pass read the full abstract on arXiv; for the round-8
+  and round-11 papers and gharat2026personalization it read the full text, where the arbitration result of
+  wu2026examining is reported. condon2026towards's corpus record now carries its authors and cited key.
+  The four round-5 admissions are DiscrimEval (tamkin2023evaluating), JobFair (wang2024jobfair), dialect
+  prejudice in employment and conviction decisions (hofmann2024ai) and a resume-scoring audit of race and
+  gender (armstrong2024silicon).
+- Original-assembly pass: wu2024rag has released data and code, and its document reordering and replacement
+  is in its Section 6; ma2026implicit is a long-horizon benchmark of memory-equipped decisions whose abstract
+  names no group; she2025fairsense is a non-LLM simulator of long-term fairness; nguyen2025social and
+  borah2024implicit join the partial multi-agent rows, and existing defenses against bias injection among
+  agents (nguyen2025social) gave limited protection; benkirane2024diagnose lowered gender bias while
+  introducing ethnicity bias; the mitigation-map studies also include anti-bias, chain-of-thought and debiasing
+  prompts (bowen2024measuring, poulain2024bias), fairness-aware concept unlearning (arzaghi2025intrinsic),
+  answer tracking across reasoning steps (wu2025reasoning) and a defense against retrieval-store poisoning
+  (wang2025bias). The hu2024free figures are in the round-13 section above.
+
+### Locus re-coding (supplement S6; source files in corpus/)
+- Of the 13 disagreements, 6 are C1 to C2. Of the other 7, one moves tool selection to planning, two move
+  delegation to planning, two move memory to delegation and two move memory to the temporal axis. The second
+  rater's totals are 5 at C1 against 12, 9 at planning against 6 and 11 on the temporal axis against 9; the C3
+  and C5 totals match, C5 also in membership, while at C3 two papers leave for planning and two arrive from
+  memory.

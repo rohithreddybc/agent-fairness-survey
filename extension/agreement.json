@@ -677,5 +677,1189 @@
    }
   },
   "n_disagreeing_records": 9
- }
+ },
+ "screen_pooled_r1_r3_r8": {
+  "n_A": 228,
+  "n_B": 228,
+  "n_matched": 228,
+  "fields": {
+   "verdict": {
+    "kappa": 0.854,
+    "agreement": 0.956,
+    "n": 228,
+    "dist_A": [
+     [
+      "EXCLUDE",
+      189
+     ],
+     [
+      "INCLUDE_TOPICAL",
+      32
+     ],
+     [
+      "BORDERLINE",
+      5
+     ],
+     [
+      "INCLUDE_PRIOR_ART",
+      2
+     ]
+    ],
+    "dist_B": [
+     [
+      "EXCLUDE",
+      186
+     ],
+     [
+      "INCLUDE_TOPICAL",
+      36
+     ],
+     [
+      "BORDERLINE",
+      4
+     ],
+     [
+      "INCLUDE_PRIOR_ART",
+      2
+     ]
+    ]
+   },
+   "locus_tags": {
+    "kappa": 0.855,
+    "agreement": 0.956,
+    "n": 228,
+    "dist_A": [
+     [
+      [],
+      191
+     ],
+     [
+      [
+       "C3"
+      ],
+      13
+     ],
+     [
+      [
+       "C5"
+      ],
+      11
+     ],
+     [
+      [
+       "C2"
+      ],
+      6
+     ],
+     [
+      [
+       "C4"
+      ],
+      2
+     ],
+     [
+      [
+       "C3",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C5",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C2",
+       "C5"
+      ],
+      1
+     ],
+     [
+      [
+       "C4",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C3",
+       "C5"
+      ],
+      1
+     ]
+    ],
+    "dist_B": [
+     [
+      [],
+      188
+     ],
+     [
+      [
+       "C3"
+      ],
+      15
+     ],
+     [
+      [
+       "C5"
+      ],
+      11
+     ],
+     [
+      [
+       "C2"
+      ],
+      5
+     ],
+     [
+      [
+       "C4"
+      ],
+      4
+     ],
+     [
+      [
+       "C3",
+       "C4"
+      ],
+      2
+     ],
+     [
+      [
+       "C1",
+       "C2"
+      ],
+      1
+     ],
+     [
+      [
+       "C5",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C2",
+       "C5"
+      ],
+      1
+     ]
+    ]
+   }
+  },
+  "n_disagreeing_records": 14
+ },
+ "screen_pooled_r1_r3_r8_r11": {
+  "n_A": 229,
+  "n_B": 229,
+  "n_matched": 229,
+  "fields": {
+   "verdict": {
+    "kappa": 0.857,
+    "agreement": 0.956,
+    "n": 229,
+    "dist_A": [
+     [
+      "EXCLUDE",
+      189
+     ],
+     [
+      "INCLUDE_TOPICAL",
+      33
+     ],
+     [
+      "BORDERLINE",
+      5
+     ],
+     [
+      "INCLUDE_PRIOR_ART",
+      2
+     ]
+    ],
+    "dist_B": [
+     [
+      "EXCLUDE",
+      186
+     ],
+     [
+      "INCLUDE_TOPICAL",
+      37
+     ],
+     [
+      "BORDERLINE",
+      4
+     ],
+     [
+      "INCLUDE_PRIOR_ART",
+      2
+     ]
+    ]
+   },
+   "locus_tags": {
+    "kappa": 0.842,
+    "agreement": 0.952,
+    "n": 229,
+    "dist_A": [
+     [
+      [],
+      192
+     ],
+     [
+      [
+       "C3"
+      ],
+      13
+     ],
+     [
+      [
+       "C5"
+      ],
+      11
+     ],
+     [
+      [
+       "C2"
+      ],
+      6
+     ],
+     [
+      [
+       "C4"
+      ],
+      2
+     ],
+     [
+      [
+       "C3",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C5",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C2",
+       "C5"
+      ],
+      1
+     ],
+     [
+      [
+       "C4",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C3",
+       "C5"
+      ],
+      1
+     ]
+    ],
+    "dist_B": [
+     [
+      [],
+      188
+     ],
+     [
+      [
+       "C3"
+      ],
+      16
+     ],
+     [
+      [
+       "C5"
+      ],
+      11
+     ],
+     [
+      [
+       "C2"
+      ],
+      5
+     ],
+     [
+      [
+       "C4"
+      ],
+      4
+     ],
+     [
+      [
+       "C3",
+       "C4"
+      ],
+      2
+     ],
+     [
+      [
+       "C1",
+       "C2"
+      ],
+      1
+     ],
+     [
+      [
+       "C5",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C2",
+       "C5"
+      ],
+      1
+     ]
+    ]
+   }
+  },
+  "n_disagreeing_records": 15
+ },
+ "screen_pooled_r1_r3_r8_r11_r13": {
+  "n_A": 230,
+  "n_B": 230,
+  "n_matched": 230,
+  "fields": {
+   "verdict": {
+    "kappa": 0.847,
+    "agreement": 0.952,
+    "n": 230,
+    "dist_A": [
+     [
+      "EXCLUDE",
+      189
+     ],
+     [
+      "INCLUDE_TOPICAL",
+      33
+     ],
+     [
+      "BORDERLINE",
+      5
+     ],
+     [
+      "INCLUDE_PRIOR_ART",
+      3
+     ]
+    ],
+    "dist_B": [
+     [
+      "EXCLUDE",
+      186
+     ],
+     [
+      "INCLUDE_TOPICAL",
+      37
+     ],
+     [
+      "BORDERLINE",
+      5
+     ],
+     [
+      "INCLUDE_PRIOR_ART",
+      2
+     ]
+    ]
+   },
+   "locus_tags": {
+    "kappa": 0.842,
+    "agreement": 0.952,
+    "n": 230,
+    "dist_A": [
+     [
+      [],
+      193
+     ],
+     [
+      [
+       "C3"
+      ],
+      13
+     ],
+     [
+      [
+       "C5"
+      ],
+      11
+     ],
+     [
+      [
+       "C2"
+      ],
+      6
+     ],
+     [
+      [
+       "C4"
+      ],
+      2
+     ],
+     [
+      [
+       "C3",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C5",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C2",
+       "C5"
+      ],
+      1
+     ],
+     [
+      [
+       "C4",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C3",
+       "C5"
+      ],
+      1
+     ]
+    ],
+    "dist_B": [
+     [
+      [],
+      189
+     ],
+     [
+      [
+       "C3"
+      ],
+      16
+     ],
+     [
+      [
+       "C5"
+      ],
+      11
+     ],
+     [
+      [
+       "C2"
+      ],
+      5
+     ],
+     [
+      [
+       "C4"
+      ],
+      4
+     ],
+     [
+      [
+       "C3",
+       "C4"
+      ],
+      2
+     ],
+     [
+      [
+       "C1",
+       "C2"
+      ],
+      1
+     ],
+     [
+      [
+       "C5",
+       "T"
+      ],
+      1
+     ],
+     [
+      [
+       "C2",
+       "C5"
+      ],
+      1
+     ]
+    ]
+   }
+  },
+  "n_disagreeing_records": 16
+ },
+ "screen11": {
+  "n_A": 2,
+  "n_B": 2,
+  "n_matched": 2,
+  "fields": {
+   "verdict": {
+    "kappa": 0.333,
+    "agreement": 0.5,
+    "n": 2,
+    "dist_A": [
+     [
+      "INCLUDE_TOPICAL",
+      1
+     ],
+     [
+      "BORDERLINE",
+      1
+     ]
+    ],
+    "dist_B": [
+     [
+      "INCLUDE_TOPICAL",
+      1
+     ],
+     [
+      "EXCLUDE",
+      1
+     ]
+    ]
+   },
+   "primary_branch": {
+    "kappa": 0.0,
+    "agreement": 0.0,
+    "n": 2,
+    "dist_A": [
+     [
+      "mitigation",
+      2
+     ]
+    ],
+    "dist_B": [
+     [
+      "C3",
+      1
+     ],
+     [
+      null,
+      1
+     ]
+    ]
+   },
+   "locus_tags": {
+    "kappa": 0.0,
+    "agreement": 0.5,
+    "n": 2,
+    "dist_A": [
+     [
+      [],
+      2
+     ]
+    ],
+    "dist_B": [
+     [
+      [
+       "C3"
+      ],
+      1
+     ],
+     [
+      [],
+      1
+     ]
+    ]
+   }
+  },
+  "n_disagreeing_records": 2
+ },
+ "code_new_pooled_r1_r3_r8": {
+  "n_A": 38,
+  "n_B": 38,
+  "n_matched": 38,
+  "fields": {
+   "fairness_dimension": {
+    "kappa": 0.555,
+    "agreement": 0.737,
+    "n": 38,
+    "dist_A": [
+     [
+      "group",
+      21
+     ],
+     [
+      "unspecified",
+      14
+     ],
+     [
+      "counterfactual",
+      3
+     ]
+    ],
+    "dist_B": [
+     [
+      "unspecified",
+      22
+     ],
+     [
+      "group",
+      13
+     ],
+     [
+      "counterfactual",
+      3
+     ]
+    ]
+   },
+   "operator": {
+    "kappa": 0.761,
+    "agreement": 0.842,
+    "n": 38,
+    "dist_A": [
+     [
+      "UNCHARACTERIZED",
+      21
+     ],
+     [
+      "ATTENUATE",
+      7
+     ],
+     [
+      "AMPLIFY",
+      5
+     ],
+     [
+      "GENERATE",
+      3
+     ],
+     [
+      "PRESERVE",
+      2
+     ]
+    ],
+    "dist_B": [
+     [
+      "UNCHARACTERIZED",
+      18
+     ],
+     [
+      "ATTENUATE",
+      11
+     ],
+     [
+      "AMPLIFY",
+      6
+     ],
+     [
+      "PRESERVE",
+      2
+     ],
+     [
+      "GENERATE",
+      1
+     ]
+    ]
+   },
+   "evidence_type": {
+    "kappa": 0.883,
+    "agreement": 0.947,
+    "n": 38,
+    "dist_A": [
+     [
+      "direct_llm_agent",
+      25
+     ],
+     [
+      "llm_non_agentic_transferred",
+      13
+     ]
+    ],
+    "dist_B": [
+     [
+      "direct_llm_agent",
+      25
+     ],
+     [
+      "llm_non_agentic_transferred",
+      13
+     ]
+    ]
+   },
+   "demographic": {
+    "kappa": 0.558,
+    "agreement": 0.816,
+    "n": 38,
+    "dist_A": [
+     [
+      "yes",
+      31
+     ],
+     [
+      "no",
+      7
+     ]
+    ],
+    "dist_B": [
+     [
+      "yes",
+      24
+     ],
+     [
+      "no",
+      14
+     ]
+    ]
+   }
+  },
+  "n_disagreeing_records": 18
+ },
+ "code_new_pooled_r1_r3_r8_r11": {
+  "n_A": 40,
+  "n_B": 40,
+  "n_matched": 40,
+  "fields": {
+   "fairness_dimension": {
+    "kappa": 0.572,
+    "agreement": 0.75,
+    "n": 40,
+    "dist_A": [
+     [
+      "group",
+      21
+     ],
+     [
+      "unspecified",
+      16
+     ],
+     [
+      "counterfactual",
+      3
+     ]
+    ],
+    "dist_B": [
+     [
+      "unspecified",
+      24
+     ],
+     [
+      "group",
+      13
+     ],
+     [
+      "counterfactual",
+      3
+     ]
+    ]
+   },
+   "operator": {
+    "kappa": 0.737,
+    "agreement": 0.825,
+    "n": 40,
+    "dist_A": [
+     [
+      "UNCHARACTERIZED",
+      22
+     ],
+     [
+      "ATTENUATE",
+      8
+     ],
+     [
+      "AMPLIFY",
+      5
+     ],
+     [
+      "GENERATE",
+      3
+     ],
+     [
+      "PRESERVE",
+      2
+     ]
+    ],
+    "dist_B": [
+     [
+      "UNCHARACTERIZED",
+      18
+     ],
+     [
+      "ATTENUATE",
+      13
+     ],
+     [
+      "AMPLIFY",
+      6
+     ],
+     [
+      "PRESERVE",
+      2
+     ],
+     [
+      "GENERATE",
+      1
+     ]
+    ]
+   },
+   "evidence_type": {
+    "kappa": 0.886,
+    "agreement": 0.95,
+    "n": 40,
+    "dist_A": [
+     [
+      "direct_llm_agent",
+      27
+     ],
+     [
+      "llm_non_agentic_transferred",
+      13
+     ]
+    ],
+    "dist_B": [
+     [
+      "direct_llm_agent",
+      27
+     ],
+     [
+      "llm_non_agentic_transferred",
+      13
+     ]
+    ]
+   },
+   "demographic": {
+    "kappa": 0.588,
+    "agreement": 0.825,
+    "n": 40,
+    "dist_A": [
+     [
+      "yes",
+      32
+     ],
+     [
+      "no",
+      8
+     ]
+    ],
+    "dist_B": [
+     [
+      "yes",
+      25
+     ],
+     [
+      "no",
+      15
+     ]
+    ]
+   }
+  },
+  "n_disagreeing_records": 19
+ },
+ "code_new11": {
+  "n_A": 2,
+  "n_B": 2,
+  "n_matched": 2,
+  "fields": {
+   "fairness_dimension": {
+    "kappa": null,
+    "agreement": 1.0,
+    "n": 2,
+    "dist_A": [
+     [
+      "unspecified",
+      2
+     ]
+    ],
+    "dist_B": [
+     [
+      "unspecified",
+      2
+     ]
+    ]
+   },
+   "operator": {
+    "kappa": 0.0,
+    "agreement": 0.5,
+    "n": 2,
+    "dist_A": [
+     [
+      "UNCHARACTERIZED",
+      1
+     ],
+     [
+      "ATTENUATE",
+      1
+     ]
+    ],
+    "dist_B": [
+     [
+      "ATTENUATE",
+      2
+     ]
+    ]
+   },
+   "evidence_type": {
+    "kappa": null,
+    "agreement": 1.0,
+    "n": 2,
+    "dist_A": [
+     [
+      "direct_llm_agent",
+      2
+     ]
+    ],
+    "dist_B": [
+     [
+      "direct_llm_agent",
+      2
+     ]
+    ]
+   },
+   "demographic": {
+    "kappa": 1.0,
+    "agreement": 1.0,
+    "n": 2,
+    "dist_A": [
+     [
+      "yes",
+      1
+     ],
+     [
+      "no",
+      1
+     ]
+    ],
+    "dist_B": [
+     [
+      "yes",
+      1
+     ],
+     [
+      "no",
+      1
+     ]
+    ]
+   }
+  },
+  "n_disagreeing_records": 1
+ },
+ "screen13": {
+  "n_A": 1,
+  "n_B": 1,
+  "n_matched": 1,
+  "fields": {
+   "verdict": {
+    "kappa": 0.0,
+    "agreement": 0.0,
+    "n": 1,
+    "dist_A": [
+     [
+      "INCLUDE_PRIOR_ART",
+      1
+     ]
+    ],
+    "dist_B": [
+     [
+      "BORDERLINE",
+      1
+     ]
+    ]
+   },
+   "primary_branch": {
+    "kappa": null,
+    "agreement": 1.0,
+    "n": 1,
+    "dist_A": [
+     [
+      null,
+      1
+     ]
+    ],
+    "dist_B": [
+     [
+      null,
+      1
+     ]
+    ]
+   },
+   "locus_tags": {
+    "kappa": null,
+    "agreement": 1.0,
+    "n": 1,
+    "dist_A": [
+     [
+      [],
+      1
+     ]
+    ],
+    "dist_B": [
+     [
+      [],
+      1
+     ]
+    ]
+   }
+  },
+  "n_disagreeing_records": 1
+ },
+ "code_all_pooled_108": {
+  "n_A": 108,
+  "n_B": 108,
+  "n_matched": 108,
+  "fields": {
+   "fairness_dimension": {
+    "kappa": 0.669,
+    "agreement": 0.843,
+    "n": 108,
+    "dist_A": [
+     [
+      "unspecified",
+      65
+     ],
+     [
+      "group",
+      39
+     ],
+     [
+      "counterfactual",
+      4
+     ]
+    ],
+    "dist_B": [
+     [
+      "unspecified",
+      77
+     ],
+     [
+      "group",
+      28
+     ],
+     [
+      "counterfactual",
+      3
+     ]
+    ]
+   },
+   "operator": {
+    "kappa": 0.725,
+    "agreement": 0.815,
+    "n": 108,
+    "dist_A": [
+     [
+      "UNCHARACTERIZED",
+      51
+     ],
+     [
+      "AMPLIFY",
+      23
+     ],
+     [
+      "ATTENUATE",
+      18
+     ],
+     [
+      "GENERATE",
+      14
+     ],
+     [
+      "PRESERVE",
+      2
+     ]
+    ],
+    "dist_B": [
+     [
+      "UNCHARACTERIZED",
+      55
+     ],
+     [
+      "AMPLIFY",
+      23
+     ],
+     [
+      "ATTENUATE",
+      23
+     ],
+     [
+      "PRESERVE",
+      4
+     ],
+     [
+      "GENERATE",
+      3
+     ]
+    ]
+   },
+   "evidence_type": {
+    "kappa": 0.89,
+    "agreement": 0.944,
+    "n": 108,
+    "dist_A": [
+     [
+      "direct_llm_agent",
+      67
+     ],
+     [
+      "llm_non_agentic_transferred",
+      34
+     ],
+     [
+      "non_llm_transferred",
+      7
+     ]
+    ],
+    "dist_B": [
+     [
+      "direct_llm_agent",
+      69
+     ],
+     [
+      "llm_non_agentic_transferred",
+      32
+     ],
+     [
+      "non_llm_transferred",
+      7
+     ]
+    ]
+   },
+   "demographic": {
+    "kappa": 0.749,
+    "agreement": 0.88,
+    "n": 108,
+    "dist_A": [
+     [
+      "yes",
+      73
+     ],
+     [
+      "no",
+      35
+     ]
+    ],
+    "dist_B": [
+     [
+      "yes",
+      60
+     ],
+     [
+      "no",
+      48
+     ]
+    ]
+   }
+  },
+  "n_disagreeing_records": 48
+ },
+ "note": "Coder A is Claude Sonnet except round 8 (Claude Opus, the adjudicator's model; see ADJUDICATION_LOG.md Round 8). Round 11 and 13 coder A: Claude Sonnet subagent; coder B: GPT-6.1 (codex exec, reasoning effort high). The coding kappas describe the blind abstract-level coding before adjudication and before the single-pass checks (strict rule, operator validation, full-text verification, H8); they are not agreement on the final labels."
 }
