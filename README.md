@@ -8,7 +8,8 @@ Surveys). It holds data and code only; the manuscript is not included.
 
 [`PAPERS.md`](PAPERS.md) is a curated list of the survey's topical studies, grouped by locus (C1 to C5 and the
 temporal axis) and by conduction operator, with a section for benchmarks and evaluation resources. It is
-generated from the corpus files by `scripts/build_paper_list.py`.
+generated from the corpus files by `scripts/build_paper_list.py`. The coded entries are also on Hugging Face:
+[Rohithreddybc/agent-fairness-survey](https://huggingface.co/datasets/Rohithreddybc/agent-fairness-survey).
 
 ## Contribute
 
