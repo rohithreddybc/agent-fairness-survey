@@ -1,0 +1,50 @@
+name: Propose a paper
+description: Suggest a paper for the curated list (PAPERS.md).
+title: "[Paper] "
+labels: ["new-paper"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read CONTRIBUTING.md first. Proposals are screened against the inclusion criteria before they are added.
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (DOI or arXiv)
+    validations:
+      required: true
+  - type: input
+    id: venue_year
+    attributes:
+      label: Venue and year
+      description: For example "ACL 2025" or "arXiv preprint 2026".
+    validations:
+      required: true
+  - type: dropdown
+    id: locus
+    attributes:
+      label: Proposed locus
+      description: Where the disparity lives in the agent. See PAPERS.md for the definitions.
+      options:
+        - C1 Tool and API selection
+        - C2 Memory and retrieval
+        - C3 Multi-agent delegation
+        - C4 Planning and decomposition
+        - C5 User modeling and personalization
+        - T Temporal axis
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence of a demographic fairness finding on an LLM agent
+      description: One sentence stating the finding, and the group it concerns.
+    validations:
+      required: true

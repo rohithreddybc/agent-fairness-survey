@@ -4,6 +4,22 @@ This repository holds the corpus, search records, reliability checks and audit m
 survey by Rohith Reddy Bellibatlu, Manpreet Singh and Wenbin Zhang (submitted to ACM Computing
 Surveys). It holds data and code only; the manuscript is not included.
 
+## Paper list
+
+[`PAPERS.md`](PAPERS.md) is a curated list of the survey's topical studies, grouped by locus (C1 to C5 and the
+temporal axis) and by conduction operator, with a section for benchmarks and evaluation resources. It is
+generated from the corpus files by `scripts/build_paper_list.py`.
+
+## Contribute
+
+To propose a paper, open an issue with the "Propose a paper" template or send a pull request; see
+[`CONTRIBUTING.md`](CONTRIBUTING.md) for the inclusion criteria and the screening step.
+
+## Cite
+
+See [`CITATION.cff`](CITATION.cff). The survey is under review and has no preprint or DOI yet; until it does,
+cite this repository.
+
 ## Contents
 
 ### `corpus/`: the corpus and how it was assembled

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this dataset or paper list, please cite it. The accompanying survey is under review; cite it only as described under preferred-citation."
+title: "Data and code for \"Fairness and Equity in LLM-Based Agents: A Taxonomic Survey\""
+type: dataset
+authors:
+  - family-names: "Bellibatlu"
+    given-names: "Rohith Reddy"
+    email: "rohithreddybc@gmail.com"
+    orcid: "https://orcid.org/0009-0003-6083-0364"
+    affiliation: "Florida International University"
+  - family-names: "Singh"
+    given-names: "Manpreet"
+    orcid: "https://orcid.org/0000-0003-2368-2377"
+    affiliation: "Boston University"
+  - family-names: "Zhang"
+    given-names: "Wenbin"
+    orcid: "https://orcid.org/0000-0003-3024-5415"
+    affiliation: "Florida International University"
+repository-code: "https://github.com/rohithreddybc/agent-fairness-survey"
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Fairness and Equity in LLM-Based Agents: A Taxonomic Survey"
+  authors:
+    - family-names: "Bellibatlu"
+      given-names: "Rohith Reddy"
+    - family-names: "Singh"
+      given-names: "Manpreet"
+    - family-names: "Zhang"
+      given-names: "Wenbin"
+  status: submitted
+  notes: "Under review; preprint forthcoming. No DOI, arXiv identifier or venue acceptance yet."
