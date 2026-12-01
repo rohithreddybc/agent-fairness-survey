@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset or paper list, please cite it. The accompanying survey is under review; cite it only as described under preferred-citation."
+message: "If you use this dataset or paper list, please cite it using the metadata below."
 title: "Data and code for \"Fairness and Equity in LLM-Based Agents: A Taxonomic Survey\""
 type: dataset
 authors:
