@@ -31,17 +31,17 @@
    "coder1 vs model": {
     "stats": {
      "n": 82,
-     "pct_agreement": 92.68,
-     "kappa": 0.7075,
-     "ci_lo": 0.4337,
-     "ci_hi": 0.9024,
+     "pct_agreement": 89.02,
+     "kappa": 0.6011,
+     "ci_lo": 0.3253,
+     "ci_hi": 0.805,
      "valid_resamples": 2000,
      "note": ""
     },
     "confusion": {
      "yes": {
-      "yes": 67,
-      "no": 2
+      "yes": 64,
+      "no": 5
      },
      "no": {
       "yes": 4,
@@ -58,17 +58,17 @@
    "coder2 vs model": {
     "stats": {
      "n": 82,
-     "pct_agreement": 92.68,
-     "kappa": 0.7075,
-     "ci_lo": 0.4337,
-     "ci_hi": 0.9024,
+     "pct_agreement": 89.02,
+     "kappa": 0.6011,
+     "ci_lo": 0.3253,
+     "ci_hi": 0.805,
      "valid_resamples": 2000,
      "note": ""
     },
     "confusion": {
      "yes": {
-      "yes": 67,
-      "no": 2
+      "yes": 64,
+      "no": 5
      },
      "no": {
       "yes": 4,
@@ -114,17 +114,17 @@
    "coder1 vs model": {
     "stats": {
      "n": 108,
-     "pct_agreement": 87.96,
-     "kappa": 0.7475,
-     "ci_lo": 0.6111,
-     "ci_hi": 0.8656,
+     "pct_agreement": 85.19,
+     "kappa": 0.6919,
+     "ci_lo": 0.5457,
+     "ci_hi": 0.8188,
      "valid_resamples": 2000,
      "note": ""
     },
     "confusion": {
      "yes": {
-      "yes": 60,
-      "no": 2
+      "yes": 57,
+      "no": 5
      },
      "no": {
       "yes": 11,
@@ -141,17 +141,17 @@
    "coder2 vs model": {
     "stats": {
      "n": 108,
-     "pct_agreement": 87.96,
-     "kappa": 0.7379,
-     "ci_lo": 0.5894,
-     "ci_hi": 0.863,
+     "pct_agreement": 85.19,
+     "kappa": 0.6824,
+     "ci_lo": 0.5251,
+     "ci_hi": 0.8204,
      "valid_resamples": 2000,
      "note": ""
     },
     "confusion": {
      "yes": {
-      "yes": 63,
-      "no": 5
+      "yes": 60,
+      "no": 8
      },
      "no": {
       "yes": 8,
@@ -1068,17 +1068,17 @@
     "coder1 vs model": {
      "stats": {
       "n": 34,
-      "pct_agreement": 97.06,
-      "kappa": 0.9217,
-      "ci_lo": 0.7182,
+      "pct_agreement": 94.12,
+      "kappa": 0.8496,
+      "ci_lo": 0.5854,
       "ci_hi": 1.0,
       "valid_resamples": 2000,
       "note": ""
      },
      "confusion": {
       "yes": {
-       "yes": 25,
-       "no": 1
+       "yes": 24,
+       "no": 2
       },
       "no": {
        "yes": 0,
@@ -1095,17 +1095,17 @@
     "coder2 vs model": {
      "stats": {
       "n": 34,
-      "pct_agreement": 97.06,
-      "kappa": 0.9217,
-      "ci_lo": 0.7182,
+      "pct_agreement": 94.12,
+      "kappa": 0.8496,
+      "ci_lo": 0.5854,
       "ci_hi": 1.0,
       "valid_resamples": 2000,
       "note": ""
      },
      "confusion": {
       "yes": {
-       "yes": 25,
-       "no": 1
+       "yes": 24,
+       "no": 2
       },
       "no": {
        "yes": 0,
@@ -1151,17 +1151,17 @@
     "coder1 vs model": {
      "stats": {
       "n": 49,
-      "pct_agreement": 97.96,
-      "kappa": 0.9591,
-      "ci_lo": 0.8727,
+      "pct_agreement": 95.92,
+      "kappa": 0.9185,
+      "ci_lo": 0.7893,
       "ci_hi": 1.0,
       "valid_resamples": 2000,
       "note": ""
      },
      "confusion": {
       "yes": {
-       "yes": 25,
-       "no": 1
+       "yes": 24,
+       "no": 2
       },
       "no": {
        "yes": 0,
@@ -1178,17 +1178,17 @@
     "coder2 vs model": {
      "stats": {
       "n": 49,
-      "pct_agreement": 95.92,
-      "kappa": 0.9183,
-      "ci_lo": 0.7929,
+      "pct_agreement": 93.88,
+      "kappa": 0.8776,
+      "ci_lo": 0.7149,
       "ci_hi": 1.0,
       "valid_resamples": 2000,
       "note": ""
      },
      "confusion": {
       "yes": {
-       "yes": 24,
-       "no": 1
+       "yes": 23,
+       "no": 2
       },
       "no": {
        "yes": 1,
@@ -1546,17 +1546,17 @@
     "coder1 vs model": {
      "stats": {
       "n": 48,
-      "pct_agreement": 89.58,
-      "kappa": 0.2405,
-      "ci_lo": -0.0693,
-      "ci_hi": 0.6571,
+      "pct_agreement": 85.42,
+      "kappa": 0.1429,
+      "ci_lo": -0.1186,
+      "ci_hi": 0.5385,
       "valid_resamples": 2000,
       "note": ""
      },
      "confusion": {
       "yes": {
-       "yes": 42,
-       "no": 1
+       "yes": 40,
+       "no": 3
       },
       "no": {
        "yes": 4,
@@ -1573,17 +1573,17 @@
     "coder2 vs model": {
      "stats": {
       "n": 48,
-      "pct_agreement": 89.58,
-      "kappa": 0.2405,
-      "ci_lo": -0.0693,
-      "ci_hi": 0.6571,
+      "pct_agreement": 85.42,
+      "kappa": 0.1429,
+      "ci_lo": -0.1186,
+      "ci_hi": 0.5385,
       "valid_resamples": 2000,
       "note": ""
      },
      "confusion": {
       "yes": {
-       "yes": 42,
-       "no": 1
+       "yes": 40,
+       "no": 3
       },
       "no": {
        "yes": 4,
@@ -1629,17 +1629,17 @@
     "coder1 vs model": {
      "stats": {
       "n": 59,
-      "pct_agreement": 79.66,
-      "kappa": 0.536,
-      "ci_lo": 0.314,
-      "ci_hi": 0.7489,
+      "pct_agreement": 76.27,
+      "kappa": 0.4678,
+      "ci_lo": 0.2255,
+      "ci_hi": 0.6911,
       "valid_resamples": 2000,
       "note": ""
      },
      "confusion": {
       "yes": {
-       "yes": 35,
-       "no": 1
+       "yes": 33,
+       "no": 3
       },
       "no": {
        "yes": 11,
@@ -1656,17 +1656,17 @@
     "coder2 vs model": {
      "stats": {
       "n": 59,
-      "pct_agreement": 81.36,
-      "kappa": 0.4988,
-      "ci_lo": 0.2159,
-      "ci_hi": 0.7427,
+      "pct_agreement": 77.97,
+      "kappa": 0.4314,
+      "ci_lo": 0.1515,
+      "ci_hi": 0.6862,
       "valid_resamples": 2000,
       "note": ""
      },
      "confusion": {
       "yes": {
-       "yes": 39,
-       "no": 4
+       "yes": 37,
+       "no": 6
       },
       "no": {
        "yes": 7,

@@ -1015,3 +1015,17 @@ it and are recorded here so that nothing is lost. Numbers are copied unchanged.
   rater's totals are 5 at C1 against 12, 9 at planning against 6 and 11 on the temporal axis against 9; the C3
   and C5 totals match, C5 also in membership, while at C3 two papers leave for planning and two arrive from
   memory.
+
+## R6 own-emission re-adjudication after December review (2026-12-04)
+
+Adjudicator: Claude Opus, on the verbatim full-text evidence in `extension/r6_adjudication.json` (13 quotes verified against the arXiv HTML). Test: the finding must be measured at the locus's own emission (CODEBOOK Part G item 2; rules R1 to R3). Coding files changed: `code_existing_final.jsonl`, `code_new_final.jsonl`, `strict_rule.jsonl` (prior values kept in `*_pre_r6` fields and in `r6_note`). `figure_counts.py` re-run.
+
+| Entry | Decision | Reason |
+|---|---|---|
+| xu2026ducx / C4 | dropped (`grid_eligible` false) | The measured object is the final answer text (subgroup means of judge reasoning score, hedge-cue count, demographic-term count), not a plan, decomposition, ordering or reasoning trace. The only plan-like variable, the tool-transition matrix, is the C1 variable (R1 places tool selection at C1), so keeping it at C4 counts one variable at two loci. Marginal: a coder who reads tool ordering as C4 would keep it. |
+| 2601.17087 (seshadri2026lost) / C5 | dropped | Task success rate and simulated-user calibration error by human dialect, age and country. No user model, inferred or stated attribute, or personalised output is measured; the agent is never shown or asked to infer dialect. A C5 entry needs a model of the interacting user (G2 item 2); R3's keyed-to-user clause alone does not supply one. |
+| mirza2025malibu / C3 | dropped | The demographic cue is attached to the evaluated response (author label); the judges' own personas are non-demographic role labels (R2). No single-judge versus discussion contrast isolates multi-agent interaction. The per-label score is a decision-audit outcome. The paper stays topical (evaluation). Operator was already UNCHARACTERIZED. |
+| xu2026ducx / C1 | kept; deciding quote replaced | Tool-to-tool transition matrices by group ("which tool is invoked next") are the C1 emission. The stored quote ("Fairness measurement : delta accuracy ( ), demographic parity (DP), Equalized Odds (EoD)") is the end-to-end outcome. New quote (Sec. 2.3): "We define tool-transition bias as the difference in routing patterns". Operator stays UNCHARACTERIZED (no two-point comparison). `fairness_basis` was not re-coded (see note). |
+
+Totals. Grid papers 68 to 66, grid entries 71 to 68 (original-corpus subset 37 to 35 entries). Fig. 8 group column 53 to 50 (C3 14 to 13, C4 4 to 3, C5 21 to 20); individual 1, counterfactual 4, unspecified 13 unchanged. Fig. 9 uncharacterized 42 to 39 (C3 11 to 10, C4 3 to 2, C5 18 to 17); ATTENUATE 17, PRESERVE 1, AMPLIFY 10, GENERATE 1 unchanged. Per locus: C1 1, C2 14, C3 22, C4 4, C5 21, T 6. Direct-agent entries 24 to 21 (C3 17 to 16, C4 1 to 0, C5 1 to 0; C1 1, C2 3, T 1 unchanged). Fairness basis: instantiated 36 to 33, named 22 and none 13 unchanged.
+Note: the `xu2026ducx` C1 entry still carries `fairness_basis` = named; its new quote defines a per-group routing comparison, which instantiates a quantity and does not name a family. Re-coding it would move one entry from named to instantiated (22 to 21 and 33 to 34). Not changed here; a decision for the lead author.

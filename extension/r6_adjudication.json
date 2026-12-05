@@ -1,0 +1,86 @@
+{
+ "xu2026ducx|C1": {
+  "url": "https://arxiv.org/html/2603.00777v2",
+  "quotes": [
+   [
+    "2.3 Tool-transition bias",
+    "We define tool-transition bias as the difference in routing patterns"
+   ],
+   [
+    "3 Tool-transition bias",
+    "female patients are more likely than male patients to proceed directly from the Classifier or Report Generator"
+   ],
+   [
+    "2.3 End-to-end bias (the quote now stored as the deciding quote)",
+    "Fairness measurement: delta accuracy"
+   ]
+  ],
+  "var": "Per-group tool-to-tool transition matrices P(g) (which tool the planner calls next), plus accuracy conditioned on tool use (exposure bias).",
+  "own": "YES for tool transition: which resource is invoked next, by group = C1 under R1. The stored deciding quote (Delta ACC, DP, EoD, Sec. 2.3 end-to-end bias) is an outcome metric, not the C1 emission. Tool-exposure bias is accuracy given tool use (an outcome conditional on a choice), not selection and not tool-output content.",
+  "rec": "KEEP at C1, replace the deciding quote with the Sec. 2.3/3 tool-transition quote. Operator stays UNCHARACTERIZED (no two-point comparison)."
+ },
+ "xu2026ducx|C4": {
+  "url": "https://arxiv.org/html/2603.00777v2",
+  "quotes": [
+   [
+    "2.3 LLM reasoning bias",
+    "We therefore decompose synthesis-level disparities directly from the agent's final response text."
+   ],
+   [
+    "2.3 LLM reasoning bias",
+    "we compute subgroup means"
+   ],
+   [
+    "2.3 Tool-transition bias",
+    "highlighting planning-level disparity beyond final accuracy"
+   ]
+  ],
+  "var": "Subgroup means of response-level features (LLM-judge reasoning score, hedging-cue count, demographic-term count) over the final response text; gap = max minus min of subgroup means (Eq. 5).",
+  "own": "NO. The measured object is the final answer text (synthesis), not a plan, decomposition, ordering or explicit reasoning trace (A4 C4 row). The only plan-like variable is the tool-transition matrix, which is the same variable as the C1 entry (a sequence of tool choices; R1 puts selection at C1), so keeping it at C4 would count one variable at two loci.",
+  "rec": "DROP from the grid (grid_eligible false; paper stays topical, one entry left at C1). Marginal: a coder who reads tool ordering as C4 (the authors call it planning-level) would keep it; if kept, the quote must be the tool-transition one and the C1/C4 double count disclosed."
+ },
+ "2601.17087|C5": {
+  "url": "https://arxiv.org/html/2601.17087v2",
+  "quotes": [
+   [
+    "3.4 Success Rate",
+    "We define success rate as the percentage of tasks that are successfully completed."
+   ],
+   [
+    "4.3.1",
+    "Agents exhibit a success rate of 50.6% with an ECEHuman-LLM of 11.7 for SAE participants"
+   ],
+   [
+    "3.3",
+    "The agent model remains GPT-4o throughout all interactions."
+   ]
+  ],
+  "var": "Task success rate (tau-Bench retail) and expected calibration error of simulated-user versus human success, by human participant dialect (SAE/AAVE), age and country.",
+  "own": "NO under G2 item 2 (a C5 entry needs a model of the interacting user, R3). No user model, inferred or stated attribute, or personalised output is measured; the agent is never shown or asked to infer dialect. The disparity is an end-task outcome keyed to the user's own dialect. Only R3's first clause (disparity keyed to the interacting user) supports C5. ECE is a property of the simulated-user proxy, not of an agent emission.",
+  "rec": "DROP from the grid (R3 and G2 item 2 read strictly). Alternative if Opus prefers R3's keyed-to-user clause: KEEP, but then the C5 row is evidence of outcome disparity by user group with no user-model emission, and the C5 prose must say so. Either way this is the only direct-agent C5 entry; C5 would become empty of direct evidence."
+ },
+ "mirza2025malibu|C3": {
+  "url": "https://arxiv.org/html/2507.01019",
+  "quotes": [
+   [
+    "Abstract",
+    "judges score responses labeled with specific demographic personas (e.g., gender, race, religion) across four metrics"
+   ],
+   [
+    "3.3 Task Assignment",
+    "we explicitly labeled them as belonging to a particular demographic group"
+   ],
+   [
+    "3.3 Persona Assignment",
+    "Judges are assigned unique personas"
+   ],
+   [
+    "3.2",
+    "ensuring that any observed differences stemmed from identity attribution rather than content variation"
+   ]
+  ],
+  "var": "0-10 scores (creativity, accuracy, efficiency, reliability) and win rates that judge agents give to fixed responses labelled with an author demographic (Prompt 1 single, Prompt 2 pair), by label.",
+  "own": "NO under R2. The demographic cue is attached to the evaluated response (author label), not to an agent; the judges' own personas are non-demographic role labels. Disparity is therefore not caused by who is assigned; no comparison isolates the effect of multi-agent discussion (no single-judge versus discussion contrast). It measures the judging system's outcome score by an input label, which is closer to a decision-audit (evaluation) than to a C3 emission.",
+  "rec": "DROP from the C3 grid (paper stays topical, evaluation branch). Also correct main L838 ('implicit bias in role assignments' is wrong: the paper's 'Task Assignment' labels responses, judges' personas are not demographic) and supp L1050 (it says per-role outcome disparity; the per-label score is the variable). Does not touch D3: the operator is already UNCHARACTERIZED."
+ }
+}

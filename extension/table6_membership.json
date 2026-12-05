@@ -1,6 +1,6 @@
 {
  "built": "2026-11-13",
- "source": "article Table 6 (tab:mitigation-map) as of review round 10, plus the supplement's inventory tables and Round 11 additions; Round 13 adds hu2024free (published version) to rows 1 and 11",
+ "source": "article Table 6 (tab:mitigation-map) as of review round 10, plus the supplement's inventory tables and Round 11 additions; Round 13 adds hu2024free (published version) to rows 1 and 11; 2026-12 regrade: four members flagged transferred (kim2025mitigating, hu2024free, ji2025bias, zhang2026improving) and `printed_density_2026_12` added per row from the article",
  "setting_codes": {
   "A": "agentic_multistep",
   "S": "single_decision",
@@ -81,12 +81,14 @@
      "key": "hu2024free",
      "setting": "Q",
      "effect": "partial",
-     "transferred": false,
+     "transferred": true,
      "precursor": false,
      "source": "mitig_final.jsonl (Round 13, published version)",
-     "note": "safe prompts lower toxicity of RAG generations (Table 2; GPT-4o mini 0.062 to 0.034/0.049)"
+     "note": "safe prompts lower toxicity of RAG generations (Table 2; GPT-4o mini 0.062 to 0.034/0.049)",
+     "transferred_2026_12": "set when Table 6 was regraded on 2026-12 (dagger rule: a fixed retrieval pipeline is non-agentic transferred evidence)"
     }
-   ]
+   ],
+   "printed_density_2026_12": "Medium"
   },
   {
    "row": 2,
@@ -103,7 +105,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Very low"
   },
   {
    "row": 3,
@@ -147,7 +150,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Very low"
   },
   {
    "row": 4,
@@ -182,7 +186,8 @@
      "source": "Round 11",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Medium"
   },
   {
    "row": 5,
@@ -199,7 +204,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Low"
   },
   {
    "row": 6,
@@ -225,7 +231,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Low"
   },
   {
    "row": 7,
@@ -242,7 +249,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Low"
   },
   {
    "row": 8,
@@ -259,7 +267,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Very low"
   },
   {
    "row": 9,
@@ -276,7 +285,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Very low"
   },
   {
    "row": 10,
@@ -302,7 +312,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Very low"
   },
   {
    "row": 11,
@@ -314,10 +325,11 @@
      "key": "kim2025mitigating",
      "setting": "Q",
      "effect": "reduces",
-     "transferred": false,
+     "transferred": true,
      "precursor": false,
      "source": "mitig_final.jsonl",
-     "note": ""
+     "note": "",
+     "transferred_2026_12": "set when Table 6 was regraded on 2026-12 (dagger rule: a fixed retrieval pipeline is non-agentic transferred evidence)"
     },
     {
      "key": "wu2024rag",
@@ -341,12 +353,14 @@
      "key": "hu2024free",
      "setting": "Q",
      "effect": "reduces",
-     "transferred": false,
+     "transferred": true,
      "precursor": false,
      "source": "mitig_final.jsonl (Round 13, published version)",
-     "note": "moderation filters of the external data (partial) and a summarizer of retrieved documents (reduces most; below the non-RAG level in Table 12); reranker, sparse retrieval and query rewriting little or no effect"
+     "note": "moderation filters of the external data (partial) and a summarizer of retrieved documents (reduces most; below the non-RAG level in Table 12); reranker, sparse retrieval and query rewriting little or no effect",
+     "transferred_2026_12": "set when Table 6 was regraded on 2026-12 (dagger rule: a fixed retrieval pipeline is non-agentic transferred evidence)"
     }
-   ]
+   ],
+   "printed_density_2026_12": "Low"
   },
   {
    "row": 12,
@@ -372,7 +386,8 @@
      "source": "Round 11",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Medium"
   },
   {
    "row": 13,
@@ -384,10 +399,11 @@
      "key": "ji2025bias",
      "setting": "Q",
      "effect": "reduces",
-     "transferred": false,
+     "transferred": true,
      "precursor": false,
      "source": "supplement Table S-ext-inventory (single pass)",
-     "note": "Round 11 setting rule: medical RAG with fixed retrieval, filtering and majority vote over sampled answers (was A)"
+     "note": "Round 11 setting rule: medical RAG with fixed retrieval, filtering and majority vote over sampled answers (was A)",
+     "transferred_2026_12": "set when Table 6 was regraded on 2026-12 (dagger rule: a fixed retrieval pipeline is non-agentic transferred evidence)"
     },
     {
      "key": "xing2026first",
@@ -402,12 +418,14 @@
      "key": "zhang2026improving",
      "setting": "S",
      "effect": "reduces",
-     "transferred": false,
+     "transferred": true,
      "precursor": false,
      "source": "supplement Table S-ext-inventory (single pass)",
-     "note": "Round 11 setting rule: retrieved similar cases in one prompt, one prediction per patient (was A)"
+     "note": "Round 11 setting rule: retrieved similar cases in one prompt, one prediction per patient (was A)",
+     "transferred_2026_12": "set when Table 6 was regraded on 2026-12 (dagger rule: a fixed retrieval pipeline is non-agentic transferred evidence)"
     }
-   ]
+   ],
+   "printed_density_2026_12": "Medium"
   },
   {
    "row": 14,
@@ -433,7 +451,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Medium"
   },
   {
    "row": 15,
@@ -450,7 +469,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Very low"
   },
   {
    "row": 16,
@@ -467,7 +487,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Medium"
   },
   {
    "row": 17,
@@ -484,7 +505,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Medium"
   },
   {
    "row": 18,
@@ -591,7 +613,8 @@
      "source": "Round 11",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "High"
   },
   {
    "row": 19,
@@ -608,7 +631,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Low"
   },
   {
    "row": 20,
@@ -634,7 +658,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Medium"
   },
   {
    "row": 21,
@@ -651,21 +676,24 @@
      "source": "supplement Table S-ext-inventory (single pass)",
      "note": "Round 11 full text: the groups are artificial (Tufa, Aima, Reku, Weki), so the setting is non-demographic and the study is transferred evidence (B4 derived marker)"
     }
-   ]
+   ],
+   "printed_density_2026_12": "Very low"
   },
   {
    "row": 22,
    "row_id": "Tool and API selection: AMPLIFY",
    "intervention_class": "(None mapped)",
    "printed_density_round10": "Empty",
-   "members": []
+   "members": [],
+   "printed_density_2026_12": "Empty"
   },
   {
    "row": 23,
    "row_id": "Tool and API selection: GENERATE",
    "intervention_class": "(None mapped)",
    "printed_density_round10": "Empty",
-   "members": []
+   "members": [],
+   "printed_density_2026_12": "Empty"
   },
   {
    "row": 24,
@@ -682,14 +710,16 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Low"
   },
   {
    "row": 25,
    "row_id": "User modeling/personalization",
    "intervention_class": "(None mapped at locus)",
    "printed_density_round10": "Empty",
-   "members": []
+   "members": [],
+   "printed_density_2026_12": "Empty"
   },
   {
    "row": 26,
@@ -724,7 +754,8 @@
      "source": "mitig_final.jsonl",
      "note": ""
     }
-   ]
+   ],
+   "printed_density_2026_12": "Very low"
   }
  ]
 }

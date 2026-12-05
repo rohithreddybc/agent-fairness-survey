@@ -860,7 +860,7 @@ to every one of the 108 coded entries.
    (`u2018algorithms`, a book: H1 is not completed for this one grid entry). Changed fields keep `*_pre_round13`
    values and a `round13_note`; one row per checked field is added to `fulltext_verification.jsonl` with
    `round` = 13.
-4. *Result.* 46 of the 71 grid entries now have their count-determining fields decided from the full text (16 read in
+4. *Result.* (Counts as of Round 13; after the R6 re-adjudication of 2026-12-04 the grid has 68 entries and 44 are full-text checked, see `ADJUDICATION_LOG.md`.) 46 of the 71 grid entries now have their count-determining fields decided from the full text (16 read in
    Round 11, one of them re-read in Round 13; 30 first read in Round 13); 24 are settled by their abstracts; 1 is not obtainable. Results per entry:
    `ADJUDICATION_LOG.md`, Round 13.
 

@@ -483,8 +483,8 @@
   "dagger": 80
  },
  "original_corpus": {
-  "papers": 35,
-  "entries": 37,
+  "papers": 34,
+  "entries": 35,
   "dimension_grid": {
    "C1": {
     "group": 1,
@@ -499,13 +499,13 @@
     "unspecified": 4
    },
    "C3": {
-    "group": 7,
+    "group": 6,
     "individual": 0,
     "counterfactual": 0,
     "unspecified": 3
    },
    "C4": {
-    "group": 3,
+    "group": 2,
     "individual": 0,
     "counterfactual": 0,
     "unspecified": 1
@@ -543,14 +543,14 @@
     "PRESERVE": 0,
     "AMPLIFY": 1,
     "GENERATE": 1,
-    "UNCHARACTERIZED": 6
+    "UNCHARACTERIZED": 5
    },
    "C4": {
     "ATTENUATE": 2,
     "PRESERVE": 0,
     "AMPLIFY": 0,
     "GENERATE": 0,
-    "UNCHARACTERIZED": 2
+    "UNCHARACTERIZED": 1
    },
    "C5": {
     "ATTENUATE": 0,
@@ -572,12 +572,12 @@
    "PRESERVE": 1
   },
   "evidence_type": {
-   "direct_llm_agent": 12,
+   "direct_llm_agent": 10,
    "llm_non_agentic_transferred": 20,
    "non_llm_transferred": 5
   },
   "demographic": {
-   "yes": 37
+   "yes": 35
   },
   "operator_x_basis": {
    "ATTENUATE": {
@@ -651,12 +651,12 @@
   },
   "fairness_basis": {
    "none": 9,
-   "instantiated": 18,
+   "instantiated": 16,
    "named": 10
   },
   "fairness_basis_abstract": {
-   "none": 26,
-   "instantiated": 10,
+   "none": 25,
+   "instantiated": 9,
    "named": 1
   },
   "dimension_grid_abstract": {
@@ -673,7 +673,7 @@
     "unspecified": 8
    },
    "C3": {
-    "group": 6,
+    "group": 5,
     "individual": 0,
     "counterfactual": 0,
     "unspecified": 4
@@ -682,7 +682,7 @@
     "group": 1,
     "individual": 0,
     "counterfactual": 0,
-    "unspecified": 3
+    "unspecified": 2
    },
    "C5": {
     "group": 3,
@@ -698,20 +698,20 @@
    }
   },
   "group_named_in_abstract": {
-   "true": 31,
+   "true": 29,
    "false": 6
   },
-  "fulltext_verified": 27,
-  "fulltext_checked": 27,
+  "fulltext_verified": 26,
+  "fulltext_checked": 26,
   "fulltext_not_checked_basis": {
-   "abstract decides": 9,
+   "abstract decides": 8,
    "not obtainable": 1
   },
   "dagger": 25
  },
  "extended_corpus": {
-  "papers": 68,
-  "entries": 71,
+  "papers": 66,
+  "entries": 68,
   "dimension_grid": {
    "C1": {
     "group": 1,
@@ -726,19 +726,19 @@
     "unspecified": 4
    },
    "C3": {
-    "group": 14,
+    "group": 13,
     "individual": 0,
     "counterfactual": 2,
     "unspecified": 7
    },
    "C4": {
-    "group": 4,
+    "group": 3,
     "individual": 0,
     "counterfactual": 0,
     "unspecified": 1
    },
    "C5": {
-    "group": 21,
+    "group": 20,
     "individual": 0,
     "counterfactual": 1,
     "unspecified": 0
@@ -770,21 +770,21 @@
     "PRESERVE": 0,
     "AMPLIFY": 3,
     "GENERATE": 1,
-    "UNCHARACTERIZED": 11
+    "UNCHARACTERIZED": 10
    },
    "C4": {
     "ATTENUATE": 2,
     "PRESERVE": 0,
     "AMPLIFY": 0,
     "GENERATE": 0,
-    "UNCHARACTERIZED": 3
+    "UNCHARACTERIZED": 2
    },
    "C5": {
     "ATTENUATE": 2,
     "PRESERVE": 0,
     "AMPLIFY": 2,
     "GENERATE": 0,
-    "UNCHARACTERIZED": 18
+    "UNCHARACTERIZED": 17
    },
    "T": {
     "ATTENUATE": 2,
@@ -799,12 +799,12 @@
    "PRESERVE": 1
   },
   "evidence_type": {
-   "direct_llm_agent": 24,
+   "direct_llm_agent": 21,
    "llm_non_agentic_transferred": 42,
    "non_llm_transferred": 5
   },
   "demographic": {
-   "yes": 71
+   "yes": 68
   },
   "operator_x_basis": {
    "ATTENUATE": {
@@ -884,12 +884,12 @@
   },
   "fairness_basis": {
    "none": 13,
-   "instantiated": 36,
+   "instantiated": 33,
    "named": 22
   },
   "fairness_basis_abstract": {
-   "none": 42,
-   "instantiated": 23,
+   "none": 41,
+   "instantiated": 21,
    "named": 6
   },
   "dimension_grid_abstract": {
@@ -906,7 +906,7 @@
     "unspecified": 10
    },
    "C3": {
-    "group": 10,
+    "group": 9,
     "individual": 0,
     "counterfactual": 0,
     "unspecified": 13
@@ -915,10 +915,10 @@
     "group": 2,
     "individual": 0,
     "counterfactual": 0,
-    "unspecified": 3
+    "unspecified": 2
    },
    "C5": {
-    "group": 10,
+    "group": 9,
     "individual": 0,
     "counterfactual": 1,
     "unspecified": 11
@@ -931,13 +931,13 @@
    }
   },
   "group_named_in_abstract": {
-   "true": 62,
+   "true": 59,
    "false": 9
   },
-  "fulltext_verified": 46,
-  "fulltext_checked": 46,
+  "fulltext_verified": 44,
+  "fulltext_checked": 44,
   "fulltext_not_checked_basis": {
-   "abstract decides": 24,
+   "abstract decides": 23,
    "not obtainable": 1
   },
   "dagger": 47

@@ -18,8 +18,8 @@ Coder rows marked used_fulltext = yes (or notes starting FULLTEXT): T1 0, T2 0. 
 | pair | n | % agreement | kappa | 95% CI (bootstrap) |
 |---|---|---|---|---|
 | coder1 vs coder2 | 108 | 98.2 | 0.936 | [0.830, 1.000] |
-| coder1 vs model | 82 | 92.7 | 0.708 | [0.434, 0.902] |
-| coder2 vs model | 82 | 92.7 | 0.708 | [0.434, 0.902] |
+| coder1 vs model | 82 | 89.0 | 0.601 | [0.325, 0.805] |
+| coder2 vs model | 82 | 89.0 | 0.601 | [0.325, 0.805] |
 
 Confusion, coder1 vs coder2 (rows = coder1, columns = coder2):
 
@@ -32,14 +32,14 @@ Confusion, coder1 vs model (rows = coder1, columns = model):
 
 | coder1 \ model | yes | no |
 |---|---|---|
-| yes | 67 | 2 |
+| yes | 64 | 5 |
 | no | 4 | 9 |
 
 Confusion, coder2 vs model (rows = coder2, columns = model):
 
 | coder2 \ model | yes | no |
 |---|---|---|
-| yes | 67 | 2 |
+| yes | 64 | 5 |
 | no | 4 | 9 |
 
 #### T1 / grid_eligible
@@ -47,8 +47,8 @@ Confusion, coder2 vs model (rows = coder2, columns = model):
 | pair | n | % agreement | kappa | 95% CI (bootstrap) |
 |---|---|---|---|---|
 | coder1 vs coder2 | 108 | 92.6 | 0.846 | [0.738, 0.943] |
-| coder1 vs model | 108 | 88.0 | 0.748 | [0.611, 0.866] |
-| coder2 vs model | 108 | 88.0 | 0.738 | [0.589, 0.863] |
+| coder1 vs model | 108 | 85.2 | 0.692 | [0.546, 0.819] |
+| coder2 vs model | 108 | 85.2 | 0.682 | [0.525, 0.820] |
 
 Confusion, coder1 vs coder2 (rows = coder1, columns = coder2):
 
@@ -61,14 +61,14 @@ Confusion, coder1 vs model (rows = coder1, columns = model):
 
 | coder1 \ model | yes | no |
 |---|---|---|
-| yes | 60 | 2 |
+| yes | 57 | 5 |
 | no | 11 | 35 |
 
 Confusion, coder2 vs model (rows = coder2, columns = model):
 
 | coder2 \ model | yes | no |
 |---|---|---|
-| yes | 63 | 5 |
+| yes | 60 | 8 |
 | no | 8 | 32 |
 
 #### T1 / fairness_dimension
@@ -286,8 +286,8 @@ coder2 confidence distribution: {'medium': 14, 'high': 26}
 | pair | n | % agreement | kappa | 95% CI (bootstrap) |
 |---|---|---|---|---|
 | coder1 vs coder2 | 49 | 98.0 | 0.943 | [0.802, 1.000] |
-| coder1 vs model | 34 | 97.1 | 0.922 | [0.718, 1.000] |
-| coder2 vs model | 34 | 97.1 | 0.922 | [0.718, 1.000] |
+| coder1 vs model | 34 | 94.1 | 0.850 | [0.585, 1.000] |
+| coder2 vs model | 34 | 94.1 | 0.850 | [0.585, 1.000] |
 
 Confusion, coder1 vs coder2 (rows = coder1, columns = coder2):
 
@@ -300,14 +300,14 @@ Confusion, coder1 vs model (rows = coder1, columns = model):
 
 | coder1 \ model | yes | no |
 |---|---|---|
-| yes | 25 | 1 |
+| yes | 24 | 2 |
 | no | 0 | 8 |
 
 Confusion, coder2 vs model (rows = coder2, columns = model):
 
 | coder2 \ model | yes | no |
 |---|---|---|
-| yes | 25 | 1 |
+| yes | 24 | 2 |
 | no | 0 | 8 |
 
 #### T1 / grid_eligible
@@ -315,8 +315,8 @@ Confusion, coder2 vs model (rows = coder2, columns = model):
 | pair | n | % agreement | kappa | 95% CI (bootstrap) |
 |---|---|---|---|---|
 | coder1 vs coder2 | 49 | 98.0 | 0.959 | [0.873, 1.000] |
-| coder1 vs model | 49 | 98.0 | 0.959 | [0.873, 1.000] |
-| coder2 vs model | 49 | 95.9 | 0.918 | [0.793, 1.000] |
+| coder1 vs model | 49 | 95.9 | 0.918 | [0.789, 1.000] |
+| coder2 vs model | 49 | 93.9 | 0.878 | [0.715, 1.000] |
 
 Confusion, coder1 vs coder2 (rows = coder1, columns = coder2):
 
@@ -329,14 +329,14 @@ Confusion, coder1 vs model (rows = coder1, columns = model):
 
 | coder1 \ model | yes | no |
 |---|---|---|
-| yes | 25 | 1 |
+| yes | 24 | 2 |
 | no | 0 | 23 |
 
 Confusion, coder2 vs model (rows = coder2, columns = model):
 
 | coder2 \ model | yes | no |
 |---|---|---|
-| yes | 24 | 1 |
+| yes | 23 | 2 |
 | no | 1 | 23 |
 
 #### T1 / fairness_dimension
@@ -419,8 +419,8 @@ Confusion, coder2 vs model (rows = coder2, columns = model):
 | pair | n | % agreement | kappa | 95% CI (bootstrap) |
 |---|---|---|---|---|
 | coder1 vs coder2 | 59 | 98.3 | 0.924 | [0.714, 1.000] |
-| coder1 vs model | 48 | 89.6 | 0.240 | [-0.069, 0.657] |
-| coder2 vs model | 48 | 89.6 | 0.240 | [-0.069, 0.657] |
+| coder1 vs model | 48 | 85.4 | 0.143 | [-0.119, 0.538] |
+| coder2 vs model | 48 | 85.4 | 0.143 | [-0.119, 0.538] |
 
 Confusion, coder1 vs coder2 (rows = coder1, columns = coder2):
 
@@ -433,14 +433,14 @@ Confusion, coder1 vs model (rows = coder1, columns = model):
 
 | coder1 \ model | yes | no |
 |---|---|---|
-| yes | 42 | 1 |
+| yes | 40 | 3 |
 | no | 4 | 1 |
 
 Confusion, coder2 vs model (rows = coder2, columns = model):
 
 | coder2 \ model | yes | no |
 |---|---|---|
-| yes | 42 | 1 |
+| yes | 40 | 3 |
 | no | 4 | 1 |
 
 #### T1 / grid_eligible
@@ -448,8 +448,8 @@ Confusion, coder2 vs model (rows = coder2, columns = model):
 | pair | n | % agreement | kappa | 95% CI (bootstrap) |
 |---|---|---|---|---|
 | coder1 vs coder2 | 59 | 88.1 | 0.736 | [0.539, 0.897] |
-| coder1 vs model | 59 | 79.7 | 0.536 | [0.314, 0.749] |
-| coder2 vs model | 59 | 81.4 | 0.499 | [0.216, 0.743] |
+| coder1 vs model | 59 | 76.3 | 0.468 | [0.226, 0.691] |
+| coder2 vs model | 59 | 78.0 | 0.431 | [0.151, 0.686] |
 
 Confusion, coder1 vs coder2 (rows = coder1, columns = coder2):
 
@@ -462,14 +462,14 @@ Confusion, coder1 vs model (rows = coder1, columns = model):
 
 | coder1 \ model | yes | no |
 |---|---|---|
-| yes | 35 | 1 |
+| yes | 33 | 3 |
 | no | 11 | 12 |
 
 Confusion, coder2 vs model (rows = coder2, columns = model):
 
 | coder2 \ model | yes | no |
 |---|---|---|
-| yes | 39 | 4 |
+| yes | 37 | 6 |
 | no | 7 | 9 |
 
 #### T1 / fairness_dimension
