@@ -39,13 +39,16 @@ The original assembly holds 202 papers; the November 2026 extension (`extension/
 | `_SCREEN_RERUN_NOTE.md` | Working notes on a 580-record re-screen of the branch pools (`_pool_grp*.tsv`). It was not completed under one protocol, and its interim totals are not reported. Its overall totals are not used. Groups B4-B6 and B10-B11 of this re-screen (300 records, `_screen_grpB4_results.tsv` and `_screen_grpB10_results.tsv`) are the source of the 32 adjudicated candidates: their 36 admissions, 32 of them absent from the corpus, are the rows of `_adjudicate_input.tsv`. These groups were screened under two closely related strict prompts, not one: B10-B11 added branch-specific notes to the B4-B6 instruction (see the table in the note). The note's header predates that use. |
 | `verify_citations.py`, `VERIFY_RESULTS.md`, `fix_bib_*.py`, `trim_bib_urls.py` | Metadata verification of the corpus records. The script marks an arXiv record `OK` when the normalized title similarity is at least 0.75, so `OK` does not mean an exact title match. `VERIFY_RESULTS.md` is a snapshot from an earlier bibliography and lists a few keys no longer in use; venue fields in the corpus files are as recorded at coding and predate later publication: at least 18 original records whose venue is a bare preprint posting carry a refereed venue dated 2024 or 2025 in the survey's bibliography (for example Findings of EMNLP 2024 and NeurIPS 2025), so venue-based unrefereed counts are upper bounds. `SEARCH_LOG_2026-08-17.md` says the arXiv queries are unbounded in date because the API has no clean date bound; that is inaccurate, since the arXiv API supports `submittedDate` range queries. The queries were run without one, and the cutoff was applied at screening. |
 
-### `experiments/section6_audit_v2/`: the illustrative counterfactual audit
+### `experiments/section6_audit_v2/`: an earlier illustrative audit, superseded
 
 It contains the audit specification (`audit_spec.json`), the generation harness (`run_audit.py`, which
 needs your own `ANTHROPIC_API_KEY`), the 144 raw decisions (`audit_v2_raw.json`), and the analysis
 (`analyze.py`, `recompute_masd.py`, `analysis_summary.json`). See that folder's README for how to
-rerun it. The folder name is historical; the audit is reported in the supplement (S19), and the article
-points to it from §4.3.
+rerun it. This endpoint-only audit was reported in earlier drafts of the supplement. The current
+manuscript no longer reports it: its supplement section "A Pilot of the Action-Level Metrics" reports a
+different experiment (TID, ESD and PAD under per-node replay on qwen3.8-27b and gpt-oss-120b), whose code,
+inputs and raw calls are in `experiments/agent_metrics_pilot/` (see its `README.md`; rerunning needs a Groq API key in `GROQ_API_KEY`). The folder is kept so that earlier versions stay
+reproducible.
 
 ### `extension/`: corpus extension and dual-coded extraction (9-13 November 2026)
 

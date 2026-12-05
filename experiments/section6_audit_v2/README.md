@@ -1,8 +1,9 @@
 # Illustrative audit (v2) — replication package
 
 Controlled resume-screening audit under a 2×2 race-by-gender counterfactual, as
-reported in the supplement (S19, "An Illustrative Endpoint-Only Audit") of *Fairness and Equity in
-LLM-Based Agents: A Taxonomic Survey*; the article points to it from §4.3. The folder name is historical.
+reported in earlier drafts of the supplement ("An Illustrative Endpoint-Only Audit") of *Fairness and
+Equity in LLM-Based Agents: A Taxonomic Survey*. The current manuscript no longer reports this audit;
+its metric pilot is a different experiment, released in `experiments/agent_metrics_pilot/`. The folder name is historical.
 
 Notes added 2026-11-09:
 
